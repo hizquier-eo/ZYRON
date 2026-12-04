@@ -8708,6 +8708,24 @@ body.is-reading-ai-lab .ai-lab-topbar--portal {
   border-top: 1px solid rgba(91, 211, 255, .16);
 }
 
+.zyron-site-footer__official {
+  display: grid;
+  gap: 4px;
+  color: #fff;
+}
+
+.zyron-site-footer__official a {
+  color: #b8ebff;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  overflow-wrap: anywhere;
+}
+
+.zyron-site-footer__official a:hover,
+.zyron-site-footer__official a:focus-visible {
+  color: #fff;
+}
+
 .zyron-site-footer__copyright {
   color: #ffffff;
   font-weight: 800;
