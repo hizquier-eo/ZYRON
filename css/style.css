@@ -9320,3 +9320,50 @@ body.is-reading-ai-lab .ai-lab-topbar--portal {
 .objeto-zyron__content p:last-child {
   margin-bottom: 0;
 }
+
+.zyron-visit-counter {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  width: min(100%, 380px);
+  padding: 16px 20px;
+  border: 1px solid rgba(91, 211, 255, .32);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, .045);
+  box-sizing: border-box;
+}
+
+.zyron-visit-counter > span {
+  color: #5bd3ff;
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .05em;
+}
+
+.zyron-visit-counter > strong {
+  color: #fff;
+  font-size: clamp(1.8rem, 5vw, 2.5rem);
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+.zyron-visit-counter > small {
+  color: rgba(236, 248, 255, .72);
+  font-size: .72rem;
+}
+
+.zyron-visit-counter button {
+  margin-top: 5px;
+  min-height: 38px;
+  padding: 6px 14px;
+  border: 1px solid #5bd3ff;
+  border-radius: 8px;
+  color: #fff;
+  background: transparent;
+  cursor: pointer;
+}
+
+.zyron-visit-counter button:focus-visible {
+  outline: 2px solid #eba03d;
+  outline-offset: 3px;
+}
