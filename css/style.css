@@ -9335,7 +9335,7 @@ body.is-reading-ai-lab .ai-lab-topbar--portal {
 
 .zyron-visit-counter > span {
   color: #5bd3ff;
-  font-size: .78rem;
+  font-size: .9rem;
   font-weight: 800;
   letter-spacing: .05em;
 }
@@ -9349,7 +9349,7 @@ body.is-reading-ai-lab .ai-lab-topbar--portal {
 
 .zyron-visit-counter > small {
   color: rgba(236, 248, 255, .72);
-  font-size: .72rem;
+  font-size: .82rem;
 }
 
 .zyron-visit-counter button {

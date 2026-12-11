@@ -1,11 +1,12 @@
 /* Cuenta visitas desde cualquier pagina que carga este recurso compartido. */
 (() => {
   if (window.__zyronVisitasCargadas) return;
+  if (document.querySelector('script[data-zyron-visitas-direct]')) return;
   const current = document.currentScript;
   if (!current || !current.src) return;
   window.__zyronVisitasCargadas = true;
   const script = document.createElement('script');
-  script.src = new URL('visitas.js?v=20261210-visitas-30', current.src).href;
+  script.src = new URL('visitas.js?v=20261211-contador-31', current.src).href;
   script.defer = true;
   document.head.appendChild(script);
 })();

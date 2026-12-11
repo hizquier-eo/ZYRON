@@ -70,29 +70,44 @@
     if (retry) retry.hidden = true;
   };
 
+  const request = async (state) => {
+    const controller = typeof AbortController === 'function' ? new AbortController() : null;
+    const timeout = controller ? setTimeout(() => controller.abort(), 8000) : null;
+    try {
+      const response = await fetch(endpoint, {
+        method: state ? 'POST' : 'GET',
+        // text/plain evita la solicitud preliminar OPTIONS entre dominios.
+        headers: state ? { 'content-type': 'text/plain;charset=UTF-8' } : {},
+        body: state ? JSON.stringify({ browserId: state.browserId, sessionId: state.sessionId }) : undefined,
+        credentials: 'omit',
+        cache: 'no-store',
+        signal: controller?.signal
+      });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return await response.json();
+    } finally {
+      if (timeout) clearTimeout(timeout);
+    }
+  };
+
   const send = async (state) => {
     if (inFlight || (!state && !counter)) return;
     inFlight = true;
     lastSent = Date.now();
-    const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 6000);
     try {
-      const response = await fetch(endpoint, {
-        method: state ? 'POST' : 'GET',
-        headers: state ? { 'content-type': 'application/json' } : {},
-        body: state ? JSON.stringify({ browserId: state.browserId, sessionId: state.sessionId }) : undefined,
-        credentials: 'omit',
-        cache: 'no-store',
-        signal: controller.signal
-      });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      show(await response.json());
+      show(await request(state));
     } catch {
-      if (total) total.textContent = '—';
-      if (note) note.textContent = 'El contador no está disponible en este momento.';
+      if (state && counter) {
+        try {
+          show(await request(null));
+          if (note) note.textContent = 'Total actualizado. Esta visita aún no pudo registrarse; pulsa Reintentar.';
+          if (retry) retry.hidden = false;
+          return;
+        } catch { /* Se conserva el último total confirmado. */ }
+      }
+      if (note) note.textContent = 'No se pudo actualizar. Se muestra el último total confirmado; pulsa Reintentar.';
       if (retry) retry.hidden = false;
     } finally {
-      clearTimeout(timeout);
       inFlight = false;
     }
   };
