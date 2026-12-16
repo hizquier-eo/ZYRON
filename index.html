@@ -126,6 +126,59 @@
     .owner-card .contact-actions { flex-wrap: wrap !important; overflow: visible; }
   }
   </style>
+<style>
+/* Misma retícula, paleta y controles del bloque de Servicios y módulos. */
+#zyron-services-preview .catalogo-cabecera{display:flex;align-items:center;justify-content:space-between;gap:12px 18px;flex-wrap:wrap;margin:1rem 0}
+#zyron-services-preview .catalogo-cabecera h1{font-size:clamp(1.55rem,3vw,2.2rem)}
+#zyron-services-preview .catalogo-cabecera a{padding:.6rem 1rem}
+#zyron-services-preview .catalogo-cabecera small{color:#badbf2}
+#zyron-services-preview{padding:clamp(1rem,3.5vw,2.6rem) clamp(1rem,3vw,2.5rem);font-size:16px}
+#zyron-services-preview :is(a,button,summary):focus-visible{outline:3px solid #64e2ff;outline-offset:4px}
+#zyron-services-preview .modulos-principales{margin-top:1.15rem;grid-template-columns:repeat(4,minmax(0,1fr))}
+#zyron-services-preview .modulos-principales article{display:flex;align-items:flex-start;flex-direction:column;min-width:0;overflow-wrap:break-word}
+#zyron-services-preview .modulos-principales h2{line-height:1.25;letter-spacing:-.015em;text-wrap:balance;margin-bottom:.25rem}
+#zyron-services-preview .modulos-principales p{margin:.35rem 0 1.15rem;line-height:1.5}
+#zyron-services-preview .zyron-module-card-link{margin-top:auto}
+#zyron-services-preview .zyron-preview-cta{line-height:1.3;min-height:44px;text-decoration:none}
+#zyron-services-preview .zyron-preview-cta:hover{background:#ffbc52}
+#zyron-services-preview .zyron-preview-status{line-height:1.35}
+#zyron-services-preview .modulos-principales article:target{grid-column:1/-1;scroll-margin-top:1rem;padding:clamp(1.25rem,4vw,2.5rem)}
+#zyron-services-preview .modulos-principales article:target h2{font-size:clamp(1.35rem,3vw,2rem)}
+#zyron-services-preview .modulos-principales article:target p{max-width:72ch}
+#zyron-services-preview:has(article:target) .modulos-principales article:not(:target),
+#zyron-services-preview:has(article:target) .zyron-module-card-link,
+#zyron-services-preview:has(article:target) .catalogo-auxiliar,
+#zyron-services-preview:has(article:target) .catalogo-cabecera,
+#zyron-services-preview:has(article:target) .zyron-preview-map-back{display:none}
+#zyron-services-preview .zyron-module-details{width:100%;border-top:1px solid #426184;padding-top:.7rem}
+#zyron-services-preview .zyron-module-details .acceso-info{color:#bbdaf1;font-size:.93rem}
+#zyron-services-preview:has(article:target) .zyron-preview-catalog-back{display:inline-flex;align-items:center;min-height:44px}
+#zyron-services-preview .detalle-acciones{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+#zyron-services-preview .catalogo-auxiliar{margin-top:1.6rem}
+#zyron-services-preview .catalogo-auxiliar>details{background:#102a4b;border:1px solid #426184;border-radius:1rem;padding:1rem 1.2rem;margin:.8rem 0}
+#zyron-services-preview summary{cursor:pointer}
+#zyron-services-preview .catalogo-auxiliar>details>summary{font-weight:700}
+#zyron-services-preview #zyron-start-guide{padding:0;margin:.9rem 0;border:0}
+#zyron-services-preview .catalogo-auxiliar .zyron-base-card{padding-top:.75rem}
+#zyron-services-preview .catalogo-auxiliar .zyron-base-card h2{font-size:1.1rem}
+#zyron-services-preview #zyron-map-licencias{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;padding-top:1.4rem;font-size:.92rem;color:#c2daed}
+#zyron-services-preview #zyron-map-licencias:target{outline:2px solid #64e2ff;outline-offset:5px}
+@media (max-width:1070px){#zyron-services-preview .modulos-principales{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:820px){#zyron-services-preview .modulos-principales{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:570px){#zyron-services-preview .modulos-principales{grid-template-columns:minmax(0,1fr)}#zyron-services-preview .catalogo-cabecera h1{font-size:1.55rem}#zyron-services-preview .catalogo-cabecera{margin:.6rem 0}#zyron-services-preview .modulos-principales article{padding:1.1rem}#zyron-services-preview .modulos-principales .zyron-preview-cta{width:100%;text-align:center}}
+#zyron-services-preview:has(article:target) > a.zyron-preview-map-back{margin-right:1.6rem;min-height:44px;line-height:44px}
+#zyron-services-preview:focus{outline:none}
+@media (min-width:1071px){
+  #zyron-services-preview{padding-top:1rem}
+  #zyron-services-preview .catalogo-cabecera{margin:.45rem 0}
+  #zyron-services-preview .modulos-principales{grid-template-columns:repeat(12,minmax(0,1fr));margin-top:.8rem}
+  #zyron-services-preview .modulos-principales article:not(:target){grid-column:span 3}
+  #zyron-services-preview .modulos-principales article:nth-child(n+5):not(:target){grid-column:span 4}
+  #zyron-services-preview .modulos-principales article:not(:target) p{margin-bottom:.85rem}
+}
+
+
+</style>
 </head>
 <body>
 <section id="zyron-services-preview" aria-labelledby="zyron-services-title" tabindex="-1">
@@ -133,26 +186,125 @@
   <a class="zyron-preview-back zyron-preview-map-back" href="#mapa-zyron" data-site-map-open>← Volver a Mapa ZYRON</a>
   <a class="zyron-preview-back zyron-preview-catalog-back" href="#zyron-services-preview">← Volver al catálogo</a>
   <span id="zyron-map-catalog"></span>
-  <h1 id="zyron-services-title">Servicios y módulos de ZYRON</h1>
-  <p id="zyron-admin-access"><a class="zyron-preview-cta" href="https://clientes.zyroninteligencia.com/clientes">Mis módulos</a> <a class="zyron-preview-back" href="https://clientes.zyroninteligencia.com/administracion">Administración · Solo personal autorizado</a></p>
-  <p id="zyron-portal-access"><a class="zyron-preview-cta" href="https://pruebas.zyroninteligencia.com/inicio">Explorar la prueba web</a> <small>Acceso por invitación. Usa solo datos ficticios.</small></p>
-  <section aria-labelledby="zyron-manuals-title" class="zyron-catalog-manuals">
-    <h2 id="zyron-manuals-title">Manuales de usuario</h2>
-    <ul>
-      <li><a href="recursos/manuales-zyron/manual-zyron-windows.pdf" target="_blank" rel="noopener">Manual para Windows (PDF)</a></li>
-      <li><a href="recursos/manuales-zyron/manual-zyron-web.pdf" target="_blank" rel="noopener">Manual para web (PDF)</a></li>
-    </ul>
-  </section>
+  <div class="catalogo-cabecera">
+    <div><h1 id="zyron-services-title">Servicios y módulos de ZYRON</h1></div>
+    <a class="zyron-preview-cta" href="https://clientes.zyroninteligencia.com/clientes">Mis módulos</a>
+  </div>
+  <div class="zyron-preview-grid modulos-principales">
+    <article id="zyron-map-financiero" tabindex="-1" aria-labelledby="nombre-financiero">
+      <span class="zyron-preview-status">En ensayo web</span>
+      <h2 id="nombre-financiero">Ganancias y Pérdidas</h2>
+      <p>Revisa ingresos, costos y gastos para entender la utilidad del período.</p>
+      <a class="zyron-preview-cta zyron-module-card-link" href="#zyron-map-financiero" aria-label="Ver ficha de Ganancias y Pérdidas">Ver ficha</a>
+      <div class="zyron-module-details">
+        <p>Carga el estado de resultados en Excel o PDF. Compara períodos cuando haya datos disponibles y consulta los informes ejecutivo y detallado.</p>
+        <p class="acceso-info">Acceso por invitación. Inicia sesión con tu cuenta de ensayo y usa solo datos ficticios.</p>
+        <div class="detalle-acciones">
+          <a class="zyron-preview-cta" href="https://pruebas.zyroninteligencia.com/finanzas/ganancias-y-perdidas">Abrir Ganancias y Pérdidas</a>
+          <a class="zyron-preview-back" href="#zyron-services-preview">Volver a los módulos</a>
+        </div>
+      </div>
+    </article>
+    <article id="zyron-map-indicadores" tabindex="-1" aria-labelledby="nombre-indicadores">
+      <span class="zyron-preview-status">En ensayo web</span>
+      <h2 id="nombre-indicadores">Indicadores de Gestión</h2>
+      <p>Compara los resultados de tu organización con sus metas y detecta desviaciones.</p>
+      <a class="zyron-preview-cta zyron-module-card-link" href="#zyron-map-indicadores" aria-label="Ver ficha de Indicadores de Gestión">Ver ficha</a>
+      <div class="zyron-module-details">
+        <p>Revisa los indicadores del período, identifica las brechas con el semáforo de cumplimiento y consulta las acciones de seguimiento.</p>
+        <p class="acceso-info">Acceso por invitación. Inicia sesión con tu cuenta de ensayo y usa solo datos ficticios.</p>
+        <div class="detalle-acciones">
+          <a class="zyron-preview-cta" href="https://pruebas.zyroninteligencia.com/indicadores-gestion/menu">Abrir Indicadores de Gestión</a>
+          <a class="zyron-preview-back" href="#zyron-services-preview">Volver a los módulos</a>
+        </div>
+      </div>
+    </article>
+    <article id="zyron-map-educacion" tabindex="-1" aria-labelledby="nombre-educacion">
+      <span class="zyron-preview-status">En ensayo web · En revisión</span>
+      <h2 id="nombre-educacion">Educación</h2>
+      <p>Organiza la matrícula, la asistencia y las evaluaciones de cada estudiante.</p>
+      <a class="zyron-preview-cta zyron-module-card-link" href="#zyron-map-educacion" aria-label="Ver ficha de Educación">Ver ficha</a>
+      <div class="zyron-module-details">
+        <p>El ensayo web incorpora Educación 28, en revisión. La versión 26 sigue siendo la referencia aprobada. Consulta la planificación académica, los expedientes y los informes por nivel.</p>
+        <p class="acceso-info">Acceso por invitación. Inicia sesión con tu cuenta de ensayo y usa solo datos ficticios.</p>
+        <div class="detalle-acciones">
+          <a class="zyron-preview-cta" href="https://pruebas.zyroninteligencia.com/educacion">Abrir Educación</a>
+          <a class="zyron-preview-back" href="#zyron-services-preview">Volver a los módulos</a>
+        </div>
+      </div>
+    </article>
+    <article id="zyron-map-odontologia" tabindex="-1" aria-labelledby="nombre-odontologia">
+      <span class="zyron-preview-status">En ensayo web</span>
+      <h2 id="nombre-odontologia">Odontología</h2>
+      <p>Gestiona la agenda de citas, el odontograma y el expediente de cada paciente.</p>
+      <a class="zyron-preview-cta zyron-module-card-link" href="#zyron-map-odontologia" aria-label="Ver ficha de Odontología">Ver ficha</a>
+      <div class="zyron-module-details">
+        <p>Consulta estudios, prepara presupuestos y revisa los informes de atención dental. La versión 21 está aprobada como referencia local.</p>
+        <p class="acceso-info">Acceso por invitación. Inicia sesión con tu cuenta de ensayo y usa solo datos ficticios.</p>
+        <div class="detalle-acciones">
+          <a class="zyron-preview-cta" href="https://pruebas.zyroninteligencia.com/odontologia/">Abrir Odontología</a>
+          <a class="zyron-preview-back" href="#zyron-services-preview">Volver a los módulos</a>
+        </div>
+      </div>
+    </article>
+    <article id="zyron-map-salud" tabindex="-1" aria-labelledby="nombre-salud">
+      <span class="zyron-preview-status">En desarrollo</span>
+      <h2 id="nombre-salud">Medicina</h2>
+      <p>Prueba Cardiología, desde la historia clínica hasta el seguimiento del paciente.</p>
+      <a class="zyron-preview-cta zyron-module-card-link" href="#zyron-map-salud" aria-label="Ver ficha de Medicina">Ver ficha</a>
+      <div class="zyron-module-details">
+        <p>Solo Cardiología está habilitada para pruebas. Medicina General, Traumatología y Gastroenterología continúan en desarrollo.</p>
+        <p class="acceso-info">Acceso por invitación. Inicia sesión con tu cuenta de ensayo y usa solo datos ficticios.</p>
+        <div class="detalle-acciones">
+          <a class="zyron-preview-cta" href="https://pruebas.zyroninteligencia.com/medicina/">Abrir Medicina</a>
+          <a class="zyron-preview-back" href="#zyron-services-preview">Volver a los módulos</a>
+        </div>
+      </div>
+    </article>
+    <article id="zyron-map-contabilidad" tabindex="-1" aria-labelledby="nombre-contabilidad">
+      <span class="zyron-preview-status">07 aprobada · Validación web pendiente</span>
+      <h2 id="nombre-contabilidad">Contabilidad y Administración</h2>
+      <p>Revisa ingresos, gastos, cuentas por cobrar y pagar, tesorería y presupuesto.</p>
+      <a class="zyron-preview-cta zyron-module-card-link" href="#zyron-map-contabilidad" aria-label="Ver ficha de Contabilidad y Administración">Ver ficha</a>
+      <div class="zyron-module-details">
+        <p>La versión 07 está aprobada. Queda pendiente la validación web en Hostinger. Carga archivos, compara meses y revisa los informes ejecutivo y global. La IA y los escenarios de licencia son simulados.</p>
+        <p class="acceso-info">Acceso por invitación. Inicia sesión con tu cuenta de ensayo y usa solo datos ficticios.</p>
+        <div class="detalle-acciones">
+          <a class="zyron-preview-cta" href="https://pruebas.zyroninteligencia.com/contabilidad/">Abrir Contabilidad</a>
+          <a class="zyron-preview-back" href="#zyron-services-preview">Volver a los módulos</a>
+        </div>
+      </div>
+    </article>
+    <article id="zyron-map-prospectiva" tabindex="-1" aria-labelledby="nombre-prospectiva">
+      <span class="zyron-preview-status">En ensayo</span>
+      <h2 id="nombre-prospectiva">Planificación Prospectiva Estratégica</h2>
+      <p>Compara escenarios y decide cómo llevar tu estrategia a la práctica.</p>
+      <a class="zyron-preview-cta zyron-module-card-link" href="#zyron-map-prospectiva" aria-label="Ver ficha de Planificación Prospectiva Estratégica">Ver ficha</a>
+      <div class="zyron-module-details">
+        <p>Con el método de Michel Godet, define acciones, responsables, presupuesto y señales de seguimiento. Cambia la demanda, compara tres alternativas y revisa las alertas del plan. La IA, las licencias y los roles son simulados.</p>
+        <p class="acceso-info">El ensayo es local. Para conocer el módulo, solicita una demostración en el formulario de contacto.</p>
+        <div class="detalle-acciones">
+          <a class="zyron-preview-cta" href="/#contacto">Solicitar demostración</a>
+          <a class="zyron-preview-back" href="#zyron-services-preview">Volver a los módulos</a>
+        </div>
+      </div>
+    </article>
+  </div>
+  <div class="catalogo-auxiliar">
+    <details><summary>Guía de requisitos y módulos</summary>
   <section id="zyron-start-guide" aria-labelledby="zyron-start-title">
     <h2 id="zyron-start-title">Guía de requisitos y módulos</h2>
     <p>Si ya tienes una cuenta, entra en Mis módulos. Una sola activación permite acceder a los productos de tu compra. Las pruebas usan cuentas independientes.</p>
     <form id="zyron-start-form">
       <fieldset>
         <legend>¿Qué necesitas gestionar?</legend>
-        <label><input type="checkbox" name="necesidad" value="indicadores"> Indicadores y metas de gestión</label>
-        <label><input type="checkbox" name="necesidad" value="financiero"> Datos e informes financieros</label>
-        <label><input type="checkbox" name="necesidad" value="contabilidad"> Contabilidad y Administración · Cobros, pagos y presupuesto (web)</label>
-        <label><input type="checkbox" name="necesidad" value="salud"> Citas y expedientes de salud</label>
+        <label><input type="checkbox" name="necesidad" value="financiero"> Ganancias y Pérdidas</label>
+        <label><input type="checkbox" name="necesidad" value="indicadores"> Indicadores de Gestión</label>
+        <label><input type="checkbox" name="necesidad" value="educacion"> Educación</label>
+        <label><input type="checkbox" name="necesidad" value="odontologia"> Odontología</label>
+        <label><input type="checkbox" name="necesidad" value="salud"> Medicina</label>
+        <label><input type="checkbox" name="necesidad" value="contabilidad"> Contabilidad y Administración</label>
+        <label><input type="checkbox" name="necesidad" value="prospectiva"> Planificación Prospectiva Estratégica</label>
       </fieldset>
       <fieldset>
         <legend>¿Dónde quieres trabajar?</legend>
@@ -165,10 +317,13 @@
     <div id="zyron-start-result" hidden>
       <h3 id="zyron-start-result-title" tabindex="-1">Módulos recomendados</h3>
       <ul>
-        <li data-zyron-need="indicadores" hidden><a href="#zyron-map-indicadores">Indicadores 0.1</a></li>
-        <li data-zyron-need="financiero" hidden><a href="#zyron-map-financiero">Financiero 0.4</a></li>
-        <li data-zyron-need="contabilidad" hidden><a href="#zyron-map-contabilidad">Contabilidad y Administración 07</a> · Prueba por invitación en el navegador. No requiere instalación.</li>
-        <li data-zyron-need="salud" hidden><a href="#zyron-map-salud">ZYRON Salud 0.2</a></li>
+        <li data-zyron-need="financiero" hidden><a href="#zyron-map-financiero">Ganancias y Pérdidas</a></li>
+        <li data-zyron-need="indicadores" hidden><a href="#zyron-map-indicadores">Indicadores de Gestión</a></li>
+        <li data-zyron-need="educacion" hidden><a href="#zyron-map-educacion">Educación</a></li>
+        <li data-zyron-need="odontologia" hidden><a href="#zyron-map-odontologia">Odontología</a></li>
+        <li data-zyron-need="salud" hidden><a href="#zyron-map-salud">Medicina</a></li>
+        <li data-zyron-need="contabilidad" hidden><a href="#zyron-map-contabilidad">Contabilidad y Administración</a></li>
+        <li data-zyron-need="prospectiva" hidden><a href="#zyron-map-prospectiva">Planificación Prospectiva Estratégica</a></li>
       </ul>
       <div id="zyron-start-local" hidden>
         <h3>Instalación en Windows</h3>
@@ -176,7 +331,7 @@
         <ol>
           <li id="zyron-base-install-step">Si es tu primera instalación en este equipo, instala primero la <strong>Base común ZYRON 0.8</strong>.</li>
           <li>Instala únicamente los módulos que tengan versión para Windows.</li>
-          <li>Inicia el módulo desde su acceso directo de Windows. También puedes usar «Abrir en Windows» en su ficha una vez iniciado el servicio.</li>
+          <li>Inicia el módulo desde su acceso directo de Windows.</li>
         </ol>
         <p>Para el piloto y la entrega de los instaladores, <a href="/#contacto">contacta a ZYRON</a>.</p>
       </div>
@@ -194,50 +349,22 @@
       <p>Es el componente que comparten Indicadores, Financiero y Salud. Se instala una sola vez en cada equipo Windows.</p>
       <p>Si ya tienes instalada una base compatible en ese equipo, al contratar otro módulo solo necesitas instalar el módulo nuevo. La modalidad web no requiere la base de Windows.</p>
     </article>
+  </div>
+    </details>
+  <p id="zyron-portal-access"><a class="zyron-preview-cta" href="https://pruebas.zyroninteligencia.com/inicio">Explorar la prueba web</a> <small>Acceso por invitación. Usa solo datos ficticios.</small></p>
+  <section aria-labelledby="zyron-manuals-title" class="zyron-catalog-manuals">
+    <h2 id="zyron-manuals-title">Manuales de usuario</h2>
+    <ul>
+      <li><a href="recursos/manuales-zyron/manual-zyron-windows.pdf" target="_blank" rel="noopener">Manual para Windows (PDF)</a></li>
+      <li><a href="recursos/manuales-zyron/manual-zyron-web.pdf" target="_blank" rel="noopener">Manual para web (PDF)</a></li>
+    </ul>
+  </section>
 
-
-    <article id="zyron-map-indicadores"><span class="zyron-preview-status">Ensayo Web</span><h2>Indicadores de Gestión</h2><p>Organiza indicadores de gestión y apoya su seguimiento.</p><p>Pendiente de validar la instalación en otro equipo.</p>
-      <a class="zyron-preview-cta zyron-module-card-link" href="#zyron-map-indicadores" aria-label="Ver ficha de Indicadores">Ver ficha</a>
-      <div class="zyron-module-details">
-        <p>Para el ensayo web necesitas una invitación y un navegador. Usa solo datos ficticios.</p>
-        <a class="zyron-preview-cta" href="https://pruebas.zyroninteligencia.com/clientes#entrar">Entrar a Mis módulos de ensayo</a>
-      </div>
-    </article>
-    <article id="zyron-map-financiero"><span class="zyron-preview-status">Ensayo Web</span><h2>Estados Financieros</h2><p>Revisa datos financieros y prepara informes con aprobación del usuario.</p><p>Pendiente de validar la instalación en otro equipo.</p>
-      <a class="zyron-preview-cta zyron-module-card-link" href="#zyron-map-financiero" aria-label="Ver ficha de Financiero">Ver ficha</a>
-      <div class="zyron-module-details">
-        <p>Para el ensayo web necesitas una invitación y un navegador. Usa solo datos ficticios.</p>
-        <a class="zyron-preview-cta" href="https://pruebas.zyroninteligencia.com/clientes#entrar">Entrar a Mis módulos de ensayo</a>
-      </div>
-    </article>
-    <article id="zyron-map-contabilidad">
-      <span class="zyron-preview-status">Ensayo web · Versión 07</span>
-      <h2>Contabilidad y Administración</h2>
-      <p>Revisa ingresos y gastos, cuentas por cobrar y pagar, tesorería y ejecución del presupuesto.</p>
-      <a class="zyron-preview-cta zyron-module-card-link" href="#zyron-map-contabilidad" aria-label="Ver ficha de Contabilidad y Administración">Ver ficha</a>
-      <div class="zyron-module-details">
-        <p>Carga un Excel, un PDF o una imagen. Revisa las partidas, compara meses y genera los informes ejecutivo y global.</p>
-        <p>Necesitas una invitación para entrar. Usa solo datos ficticios. La IA y las opciones de licencia son simuladas.</p>
-        <a class="zyron-preview-cta" href="https://pruebas.zyroninteligencia.com/contabilidad/">Abrir Contabilidad</a>
-      </div>
-    </article>
-    <article id="zyron-map-salud">
-      <span class="zyron-preview-status">Medicina · En desarrollo</span>
-      <h2>ZYRON Salud</h2>
-      <p>Prueba Medicina y <a class="zyron-preview-back" href="https://pruebas.zyroninteligencia.com/odontologia/">Odontología</a> en el ensayo privado.</p>
-      <p>Uso de demostración con datos ficticios.</p>
-      <a class="zyron-preview-cta zyron-module-card-link" href="#zyron-map-salud" aria-label="Ver ficha de ZYRON Salud">Ver ficha</a>
-      <div class="zyron-module-details">
-        <p>Para el ensayo web necesitas una invitación y un navegador. Usa solo datos ficticios.</p>
-        <a class="zyron-preview-cta" href="https://pruebas.zyroninteligencia.com/medicina/">Abrir Medicina · En desarrollo</a>
-      </div>
-    </article>
-    <article id="zyron-map-licencias"><span class="zyron-preview-status">Solo para administradores de ZYRON</span><h2>Portal de clientes y licencias</h2><p>El administrador registra el pago verificado, habilita los módulos contratados y prepara el correo de activación para el cliente. Acceso administrativo temporal de ensayo.</p></article>
-
+    <p id="zyron-map-licencias">Solo para administradores de ZYRON · <a class="zyron-preview-back" href="https://clientes.zyroninteligencia.com/administracion">Portal de clientes y licencias</a></p>
   </div>
   <section class="zyron-module-proposals" aria-labelledby="zyron-module-proposals-title">
     <h2 id="zyron-module-proposals-title">Catálogo de ZYRON Sectores</h2>
-    <p>24 sectores y 118 pantallas verificadas para pruebas básicas con datos ficticios. El catálogo muestra las funciones disponibles en el piloto.</p>
+    <p>23 sectores y 109 pantallas verificadas para pruebas básicas con datos ficticios. El catálogo muestra las funciones disponibles en el piloto.</p>
     <p><strong>Ensayo web restringido.</strong> Pide una invitación para usar una cuenta ficticia.</p>
     <div class="zyron-preview-grid">
       <article data-zyron-sector="legal">
@@ -251,22 +378,6 @@
             <li>Plazos y audiencias</li>
             <li>Seguimiento de casos</li>
             <li>Honorarios y cobros</li>
-            <li>Indicadores e informes</li>
-          </ul>
-        </details>
-      </article>
-      <article data-zyron-sector="educacion">
-        <details>
-          <summary><strong>ZYRON Educación</strong> · 9 funciones en prueba</summary>
-          <ul>
-            <li>Inscripción y expedientes</li>
-            <li>Asistencia</li>
-            <li>Calificaciones</li>
-            <li>Perfil y progreso</li>
-            <li>Alertas de seguimiento</li>
-            <li>Actividades de refuerzo</li>
-            <li>Comunicación con representantes</li>
-            <li>Administración y pagos</li>
             <li>Indicadores e informes</li>
           </ul>
         </details>
@@ -607,9 +718,9 @@
       <div>
         <h2 id="zyron-services-callout-title">Servicios y módulos de ZYRON</h2>
         <p>Encuentra <strong class="zyron-keyword">soluciones para tu organización</strong>. Explora los módulos piloto y las propuestas para gestionar citas, expedientes, inventario, cobros e informes.</p>
-        <p><strong class="zyron-keyword">Ensayo web privado</strong> · <a class="zyron-preview-back" href="https://pruebas.zyroninteligencia.com/clientes#entrar">Educación</a>, Indicadores, Estados Financieros y Odontología. Medicina está en desarrollo. <a class="zyron-preview-back" href="https://pruebas.zyroninteligencia.com/contabilidad/">Contabilidad y Administración · Prueba por invitación</a></p>
+        <p><strong class="zyron-keyword">Ensayo web privado</strong> · Ganancias y Pérdidas, Indicadores de Gestión, Educación, Odontología y Contabilidad y Administración. Medicina está en desarrollo. Planificación Prospectiva Estratégica está en ensayo local.</p>
         <p><strong class="zyron-keyword">Áreas prioritarias:</strong> Robótica, electrónica, automatización, innovación y tecnología, ingeniería y gestión de riesgos.</p>
-        <p><strong class="zyron-keyword">Líneas sectoriales diseñadas:</strong> Salud (medicina general y odontología), Legal, Educación, Fitness, Restaurantes, Farmacias, Negocios e Inmobiliario.</p>
+        <p><strong class="zyron-keyword">Líneas sectoriales diseñadas:</strong> Legal, Fitness, Restaurantes, Farmacias, Negocios e Inmobiliario.</p>
         <p><strong class="zyron-keyword">Otros sectores propuestos:</strong> Hoteles y turismo, Transporte y logística, Industria y manufactura, Recursos humanos, Talleres y servicios técnicos, Agricultura y ganadería, Construcción y proyectos, Servicios profesionales y consultoría, y Veterinarias y cuidado animal, Organizaciones Públicas, Petróleo y Energía y Gestión Ambiental, entre otros.</p>
       </div>
       <a class="zyron-preview-cta" href="#zyron-services-preview">Ver servicios y módulos <span aria-hidden="true">→</span></a>
@@ -1607,11 +1718,13 @@
         <a href="#zyron-map-catalog" data-site-map-link data-search-terms="Servicios y módulos de ZYRON">Servicios y módulos de ZYRON</a>
 
 
-        <a href="#zyron-map-indicadores" data-site-map-link data-search-terms="Servicios y módulos de ZYRON Indicadores 0.1">Indicadores 0.1</a>
-        <a href="#zyron-map-financiero" data-site-map-link data-search-terms="Servicios y módulos de ZYRON Financiero 0.4">Financiero 0.4</a>
-        <a href="#zyron-map-contabilidad" data-site-map-link data-search-terms="Servicios y módulos de ZYRON Contabilidad Administración ingresos gastos cobros pagos tesorería presupuesto cartera">Contabilidad y Administración</a>
-        <a href="#zyron-map-salud" data-site-map-link data-search-terms="Servicios y módulos de ZYRON ZYRON Salud">ZYRON Salud 0.2</a>
-        <a href="#zyron-map-licencias" data-site-map-link data-search-terms="Servicios y módulos de ZYRON Portal de clientes y licencias">Portal de clientes y licencias</a>
+        <a href="#zyron-map-financiero" data-site-map-link data-search-terms="Servicios y módulos de ZYRON Ganancias y Pérdidas Estados Financieros utilidad resultados">Ganancias y Pérdidas</a>
+        <a href="#zyron-map-indicadores" data-site-map-link data-search-terms="Servicios y módulos de ZYRON Indicadores de Gestión metas semáforo gestión">Indicadores de Gestión</a>
+        <a href="#zyron-map-educacion" data-site-map-link data-search-terms="Servicios y módulos de ZYRON Educación asistencia profesores estudiantes evaluación matrícula">Educación</a>
+        <a href="#zyron-map-odontologia" data-site-map-link data-search-terms="Servicios y módulos de ZYRON Odontología odontograma dientes consulta dental">Odontología</a>
+        <a href="#zyron-map-salud" data-site-map-link data-search-terms="Servicios y módulos de ZYRON Medicina ZYRON Salud cardiología historia clínica">Medicina</a>
+        <a href="#zyron-map-contabilidad" data-site-map-link data-search-terms="Servicios y módulos de ZYRON Contabilidad y Administración cobranza pagos tesorería presupuesto">Contabilidad y Administración</a>
+        <a href="#zyron-map-prospectiva" data-site-map-link data-search-terms="Servicios y módulos de ZYRON Planificación Prospectiva Estratégica escenarios plan estrategia prospectiva MICMAC MACTOR">Planificación Prospectiva Estratégica</a>
 
       </section>
       <section><h3>1. Entrada principal</h3><a href="#top" data-site-map-link data-search-terms="home portada inicio principal">Inicio</a><a href="#sobre-zyron" data-site-map-link data-search-terms="quien es identidad presentacion">Quién es ZYRON</a><a href="#objeto-zyron" data-site-map-link data-search-terms="objeto social servicios consultoria investigacion formacion resiliencia proteccion estrategica">Objeto de ZYRON</a><a href="#centro-doctrina" data-site-map-link data-search-terms="doctrina filosofia principios">Centro de doctrina</a><a href="#doctrina-zyron" data-site-map-link data-search-terms="institucional oficial doctrina">Contenido institucional oficial</a><a href="#factores-estrategicos" data-site-map-link data-search-terms="mision vision valores proposito estrategia">Factores estratégicos</a><a href="#desafio" data-site-map-link data-search-terms="reto problema transformacion">El desafío</a><a href="#ecosistema" data-site-map-link data-search-terms="ecosistema internacional arquitectura zyron">Ecosistema</a></section>
@@ -1794,9 +1907,10 @@
           item.hidden = !needs.includes(item.dataset.zyronNeed);
         }
         const isLocal = input.get("modalidad") === "local";
-        const onlyWeb = needs.length === 1 && needs.includes("contabilidad");
+        const browserOnly = id => ["salud","odontologia","prospectiva","contabilidad"].includes(id);
+        const onlyWeb = needs.every(browserOnly);
         local.hidden = !isLocal || onlyWeb;
-        web.hidden = isLocal && !needs.includes("contabilidad");
+        web.hidden = isLocal && !needs.some(browserOnly);
         result.hidden = false;
         document.getElementById("zyron-start-result-title").focus();
       });
