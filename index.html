@@ -151,6 +151,7 @@
         <legend>¿Qué necesitas gestionar?</legend>
         <label><input type="checkbox" name="necesidad" value="indicadores"> Indicadores y metas de gestión</label>
         <label><input type="checkbox" name="necesidad" value="financiero"> Datos e informes financieros</label>
+        <label><input type="checkbox" name="necesidad" value="contabilidad"> Contabilidad y Administración · Cobros, pagos y presupuesto (web)</label>
         <label><input type="checkbox" name="necesidad" value="salud"> Citas y expedientes de salud</label>
       </fieldset>
       <fieldset>
@@ -166,6 +167,7 @@
       <ul>
         <li data-zyron-need="indicadores" hidden><a href="#zyron-map-indicadores">Indicadores 0.1</a></li>
         <li data-zyron-need="financiero" hidden><a href="#zyron-map-financiero">Financiero 0.4</a></li>
+        <li data-zyron-need="contabilidad" hidden><a href="#zyron-map-contabilidad">Contabilidad y Administración 07</a> · Prueba por invitación en el navegador. No requiere instalación.</li>
         <li data-zyron-need="salud" hidden><a href="#zyron-map-salud">ZYRON Salud 0.2</a></li>
       </ul>
       <div id="zyron-start-local" hidden>
@@ -173,14 +175,14 @@
         <label><input type="checkbox" id="zyron-base-installed"> Ya tengo instalada la Base común ZYRON 0.8 en este equipo</label>
         <ol>
           <li id="zyron-base-install-step">Si es tu primera instalación en este equipo, instala primero la <strong>Base común ZYRON 0.8</strong>.</li>
-          <li>Instala únicamente los módulos recomendados que quieras usar.</li>
+          <li>Instala únicamente los módulos que tengan versión para Windows.</li>
           <li>Inicia el módulo desde su acceso directo de Windows. También puedes usar «Abrir en Windows» en su ficha una vez iniciado el servicio.</li>
         </ol>
         <p>Para el piloto y la entrega de los instaladores, <a href="/#contacto">contacta a ZYRON</a>.</p>
       </div>
       <div id="zyron-start-web" hidden>
         <h3>Acceso por internet</h3>
-        <p>En esta modalidad se entra desde un navegador con un enlace y una cuenta habilitada. Los módulos piloto todavía están disponibles solo en Windows. <a href="/#contacto">Consultar disponibilidad web</a>.</p>
+        <p>En esta modalidad se entra desde un navegador con un enlace y una cuenta habilitada. <a href="/#contacto">Consultar disponibilidad web</a>.</p>
       </div>
     </div>
   </section>
@@ -208,6 +210,17 @@
         <a class="zyron-preview-cta" href="https://pruebas.zyroninteligencia.com/clientes#entrar">Entrar a Mis módulos de ensayo</a>
       </div>
     </article>
+    <article id="zyron-map-contabilidad">
+      <span class="zyron-preview-status">Ensayo web · Versión 07</span>
+      <h2>Contabilidad y Administración</h2>
+      <p>Revisa ingresos y gastos, cuentas por cobrar y pagar, tesorería y ejecución del presupuesto.</p>
+      <a class="zyron-preview-cta zyron-module-card-link" href="#zyron-map-contabilidad" aria-label="Ver ficha de Contabilidad y Administración">Ver ficha</a>
+      <div class="zyron-module-details">
+        <p>Carga un Excel, un PDF o una imagen. Revisa las partidas, compara meses y genera los informes ejecutivo y global.</p>
+        <p>Necesitas una invitación para entrar. Usa solo datos ficticios. La IA y las opciones de licencia son simuladas.</p>
+        <a class="zyron-preview-cta" href="https://pruebas.zyroninteligencia.com/contabilidad/">Abrir Contabilidad</a>
+      </div>
+    </article>
     <article id="zyron-map-salud">
       <span class="zyron-preview-status">Medicina · En desarrollo</span>
       <h2>ZYRON Salud</h2>
@@ -224,7 +237,7 @@
   </div>
   <section class="zyron-module-proposals" aria-labelledby="zyron-module-proposals-title">
     <h2 id="zyron-module-proposals-title">Catálogo de ZYRON Sectores</h2>
-    <p>25 sectores y 121 pantallas verificadas para pruebas básicas con datos ficticios. El catálogo muestra las funciones disponibles en el piloto.</p>
+    <p>24 sectores y 118 pantallas verificadas para pruebas básicas con datos ficticios. El catálogo muestra las funciones disponibles en el piloto.</p>
     <p><strong>Ensayo web restringido.</strong> Pide una invitación para usar una cuenta ficticia.</p>
     <div class="zyron-preview-grid">
       <article data-zyron-sector="legal">
@@ -373,16 +386,6 @@
             <li>Personal, reclutamiento y documentación</li>
             <li>Asistencia y capacitación</li>
             <li>Desempeño y seguimiento</li>
-          </ul>
-        </details>
-      </article>
-      <article data-zyron-sector="contabilidad">
-        <details>
-          <summary><strong>Contabilidad y administración</strong> · 3 funciones en prueba</summary>
-          <ul>
-            <li>Ingresos y gastos operativos</li>
-            <li>Cuentas por cobrar y pagar</li>
-            <li>Presupuesto e informe de ejecución</li>
           </ul>
         </details>
       </article>
@@ -1606,6 +1609,7 @@
 
         <a href="#zyron-map-indicadores" data-site-map-link data-search-terms="Servicios y módulos de ZYRON Indicadores 0.1">Indicadores 0.1</a>
         <a href="#zyron-map-financiero" data-site-map-link data-search-terms="Servicios y módulos de ZYRON Financiero 0.4">Financiero 0.4</a>
+        <a href="#zyron-map-contabilidad" data-site-map-link data-search-terms="Servicios y módulos de ZYRON Contabilidad Administración ingresos gastos cobros pagos tesorería presupuesto cartera">Contabilidad y Administración</a>
         <a href="#zyron-map-salud" data-site-map-link data-search-terms="Servicios y módulos de ZYRON ZYRON Salud">ZYRON Salud 0.2</a>
         <a href="#zyron-map-licencias" data-site-map-link data-search-terms="Servicios y módulos de ZYRON Portal de clientes y licencias">Portal de clientes y licencias</a>
 
@@ -1790,8 +1794,9 @@
           item.hidden = !needs.includes(item.dataset.zyronNeed);
         }
         const isLocal = input.get("modalidad") === "local";
-        local.hidden = !isLocal;
-        web.hidden = isLocal;
+        const onlyWeb = needs.length === 1 && needs.includes("contabilidad");
+        local.hidden = !isLocal || onlyWeb;
+        web.hidden = isLocal && !needs.includes("contabilidad");
         result.hidden = false;
         document.getElementById("zyron-start-result-title").focus();
       });
