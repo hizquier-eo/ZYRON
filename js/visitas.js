@@ -17,6 +17,11 @@
   let lastSent = 0;
   let lastActivitySaved = 0;
   let inFlight = false;
+  let lastRead = 0;
+  let pendingRegistration = false;
+  let visible = false;
+  let retryTimer;
+  const snapshotKey = 'zyron-visits-confirmed-v1';
 
   if (!official && !localPreview) {
     if (note) note.textContent = 'Vista de prueba. El conteo real comenzará al activar el servicio.';
@@ -64,7 +69,12 @@
     if (total) total.textContent = new Intl.NumberFormat('es-VE').format(data.total);
     const date = data.desde ? new Date(data.desde) : null;
     if (label && date && !Number.isNaN(date.getTime())) {
-      label.textContent = `Visitas a ZYRON desde ${new Intl.DateTimeFormat('es-VE', { day: 'numeric', month: 'long', year: 'numeric' }).format(date)}`;
+      label.textContent = `Visitas a ZYRON desde ${new Intl.DateTimeFormat('es-VE', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'America/Caracas' }).format(date)}`;
+    }
+    if (total) {
+      try {
+        localStorage.setItem(snapshotKey, JSON.stringify({ total: data.total, at: Date.now() }));
+      } catch { /* El contador funciona también sin almacenamiento local. */ }
     }
     if (note) note.textContent = `${localPreview ? 'Contador de ensayo local. ' : ''}Una visita por sesión; una nueva puede comenzar tras 30 minutos de inactividad.`;
     if (retry) retry.hidden = true;
@@ -90,13 +100,35 @@
     }
   };
 
-  const send = async (state) => {
+  const unavailable = () => {
+    if (!note || !total) return;
+    note.textContent = 'Total no disponible. Comprueba tu conexión o pulsa Reintentar.';
+    try {
+      const saved = JSON.parse(localStorage.getItem(snapshotKey) || 'null');
+      if (Number.isSafeInteger(saved?.total) && saved.total >= 0 && saved.at > 0 && saved.at <= Date.now()) {
+        total.textContent = new Intl.NumberFormat('es-VE').format(saved.total);
+        note.textContent = 'Sin actualizar. Última lectura del ' + new Date(saved.at).toLocaleString('es-VE') + '.';
+      }
+    } catch { /* Sin lectura anterior verificable. */ }
+    if (retry) retry.hidden = false;
+  };
+
+  const send = async (state, automatic = false) => {
     if (inFlight || (!state && !counter)) return;
     inFlight = true;
-    lastSent = Date.now();
+    clearTimeout(retryTimer);
+    lastRead = Date.now();
+    if (state) lastSent = lastRead;
     try {
       show(await request(state));
+      if (state) pendingRegistration = false;
     } catch {
+      if (state) pendingRegistration = true;
+      if (counter && !automatic) {
+        retryTimer = setTimeout(() => {
+          if (document.visibilityState === 'visible') send(state, true);
+        }, 10000);
+      }
       if (state && counter) {
         try {
           show(await request(null));
@@ -105,8 +137,7 @@
           return;
         } catch { /* Se conserva el último total confirmado. */ }
       }
-      if (note) note.textContent = 'No se pudo actualizar. Se muestra el último total confirmado; pulsa Reintentar.';
-      if (retry) retry.hidden = false;
+      unavailable();
     } finally {
       inFlight = false;
     }
@@ -118,15 +149,34 @@
     if (!force && now - lastActivitySaved < 30000) return;
     lastActivitySaved = now;
     if (testMode() || navigator.webdriver) {
-      if (counter && !lastSent) send(null);
+      if (counter && (force || !lastRead)) send(null);
       return;
     }
     const state = session(now);
-    if (state?.rotated || now - lastSent >= heartbeatMs || (force && now - lastSent > 30000)) send(state);
+    if (state?.rotated || now - lastSent >= heartbeatMs || (force && (pendingRegistration || now - lastSent > 30000))) {
+      send(state);
+    } else if (force && counter) {
+      send(null);
+    }
   };
 
   retry?.addEventListener('click', () => { lastSent = 0; register(true); });
   register(true);
+  // Las lecturas del pie no crean sesiones ni prolongan la actividad del visitante.
+  if (counter) {
+    const refresh = () => {
+      if (visible && !pendingRegistration && document.visibilityState === 'visible' && Date.now() - lastRead >= 15000) send(null);
+    };
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(([entry]) => {
+        visible = entry.isIntersecting;
+        refresh();
+      }).observe(counter);
+      setInterval(refresh, 60000);
+    }
+    window.addEventListener('online', () => register(true));
+    window.addEventListener('pageshow', event => { if (event.persisted) register(true); });
+  }
   ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach((name) => {
     window.addEventListener(name, () => register(), { passive: true });
   });
