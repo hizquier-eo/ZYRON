@@ -180,6 +180,63 @@
 
 
 </style>
+<style id="tarifario-publico">
+/* Módulos y precios · catálogo público */
+@media(min-width:769px){
+  #primary-navigation{background:#030a1b;grid-template-columns:.57fr 1fr 1.5fr 1.03fr .8fr .76fr 1.05fr .82fr 1.22fr}
+  #primary-navigation a{font-size:clamp(7px,min(.68vw,1.04vh),12px);padding:0 2px}
+}
+#primary-navigation .precio-nav,.quick-nav .precio-nav{color:#ffd75e}
+.precio-directo{display:none}
+@media(max-width:768px){
+  .mobile-hero .precio-directo{display:inline-flex;align-items:center;padding:.65rem 1.1rem;min-height:44px;background:#eba03d;color:#0a1f44;border-radius:.55rem;font-weight:750;text-decoration:none}
+}
+#zyron-map-precios{display:none;padding:1rem 0 .6rem;line-height:1.5}
+#zyron-map-precios:target{display:block}
+#zyron-services-preview:has(#zyron-map-precios:target)>.zyron-preview-map-back,
+#zyron-services-preview:has(#zyron-map-precios:target) .catalogo-cabecera .precio-nav{display:none}
+#zyron-map-precios .p21-top,.p21-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.65rem 1rem}
+#zyron-map-precios .p21-top{justify-content:space-between}
+#zyron-map-precios h1,#zyron-services-preview .zyron-module-proposals>h2{font:700 clamp(1.65rem,3.2vw,2.35rem)/1.2 Merriweather,Georgia,serif;color:#ffd75e}
+#zyron-map-precios a,.p21-volver{color:#b4edff;text-decoration:underline;text-underline-offset:3px}
+#zyron-map-precios .cmp18{margin-top:1rem;border:1px solid #426184;border-radius:14px;overflow:hidden}
+#zyron-map-precios table{width:100%;border-collapse:collapse;table-layout:fixed;color:#f4fbff;font-size:.96rem;font-variant-numeric:tabular-nums}
+#zyron-map-precios :is(th,td){text-align:right;vertical-align:middle;padding:.95rem .8rem;background:#102a4b}
+#zyron-map-precios th:first-child{text-align:left;width:23%}
+#zyron-map-precios thead th{background:#071932;font-size:.91rem}
+#zyron-map-precios tbody :is(th,td){border-top:1px solid #426184}
+#zyron-map-precios th small{display:block;color:#bbdaf1;font-size:.85rem;font-weight:400}
+#zyron-map-precios tr>:last-child{color:#ffd75e;background:#16385d;font-weight:750}
+#zyron-map-precios thead th:last-child{box-shadow:inset 0 -3px #eba03d}
+#zyron-map-precios td span{display:block}
+#zyron-map-precios .p21-nota{font-size:.93rem;padding-left:.85rem;border-left:3px solid #eba03d;margin:1rem 0}
+#zyron-map-precios h2{font-size:1.35rem;line-height:1.3;margin:1.35rem 0 .75rem}
+#zyron-map-precios .casos18{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+#zyron-map-precios .ej18,.p21-detalle{padding:1rem 1.2rem;background:#102a4b;border:1px solid #426184;border-radius:1rem}
+#zyron-map-precios .ej18 h3{color:#ffd75e;line-height:1.4;font-size:1.08rem;margin:0 0 .6rem}
+#zyron-map-precios ol{list-style:decimal;padding-left:1.35rem;margin:0;display:grid;gap:.42rem;font-size:.94rem}
+#zyron-map-precios li::marker{color:#eba03d;font-weight:bold}
+#zyron-map-precios .ej18 p{border-top:1px solid #426184;padding-top:.6rem;font-size:.92rem;margin-bottom:0}
+#zyron-map-precios b,#zyron-services-preview .p21-resumen{color:#ffd75e;font-weight:700}
+#zyron-services-preview .p21-resumen{font-size:.94rem;line-height:1.45;margin:.45rem 0 1.2rem}
+#zyron-services-preview .p21-detalle{background:#0a1f44;margin:.85rem 0}
+.p21-detalle h3{color:#ffd75e;font-size:1.1rem;margin:0}
+.p21-detalle dl{max-width:46rem;margin:.65rem 0 1rem}
+.p21-detalle dl div{display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap;padding:.55rem 0;border-bottom:1px solid #426184}
+.p21-detalle dd{color:#b4edff;font-weight:700;margin:0}
+#zyron-services-preview .zyron-module-proposals summary::marker{color:#eba03d}
+#zyron-services-preview .zyron-module-proposals summary{color:#b4edff}
+#zyron-services-preview .zyron-module-proposals summary strong{color:white}
+@media(max-width:960px){
+  #zyron-map-precios :is(table,tbody,tr,th,td){display:block;width:100%;box-sizing:border-box}
+  #zyron-map-precios thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  #zyron-map-precios tbody th:first-child{width:100%;background:#071932}
+  #zyron-map-precios tbody td{display:grid;grid-template-columns:1fr 1fr;gap:.55rem;padding:.65rem .9rem;font-size:.92rem}
+  #zyron-map-precios tbody td::before{content:attr(data-label);text-align:left;color:#dce8f3}
+  #zyron-map-precios .casos18{grid-template-columns:1fr}
+}
+
+</style>
 </head>
 <body>
 <section id="zyron-services-preview" aria-labelledby="zyron-services-title" tabindex="-1">
@@ -187,21 +244,49 @@
   <a class="zyron-preview-back zyron-preview-map-back" href="#mapa-zyron" data-site-map-open>← Volver a Mapa ZYRON</a>
   <a class="zyron-preview-back zyron-preview-catalog-back" href="#zyron-services-preview">← Volver al catálogo</a>
   <span id="zyron-map-catalog"></span>
+  <section id="zyron-map-precios" tabindex="-1" aria-labelledby="titulo-precios">
+    <div class="p21-top"><h1 id="titulo-precios">Módulos y precios</h1><a href="/">Volver al inicio</a></div>
+    <p>Compara el primer año en USD. Puedes pagar la suscripción cada mes o adelantar los 12 meses.</p>
+    <div class="cmp18"><table aria-label="Tarifas de ZYRON en dólares estadounidenses"><thead><tr><th scope="col">Módulo</th><th scope="col">Pago inicial único</th><th scope="col">Cuota mensual</th><th scope="col">12 meses por adelantado</th><th scope="col">Primer año mes a mes</th><th scope="col">Primer año con prepago</th></tr>
+</thead><tbody><tr><th scope="row">Estándar e Indicadores<small>Por módulo</small></th><td data-label="Pago inicial único"><span>USD 648</span></td><td data-label="Cuota mensual"><span>USD 30</span></td><td data-label="12 meses por adelantado"><span>USD 316,80</span></td><td data-label="Primer año mes a mes"><span>USD 1.008</span></td><td data-label="Primer año con prepago"><span>USD 964,80</span></td></tr>
+<tr><th scope="row"><a href="#zyron-map-educacion">Educación</a><small>Por matrícula</small></th><td data-label="Pago inicial único"><span>Sin entrada</span></td><td data-label="Cuota mensual"><span>USD 5 / estudiante<br>USD 10 / docente</span></td><td data-label="12 meses por adelantado"><span>−12 % sobre 12 cuotas</span></td><td data-label="Primer año mes a mes"><span>Según matrícula</span></td><td data-label="Primer año con prepago"><span>Según matrícula</span></td></tr>
+<tr><th scope="row"><a href="#zyron-map-prospectiva">Planificación Prospectiva Estratégica</a><small>Corporativa · Por empresa</small></th><td data-label="Pago inicial único"><span>USD 1.620</span></td><td data-label="Cuota mensual"><span>USD 120</span></td><td data-label="12 meses por adelantado"><span>USD 1.267,20</span></td><td data-label="Primer año mes a mes"><span>USD 3.060</span></td><td data-label="Primer año con prepago"><span>USD 2.887,20</span></td></tr>
+</tbody></table></div>
+    <p class="p21-nota">El <b>10 % de lanzamiento</b> ya está descontado del pago inicial, que se cobra una sola vez. El <b>12 % por prepago</b> se aplica solo a las 12 cuotas de la suscripción. Al renovar, pagas únicamente la suscripción.</p>
+    <p>La tarifa estándar se aplica por separado a <a href="#zyron-map-financiero">Ganancias y Pérdidas</a>, <a href="#zyron-map-indicadores">Indicadores de Gestión</a>, <a href="#zyron-map-odontologia">Odontología</a>, <a href="#zyron-map-salud">Medicina</a> y <a href="#zyron-map-contabilidad">Contabilidad y Administración</a>.</p>
+    <h2>Ejemplos paso a paso</h2>
+    <div class="casos18"><div class="ej18"><h3>Educación · 100 estudiantes y 10 docentes</h3><ol>
+          <li>Estudiantes · 100 × USD 5 = USD 500 al mes.</li>
+          <li>Docentes · 10 × USD 10 = USD 100 al mes.</li>
+          <li>Cuota mensual · USD 500 + USD 100 = USD 600.</li>
+          <li>Mes a mes · USD 600 × 12 = USD 7.200 al año.</li>
+          <li>Prepago · El 12 % de USD 7.200 es USD 864. USD 7.200 − USD 864 = <b>USD 6.336</b> en un solo pago.</li></ol><p><b>Ahorro por prepago de USD 864.</b> Se mantienen las mismas cantidades durante los 12 meses.</p></div><div class="ej18"><h3>Planificación Prospectiva Estratégica · Una empresa</h3><ol>
+          <li>Puesta en marcha · El 10 % de USD 1.800 es USD 180. USD 1.800 − USD 180 = USD 1.620 por única vez.</li>
+          <li>Mes a mes · USD 120 × 12 = USD 1.440. USD 1.620 + USD 1.440 = <b>USD 3.060</b> el primer año.</li>
+          <li>Prepago · El 12 % de USD 1.440 es USD 172,80. USD 1.440 − USD 172,80 = USD 1.267,20. USD 1.620 + USD 1.267,20 = <b>USD 2.887,20</b> el primer año.</li></ol><p><b>Ahorro adicional de USD 172,80.</b> Ambas modalidades incluyen el descuento de USD 180 en la puesta en marcha.</p></div></div>
+  </section>
   <div class="catalogo-cabecera">
     <div><h1 id="zyron-services-title">Servicios y módulos de ZYRON</h1></div>
-    <a class="zyron-preview-cta" href="https://clientes.zyroninteligencia.com/clientes">Mis módulos</a>
+    <div class="p21-actions"><a class="zyron-preview-cta precio-nav" href="#zyron-map-precios">Módulos y precios</a><a class="zyron-preview-cta" href="https://clientes.zyroninteligencia.com/clientes">Mis módulos</a></div>
   </div>
   <div class="zyron-preview-grid modulos-principales">
     <article id="zyron-map-financiero" tabindex="-1" aria-labelledby="nombre-financiero">
       <span class="zyron-preview-status">En ensayo web</span>
       <h2 id="nombre-financiero">Ganancias y Pérdidas</h2>
       <p>Revisa ingresos, costos y gastos para entender la utilidad del período.</p>
+      <p class="p21-resumen">USD 648 de entrada + USD 30 al mes</p>
       <a class="zyron-preview-cta zyron-module-card-link" href="#zyron-map-financiero" aria-label="Ver ficha de Ganancias y Pérdidas">Ver ficha</a>
       <div class="zyron-module-details">
         <p>Carga el estado de resultados en Excel o PDF. Compara períodos cuando haya datos disponibles y consulta los informes ejecutivo y detallado.</p>
+        <div class="p21-detalle">
+          <h3>Tarifa por módulo</h3>
+          <dl><div><dt>Pago inicial con 10 % de descuento</dt><dd>USD 720 − USD 72 = USD 648</dd></div><div><dt>Cuota mensual</dt><dd>USD 30</dd></div><div><dt>12 meses por adelantado con 12 % de descuento</dt><dd>USD 316,80</dd></div><div><dt>Primer año mes a mes</dt><dd>USD 1.008</dd></div><div><dt>Primer año con prepago</dt><dd>USD 964,80</dd></div></dl>
+          <a class="p21-volver" href="#zyron-map-precios">Comparar todas las tarifas</a>
+        </div>
         <p class="acceso-info">Acceso por invitación. Inicia sesión con tu cuenta de ensayo y usa solo datos ficticios.</p>
         <div class="detalle-acciones">
-          <a class="zyron-preview-cta" href="https://pruebas.zyroninteligencia.com/finanzas/ganancias-y-perdidas">Abrir Ganancias y Pérdidas</a>
+          <a class="zyron-preview-cta" href="/#contacto">Solicitar cotización</a>
+          <a class="zyron-preview-back" href="https://pruebas.zyroninteligencia.com/finanzas/ganancias-y-perdidas">Abrir Ganancias y Pérdidas</a>
           <a class="zyron-preview-back" href="#zyron-services-preview">Volver a los módulos</a>
         </div>
       </div>
@@ -210,12 +295,19 @@
       <span class="zyron-preview-status">En ensayo web</span>
       <h2 id="nombre-indicadores">Indicadores de Gestión</h2>
       <p>Compara los resultados de tu organización con sus metas y detecta desviaciones.</p>
+      <p class="p21-resumen">USD 648 de entrada + USD 30 al mes</p>
       <a class="zyron-preview-cta zyron-module-card-link" href="#zyron-map-indicadores" aria-label="Ver ficha de Indicadores de Gestión">Ver ficha</a>
       <div class="zyron-module-details">
         <p>Revisa los indicadores del período, identifica las brechas con el semáforo de cumplimiento y consulta las acciones de seguimiento.</p>
+        <div class="p21-detalle">
+          <h3>Tarifa por módulo</h3>
+          <dl><div><dt>Pago inicial con 10 % de descuento</dt><dd>USD 720 − USD 72 = USD 648</dd></div><div><dt>Cuota mensual</dt><dd>USD 30</dd></div><div><dt>12 meses por adelantado con 12 % de descuento</dt><dd>USD 316,80</dd></div><div><dt>Primer año mes a mes</dt><dd>USD 1.008</dd></div><div><dt>Primer año con prepago</dt><dd>USD 964,80</dd></div></dl>
+          <a class="p21-volver" href="#zyron-map-precios">Comparar todas las tarifas</a>
+        </div>
         <p class="acceso-info">Acceso por invitación. Inicia sesión con tu cuenta de ensayo y usa solo datos ficticios.</p>
         <div class="detalle-acciones">
-          <a class="zyron-preview-cta" href="https://pruebas.zyroninteligencia.com/indicadores-gestion/menu">Abrir Indicadores de Gestión</a>
+          <a class="zyron-preview-cta" href="/#contacto">Solicitar cotización</a>
+          <a class="zyron-preview-back" href="https://pruebas.zyroninteligencia.com/indicadores-gestion/menu">Abrir Indicadores de Gestión</a>
           <a class="zyron-preview-back" href="#zyron-services-preview">Volver a los módulos</a>
         </div>
       </div>
@@ -224,12 +316,19 @@
       <span class="zyron-preview-status">En ensayo web · En revisión</span>
       <h2 id="nombre-educacion">Educación</h2>
       <p>Organiza la matrícula, la asistencia y las evaluaciones de cada estudiante.</p>
+      <p class="p21-resumen">Sin entrada · USD 5 por estudiante y USD 10 por docente al mes</p>
       <a class="zyron-preview-cta zyron-module-card-link" href="#zyron-map-educacion" aria-label="Ver ficha de Educación">Ver ficha</a>
       <div class="zyron-module-details">
         <p>El ensayo web incorpora Educación 28, en revisión. La versión 26 sigue siendo la referencia aprobada. Consulta la planificación académica, los expedientes y los informes por nivel.</p>
+        <div class="p21-detalle">
+          <h3>Ejemplo con 100 estudiantes activos y 10 docentes habilitados</h3>
+          <dl><div><dt>Pago inicial</dt><dd>Sin entrada</dd></div><div><dt>Cuota mensual</dt><dd>USD 600</dd></div><div><dt>12 meses por adelantado con 12 % de descuento</dt><dd>USD 6.336</dd></div><div><dt>Primer año mes a mes</dt><dd>USD 7.200</dd></div><div><dt>Primer año con prepago</dt><dd>USD 6.336</dd></div></dl>
+          <a class="p21-volver" href="#zyron-map-precios">Comparar todas las tarifas</a>
+        </div>
         <p class="acceso-info">Acceso por invitación. Inicia sesión con tu cuenta de ensayo y usa solo datos ficticios.</p>
         <div class="detalle-acciones">
-          <a class="zyron-preview-cta" href="https://pruebas.zyroninteligencia.com/educacion">Abrir Educación</a>
+          <a class="zyron-preview-cta" href="/#contacto">Solicitar cotización</a>
+          <a class="zyron-preview-back" href="https://pruebas.zyroninteligencia.com/educacion">Abrir Educación</a>
           <a class="zyron-preview-back" href="#zyron-services-preview">Volver a los módulos</a>
         </div>
       </div>
@@ -238,12 +337,19 @@
       <span class="zyron-preview-status">En ensayo web</span>
       <h2 id="nombre-odontologia">Odontología</h2>
       <p>Gestiona la agenda de citas, el odontograma y el expediente de cada paciente.</p>
+      <p class="p21-resumen">USD 648 de entrada + USD 30 al mes</p>
       <a class="zyron-preview-cta zyron-module-card-link" href="#zyron-map-odontologia" aria-label="Ver ficha de Odontología">Ver ficha</a>
       <div class="zyron-module-details">
         <p>Consulta estudios, prepara presupuestos y revisa los informes de atención dental. La versión 21 está aprobada como referencia local.</p>
+        <div class="p21-detalle">
+          <h3>Tarifa por módulo</h3>
+          <dl><div><dt>Pago inicial con 10 % de descuento</dt><dd>USD 720 − USD 72 = USD 648</dd></div><div><dt>Cuota mensual</dt><dd>USD 30</dd></div><div><dt>12 meses por adelantado con 12 % de descuento</dt><dd>USD 316,80</dd></div><div><dt>Primer año mes a mes</dt><dd>USD 1.008</dd></div><div><dt>Primer año con prepago</dt><dd>USD 964,80</dd></div></dl>
+          <a class="p21-volver" href="#zyron-map-precios">Comparar todas las tarifas</a>
+        </div>
         <p class="acceso-info">Acceso por invitación. Inicia sesión con tu cuenta de ensayo y usa solo datos ficticios.</p>
         <div class="detalle-acciones">
-          <a class="zyron-preview-cta" href="https://pruebas.zyroninteligencia.com/odontologia/">Abrir Odontología</a>
+          <a class="zyron-preview-cta" href="/#contacto">Solicitar cotización</a>
+          <a class="zyron-preview-back" href="https://pruebas.zyroninteligencia.com/odontologia/">Abrir Odontología</a>
           <a class="zyron-preview-back" href="#zyron-services-preview">Volver a los módulos</a>
         </div>
       </div>
@@ -252,12 +358,19 @@
       <span class="zyron-preview-status">En desarrollo</span>
       <h2 id="nombre-salud">Medicina</h2>
       <p>Prueba Cardiología, desde la historia clínica hasta el seguimiento del paciente.</p>
+      <p class="p21-resumen">USD 648 de entrada + USD 30 al mes</p>
       <a class="zyron-preview-cta zyron-module-card-link" href="#zyron-map-salud" aria-label="Ver ficha de Medicina">Ver ficha</a>
       <div class="zyron-module-details">
         <p>Solo Cardiología está habilitada para pruebas. Medicina General, Traumatología y Gastroenterología continúan en desarrollo.</p>
+        <div class="p21-detalle">
+          <h3>Tarifa por módulo</h3>
+          <dl><div><dt>Pago inicial con 10 % de descuento</dt><dd>USD 720 − USD 72 = USD 648</dd></div><div><dt>Cuota mensual</dt><dd>USD 30</dd></div><div><dt>12 meses por adelantado con 12 % de descuento</dt><dd>USD 316,80</dd></div><div><dt>Primer año mes a mes</dt><dd>USD 1.008</dd></div><div><dt>Primer año con prepago</dt><dd>USD 964,80</dd></div></dl>
+          <a class="p21-volver" href="#zyron-map-precios">Comparar todas las tarifas</a>
+        </div>
         <p class="acceso-info">Acceso por invitación. Inicia sesión con tu cuenta de ensayo y usa solo datos ficticios.</p>
         <div class="detalle-acciones">
-          <a class="zyron-preview-cta" href="https://pruebas.zyroninteligencia.com/medicina/">Abrir Medicina</a>
+          <a class="zyron-preview-cta" href="/#contacto">Solicitar demostración</a>
+          <a class="zyron-preview-back" href="https://pruebas.zyroninteligencia.com/medicina/">Abrir Medicina</a>
           <a class="zyron-preview-back" href="#zyron-services-preview">Volver a los módulos</a>
         </div>
       </div>
@@ -266,12 +379,19 @@
       <span class="zyron-preview-status">07 aprobada · Validación web pendiente</span>
       <h2 id="nombre-contabilidad">Contabilidad y Administración</h2>
       <p>Revisa ingresos, gastos, cuentas por cobrar y pagar, tesorería y presupuesto.</p>
+      <p class="p21-resumen">USD 648 de entrada + USD 30 al mes</p>
       <a class="zyron-preview-cta zyron-module-card-link" href="#zyron-map-contabilidad" aria-label="Ver ficha de Contabilidad y Administración">Ver ficha</a>
       <div class="zyron-module-details">
         <p>La versión 07 está aprobada. Queda pendiente la validación web en Hostinger. Carga archivos, compara meses y revisa los informes ejecutivo y global. La IA y los escenarios de licencia son simulados.</p>
+        <div class="p21-detalle">
+          <h3>Tarifa por módulo</h3>
+          <dl><div><dt>Pago inicial con 10 % de descuento</dt><dd>USD 720 − USD 72 = USD 648</dd></div><div><dt>Cuota mensual</dt><dd>USD 30</dd></div><div><dt>12 meses por adelantado con 12 % de descuento</dt><dd>USD 316,80</dd></div><div><dt>Primer año mes a mes</dt><dd>USD 1.008</dd></div><div><dt>Primer año con prepago</dt><dd>USD 964,80</dd></div></dl>
+          <a class="p21-volver" href="#zyron-map-precios">Comparar todas las tarifas</a>
+        </div>
         <p class="acceso-info">Acceso por invitación. Inicia sesión con tu cuenta de ensayo y usa solo datos ficticios.</p>
         <div class="detalle-acciones">
-          <a class="zyron-preview-cta" href="https://pruebas.zyroninteligencia.com/contabilidad/">Abrir Contabilidad</a>
+          <a class="zyron-preview-cta" href="/#contacto">Solicitar demostración</a>
+          <a class="zyron-preview-back" href="https://pruebas.zyroninteligencia.com/contabilidad/">Abrir Contabilidad</a>
           <a class="zyron-preview-back" href="#zyron-services-preview">Volver a los módulos</a>
         </div>
       </div>
@@ -280,10 +400,16 @@
       <span class="zyron-preview-status">En ensayo</span>
       <h2 id="nombre-prospectiva">Planificación Prospectiva Estratégica</h2>
       <p>Compara abrir otra sede, ampliar la actual o esperar. Convierte la decisión en un plan de seguimiento.</p>
+      <p class="p21-resumen">USD 1.620 de entrada + USD 120 al mes por empresa</p>
       <a class="zyron-preview-cta zyron-module-card-link" href="#zyron-map-prospectiva" aria-label="Ver ficha de Planificación Prospectiva Estratégica">Ver ficha</a>
       <div class="zyron-module-details">
         <p>Con el método de Michel Godet, analiza los factores que pueden cambiar el futuro de tu organización. Compara escenarios y define acciones, responsables, presupuesto y señales de seguimiento.</p>
-        <p class="acceso-info"><strong>USD 1.620 el primer año y USD 1.200 de renovación anual.</strong> Solicita una demostración en el formulario de contacto.</p>
+        <div class="p21-detalle">
+          <h3>Tarifa por empresa</h3>
+          <dl><div><dt>Pago inicial con 10 % de descuento</dt><dd>USD 1.800 − USD 180 = USD 1.620</dd></div><div><dt>Cuota mensual</dt><dd>USD 120</dd></div><div><dt>12 meses por adelantado con 12 % de descuento</dt><dd>USD 1.267,20</dd></div><div><dt>Primer año mes a mes</dt><dd>USD 3.060</dd></div><div><dt>Primer año con prepago</dt><dd>USD 2.887,20</dd></div></dl>
+          <a class="p21-volver" href="#zyron-map-precios">Comparar todas las tarifas</a>
+        </div>
+        <p class="acceso-info">Solicita una demostración en el formulario de contacto.</p>
         <div class="detalle-acciones">
           <a class="zyron-preview-cta" href="/#contacto">Solicitar demostración</a>
           <a class="zyron-preview-back" href="#zyron-services-preview">Volver a los módulos</a>
@@ -364,8 +490,8 @@
     <p id="zyron-map-licencias">Solo para administradores de ZYRON · <a class="zyron-preview-back" href="https://clientes.zyroninteligencia.com/administracion">Portal de clientes y licencias</a></p>
   </div>
   <section class="zyron-module-proposals" aria-labelledby="zyron-module-proposals-title">
-    <h2 id="zyron-module-proposals-title">Catálogo de ZYRON Sectores</h2>
-    <p>23 sectores y 109 pantallas verificadas para pruebas básicas con datos ficticios. El catálogo muestra las funciones disponibles en el piloto.</p>
+    <h2 id="zyron-module-proposals-title">Módulos en construcción</h2>
+    <p>23 sectores · 109 funciones en prueba. Abre cada sector para consultar sus funciones. Estos módulos aún no están a la venta.</p>
     <p><strong>Ensayo web restringido.</strong> Pide una invitación para usar una cuenta ficticia.</p>
     <div class="zyron-preview-grid">
       <article data-zyron-sector="legal">
@@ -646,6 +772,7 @@
       <img class="prototype-image" src="assets/zyron-home-reference.png" alt="ZYRON - Inteligencia para transformar el futuro" loading="eager" decoding="sync" fetchpriority="high" />
       <div class="mobile-hero" aria-label="ZYRON - Inteligencia para transformar el futuro">
         <img class="mobile-hero-brand" src="assets/zyron-logo-preview.png" alt="ZYRON - Inteligencia para transformar el futuro" />
+        <a class="precio-directo" href="#zyron-map-precios">Módulos y precios</a>
         <div class="mobile-hero-copy">
           <p class="mobile-hero-eyebrow">Ecosistema Internacional ZYRON®</p>
           <h1>Potenciar la inteligencia para <span>transformar</span> el futuro</h1>
@@ -673,6 +800,7 @@
           <a href="#metodologias">Metodologías</a>
           <a href="#academia">Academia</a>
           <a href="#recursos">Recursos</a>
+          <a class="precio-nav" href="#zyron-map-precios">Módulos y precios</a>
           <a class="zyron-services-mobile-link" href="#zyron-services-callout">Servicios y módulos</a>
           <a href="#contacto">Contacto</a>
           <a href="#institucional">Área Institucional</a>
@@ -708,6 +836,7 @@
       <a href="#metodologias">Metodologías</a>
       <a href="#academia">Academia</a>
       <a href="#zyron-ai-lab">AI Lab</a>
+      <a class="precio-nav" href="#zyron-map-precios">Módulos y precios</a>
       <a href="#zyron-services-callout">Servicios y módulos</a>
       <a href="#recursos">Recursos</a>
       <a href="#contacto">Contacto</a>
@@ -724,6 +853,7 @@
         <p><strong class="zyron-keyword">Líneas sectoriales diseñadas:</strong> Legal, Fitness, Restaurantes, Farmacias, Negocios e Inmobiliario.</p>
         <p><strong class="zyron-keyword">Otros sectores propuestos:</strong> Hoteles y turismo, Transporte y logística, Industria y manufactura, Recursos humanos, Talleres y servicios técnicos, Agricultura y ganadería, Construcción y proyectos, Servicios profesionales y consultoría, y Veterinarias y cuidado animal, Organizaciones Públicas, Petróleo y Energía y Gestión Ambiental, entre otros.</p>
       </div>
+      <a class="zyron-preview-cta precio-nav" href="#zyron-map-precios">Módulos y precios</a>
       <a class="zyron-preview-cta" href="#zyron-services-preview">Ver servicios y módulos <span aria-hidden="true">→</span></a>
     </section>
     <section id="inicio" class="floating-features" aria-label="Ventanas principales del ecosistema ZYRON">
@@ -1716,6 +1846,7 @@
     <div class="site-search-results" data-site-search-results aria-live="polite"></div>
     <div class="site-map-grid">
       <section><h3>Servicios y módulos de ZYRON</h3>
+        <a href="#zyron-map-precios" data-site-map-link data-search-terms="Compara tarifas, cuotas mensuales, descuentos y precios de los módulos de ZYRON.">Módulos y precios</a>
         <a href="#zyron-map-catalog" data-site-map-link data-search-terms="Servicios y módulos de ZYRON">Servicios y módulos de ZYRON</a>
 
 
@@ -1845,7 +1976,8 @@
       if (hash.startsWith("#zyron-map-")) {
         event.preventDefault();
         event.stopPropagation();
-        if (link.matches("[data-site-map-link]")) document.querySelector(".site-map-modal__close")?.click();
+        if (link.closest(".primary-nav")) document.querySelector(".mobile-menu-toggle[aria-expanded=true]")?.click();
+        if (link.matches("[data-site-map-link], .site-search-result")) document.querySelector(".site-map-modal__close")?.click();
         window.location.hash = hash;
         return;
       }
