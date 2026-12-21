@@ -29,13 +29,18 @@ d.innerHTML=`
 const view=get('zc-scroll'),needle=get('zc-q'),mode=get('zc-mod'),state=get('zc-state'),sec=get('zc-sec'),pick=get('zc-pick'),wide=get('zc-wide'),toggle=get('zc-toggle')
 const mobile=matchMedia('(max-width: 760px)'),selected=new Set(),find=id=>all.find(x=>x.id===id)
 const btn=(m,title)=>'<button class="zc-action" data-act="'+m.id+'">'+title+'</button>'
+const plans=new Map()
+function current(m){
+ const i=plans.get(m.id)||0
+ return '<strong class="zc-today">Hoy '+m.q.monthly[i][2]+'</strong>'+(i?'Con prepago anual':'Con primera cuota')+' e IVA del '+m.q.rate+' %.'
+}
 const quote=m=>{
  if(!m.q)return '<b>Por confirmar</b><br>Sin tarifa de venta.'
  const q=m.q
  return (m.venta?'':'<b>Solo referencia</b><br>')+
  (m.edu?'Sin entrada. Al mes, '+m.edu[0]+' por estudiante activo y '+m.edu[1]+' por docente habilitado.<br>Con 100 y 10, respectivamente, el prepago es '+q.annual+'.':
  'Entrada <b>'+q.entry+'</b><br>Al mes <b>'+q.month+'</b>'+(m.id==='indicadores'?' por empresa':'')+'<br>12 meses <b>'+q.annual+'</b>')+
- (m.venta?'<strong class="zc-today">Hoy '+q.monthly[0][2]+'</strong>Con primera cuota e IVA del '+q.rate+' %.':'<br>Sin cobro en el piloto.')
+ (m.venta?'<span data-current>'+current(m)+'</span>':'<br>Sin cobro en el piloto.')
 }
 function fields(m){
  const list=m.functions, more=m.extra||[], dev=m.status==='En desarrollo'
@@ -57,6 +62,11 @@ function quoteForm(m){
 }
 function showTotal(form){
  const m=find(form.dataset.id),q=m.q,i=form.querySelector('select').selectedIndex,[base,iva,total]=q.monthly[i]
+ plans.set(m.id,i)
+ const summary=form.closest('[data-module]').querySelector('[data-current]')
+ summary.hidden=true
+ summary.innerHTML=current(m)
+ form.querySelector('div').setAttribute('aria-live','polite')
  form.querySelector('div').innerHTML='Entrada '+q.entry+'<br>'+(i?'Prepago '+q.annual:'Cuota '+q.month)+'<br>Base '+base+'<br>IVA '+q.rate+' % · '+iva+'<strong class="zc-today">Hoy '+total+'</strong>'
 }
 let only=false
@@ -88,7 +98,7 @@ function refresh(){arrows()
  get('zc-help').textContent=only?'Comparación seleccionada':selected.size<2?'Marca dos o más módulos para verlos juntos.':'Pulsa Comparar selección para verlos juntos.'
  view.querySelectorAll('[data-choice]').forEach(x=>x.closest('[data-module]').classList.toggle('chosen',x.checked))
 }
-function reset(){only=false;needle.value=sec.value=state.value=mode.value='';selected.clear();render();needle.focus()}
+function reset(){only=false;needle.value=sec.value=state.value=mode.value='';selected.clear();plans.clear();render();needle.focus()}
 function open(){
  if(d.open)return
  d.showModal();document.documentElement.classList.add('zc-lock');render();(mobile.matches?get('zc-x'):needle).focus()
@@ -103,7 +113,7 @@ function request(m,i=0){
  location.hash='contacto'
  setTimeout(()=>{form.scrollIntoView({block:'center'});form.elements.nombre.focus({preventScroll:true})},240)
 }
-document.addEventListener('click',e=>{const a=e.target.closest('[data-solicitar]');if(a){e.preventDefault();request(find(a.dataset.solicitar))}})
+document.addEventListener('click',e=>{const a=e.target.closest('[data-solicitar]');if(a){e.preventDefault();request(find(a.dataset.solicitar),plans.get(a.dataset.solicitar)||0)}})
 op.addEventListener('click',open)
 get('zc-x').onclick=()=>d.close()
 d.addEventListener('close',()=>{document.documentElement.classList.remove('zc-lock');if(new URL(location.href).searchParams.has('comparar')){const u=new URL(location.href);u.searchParams.delete('comparar');history.replaceState(null,'',u)}})
@@ -127,8 +137,8 @@ view.onclick=e=>{
  const m=find(b.dataset.act)
  if(!m.venta)return request(m)
  let form=b.nextElementSibling
- if(form?.tagName==='FORM'){form.remove();b.textContent='Cotizar';return}
- b.insertAdjacentHTML('afterend',quoteForm(m));b.textContent='Cerrar cálculo';form=b.nextElementSibling;showTotal(form);form.querySelector('select').focus()
+ if(form?.tagName==='FORM'){b.closest('[data-module]').querySelector('[data-current]').hidden=false;form.remove();b.textContent='Cotizar';return}
+ b.insertAdjacentHTML('afterend',quoteForm(m));b.textContent='Cerrar cálculo';form=b.nextElementSibling;form.querySelector('select').selectedIndex=plans.get(m.id)||0;showTotal(form);form.querySelector('select').focus()
 }
 view.onsubmit=e=>{e.preventDefault();request(find(e.target.dataset.id),e.target.querySelector('select').selectedIndex)}
 mobile.addEventListener('change',()=>{if(d.open)render()})
