@@ -1,4 +1,4 @@
-﻿const contactForm = document.querySelector(".contact-form");
+const contactForm = document.querySelector(".contact-form");
 const quickNav = document.querySelector(".quick-nav");
 const quickLinks = document.querySelectorAll(".quick-nav a");
 const mobileMenuToggle = document.querySelector(".mobile-menu-toggle");
@@ -290,24 +290,64 @@ window.addEventListener("load", updateQuickNav);
 window.addEventListener("load", resetQuickNavStart);
 
 if (contactForm) {
-  contactForm.addEventListener("submit", (event) => {
+  const box = contactForm.querySelector('#resultado-correo');
+  const bodyField = contactForm.elements.mensaje;
+  const service = contactForm.elements.servicio;
+  const to = contactForm.dataset.buzon;
+  const wa = contactForm.querySelector('.whatsapp-cta');
+  const waInitial = wa.href;
+  const route = document.getElementById('ruta-contacto');
+  const steps = contactForm.querySelector('#pasos-contacto');
+  const summary = contactForm.querySelector('#resumen-contacto');
+  const labels = [['Nombre','nombre'],['Empresa','empresa'],['Cargo','cargo'],['País o ciudad','pais'],['Correo','correo'],['WhatsApp','whatsapp'],['Servicio','servicio']];
+  function refreshContact() {
+    const quote = service.value === 'Cotización de módulo';
+    const demo = service.value === 'Demostración de módulo';
+    if (bodyField.dataset.zc && (service.value !== bodyField.dataset.type)) {
+      bodyField.value = bodyField.value.split('\n').filter(a=>a!==bodyField.dataset.zc).join('\n');
+      delete bodyField.dataset.zc;
+    }
+    const selected = bodyField.dataset.zc && bodyField.value.includes(bodyField.dataset.zc) ? bodyField.dataset.zc : '';
+    summary.textContent = selected;
+    summary.hidden = !selected;
+    route.hidden = !quote && !demo;
+    steps.textContent = quote ? route.dataset.quote : route.dataset.demo;
+    wa.href = selected ? waInitial.split('?')[0]+'?text='+encodeURIComponent(selected) : waInitial;
+    box.hidden = true;
+  }
+  service.addEventListener('change', refreshContact);
+  contactForm.addEventListener('input',refreshContact);
+  refreshContact();
+  contactForm.addEventListener('submit', event => {
     event.preventDefault();
     const data = new FormData(contactForm);
-    const subject = "Solicitud de asesoría, consultoría o formación ZYRON";
-    const body = [
-      `Nombre: ${data.get("nombre") || ""}`,
-      `Empresa / institución: ${data.get("empresa") || ""}`,
-      `Cargo: ${data.get("cargo") || ""}`,
-      `País / ciudad: ${data.get("pais") || ""}`,
-      `Correo: ${data.get("correo") || ""}`,
-      `WhatsApp: ${data.get("whatsapp") || ""}`,
-      `Servicio requerido: ${data.get("servicio") || ""}`,
-      "",
-      "Mensaje:",
-      data.get("mensaje") || ""
-    ].join("\\n");
-
-    window.location.href = `mailto:hizquier@gmail.com?cc=henryizquierdo2025@gmail.com&subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    const subject = (service.value || 'Solicitud')+' · ZYRON';
+    const message = labels.filter(([,field])=>data.get(field)).map(([label,field])=>label+': '+data.get(field)).join('\n')+'\n\n'+bodyField.value.trim();
+    const params = new URLSearchParams({view:'cm',fs:'1',to,su:subject,body:message});
+    const link = contactForm.action+'?'+params;
+    const fallback = box.querySelector('textarea');
+    fallback.value = 'Para: '+to+'\nAsunto: '+subject+'\n\n'+message;
+    box.hidden = false;
+    const status = box.querySelector('[role=status]');
+    status.textContent = 'Solicitud preparada. Revisa el borrador y pulsa Enviar en Gmail. La recepción queda pendiente hasta que ZYRON te responda.';
+    if(link.length < 7500) {
+      try {window.open(link, '_blank', 'noopener,noreferrer');}
+      catch {status.textContent='Gmail no se abrió. Copia la solicitud y envíala desde tu correo.'}
+    } else {
+      status.textContent='El texto es demasiado largo para abrirlo en Gmail. Copia la solicitud completa y envíala desde tu correo.';
+    }
+    box.scrollIntoView({block:'nearest'});
+  });
+  box.querySelector('button').addEventListener('click',async()=>{
+    const field = box.querySelector('textarea');
+    const status = box.querySelector('[role=status]');
+    try {
+      await navigator.clipboard.writeText(field.value);
+      status.textContent='Solicitud copiada. Pégala en tu correo y envíala a '+to+'.';
+    } catch {
+      field.focus();field.select();
+      status.textContent='Seleccionamos el texto. Cópialo y envíalo a '+to+'.';
+    }
   });
 }
 

@@ -111,3 +111,26 @@
 }
 @media(max-width:760px){#zc-dialog #zc-pages{display:none}#zc-dialog .zc-card[open]>summary{position:sticky;top:0;background:#102a4b;z-index:1;box-shadow:0 6px 12px #07193280;padding-block:6px}#zc-dialog .zc-card[open]>summary .zc-sector{margin-top:3px}#zc-scroll{scroll-padding-top:126px}}
 
+#zc-dialog .zc-steps,#zc-dialog .zc-separate{display:block;font-size:13px;margin:10px 0;color:#d4eafa}
+#zc-dialog .zc-steps b{display:block;margin-bottom:4px;color:#ffd75e}
+#zc-dialog .zc-separate{font-weight:650}
+#zc-dialog .zc-quick{color:#ffd75e;font-size:13px;display:block;margin-top:3px}
+#zc-dialog .zc-extra summary{line-height:1.55}
+#zc-dialog .zc-card[open] .zc-quick{display:none}
+#zc-dialog .zc-card .zc-select,#zc-dialog .zc-select,#zc-dialog .zc-card a{min-height:44px}
+#zc-dialog .zc-card a{display:flex;align-items:center}
+#zc-dialog .zc-card .zc-action{min-height:44px}
+#zc-dialog .zc-calc-rows{line-height:1.65}
+#zc-dialog .zc-card .zc-calc select{font-size:16px}
+#zyron-services-preview .zc-related{border-left:3px solid #eba03d;padding-left:12px;margin:14px 0;color:#d9ecfd;font-size:15px;line-height:1.55}
+#zyron-services-preview .zc-related a{display:inline-block;text-decoration:underline;color:#b4edff}
+#contacto .contact-form{scroll-margin-top:94px}
+#contacto [hidden]{display:none!important}
+#contacto :is(#ruta-contacto,#aviso-correo,#resultado-correo){grid-column:1/-1;border-radius:12px;font-size:15px;line-height:1.52;padding:14px 16px;margin:0;text-align:left;background:#102a4b;border:1px solid #426184;color:#f2f8ff;overflow-wrap:anywhere;min-width:0}
+#contacto #ruta-contacto b,#contacto #resumen-contacto,#contacto #aviso-correo strong,#contacto #resultado-correo strong{display:block;color:#ffda69;margin-bottom:5px}
+#contacto #resumen-contacto{color:white;border-bottom:1px solid #426184;padding-bottom:10px;margin-bottom:9px}
+#contacto #resultado-correo p{color:#e5f4ff;font-size:15px;line-height:1.52;margin:10px 0}
+#contacto #resultado-correo textarea{display:block;width:100%;margin-bottom:10px;max-height:160px}
+#contacto #resultado-correo button{width:auto;padding:10px 14px;min-height:44px}
+@media(max-width:760px){#contacto .contact-form{padding:14px;grid-template-columns:minmax(0,1fr)!important}#contacto #ruta-contacto,#contacto #aviso-correo{font-size:14px}#contacto .contact-form>*{min-width:0}}
+
