@@ -227,6 +227,12 @@
 #zyron-services-preview .zyron-module-proposals summary::marker{color:#eba03d}
 #zyron-services-preview .zyron-module-proposals summary{color:#b4edff}
 #zyron-services-preview .zyron-module-proposals summary strong{color:white}
+#zyron-map-modulos{scroll-margin-top:1.25rem}
+#zyron-map-modulos details{scroll-margin-top:2rem}
+#zyron-map-modulos details:target{outline:2px solid #ffd75e;outline-offset:6px;border-radius:.5rem}
+#zyron-map-modulos .etapa36,#zyron-map-modulos .cuenta36{display:block;font-size:.9rem;line-height:1.45;font-weight:500;margin-top:.4rem;color:#b4edff}
+#zyron-map-modulos .cuenta36{color:#e5f4ff;font-size:.86rem}
+.zyron-preview-status.oferta37{color:#ffd75e;border-color:#c39149}
 @media(max-width:960px){
   #zyron-map-precios :is(table,tbody,tr,th,td){display:block;width:100%;box-sizing:border-box}
   #zyron-map-precios thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
@@ -237,30 +243,35 @@
 }
 
 </style>
-<link rel="stylesheet" href="css/comparar34.css?v=35"></head>
+<link rel="stylesheet" href="css/comparar34.css?v=35"><style>
+body a.guia-compra35,#zyron-map-precios a.guia-compra35{display:inline-block;box-sizing:border-box;max-width:100%;padding:.65rem .95rem;border:1px solid #ffd75e;border-radius:10px;color:#ffd75e;background:#102a4b;font:700 1rem/1.35 "Segoe UI",sans-serif;text-align:center;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+body a.guia-compra35:focus-visible,body a.guia-compra35:hover,#zyron-map-precios a.guia-compra35:hover{color:#071932;background:#ffd75e;outline:2px solid white;outline-offset:2px}
+.zc-calc a.guia-compra35{margin:.5rem 0 0 .35rem}
+@media(max-width:640px){.zc-calc a.guia-compra35{margin:.6rem 0 0;width:100%}.zc-intro{flex-wrap:wrap}}
+</style></head>
 <body>
 <section id="zyron-services-preview" aria-labelledby="zyron-services-title" tabindex="-1">
   <a class="zyron-preview-back zyron-preview-service-back" href="#zyron-services-callout">← Volver a servicios y módulos</a>
   <a class="zyron-preview-back zyron-preview-map-back" href="#mapa-zyron" data-site-map-open>← Volver a Mapa ZYRON</a>
   <a class="zyron-preview-back zyron-preview-catalog-back" href="#zyron-services-preview">← Volver al catálogo</a>
-  <span id="zyron-map-catalog"></span>
+  <span id="zyron-map-catalog"></span><span id="zyron-map-validacion"></span>
   <section id="zyron-map-precios" tabindex="-1" aria-labelledby="titulo-precios">
     <div class="p21-top"><h1 id="titulo-precios">Módulos y precios</h1><a href="/">Volver al inicio</a></div>
-    <div class="zc-intro"><p>Consulta funciones, requisitos y costos de los 32 módulos. Elige dos o más para compararlos.</p><button id="zc-open" type="button" aria-haspopup="dialog"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="8" height="16" rx="2"/><rect x="14" y="4" width="8" height="16" rx="2"/><path d="M2 9h8m4 0h8"/></svg>Comparar todos los módulos</button></div><p>Importes en USD antes del IVA. Para Venezuela, el comparador incluye el IVA en el total de hoy. Las tarifas de pilotos son solo referencias.</p>
+    <div class="zc-intro"><p>Consulta los 32 módulos. Selecciona <strong>Disponible</strong> en el filtro de estado para ver cuáles puedes contratar.</p><button id="zc-open" type="button" aria-haspopup="dialog"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="8" height="16" rx="2"/><rect x="14" y="4" width="8" height="16" rx="2"/><path d="M2 9h8m4 0h8"/></svg>Comparar todos los módulos</button><a class="guia-compra35" href="manual-del-comprador-zyron.pdf" target="_blank" rel="noopener" aria-label="Cómo comprar módulos (PDF, abre en otra pestaña)">Cómo comprar módulos</a></div><p>Importes en USD antes del IVA. Para Venezuela, el comparador incluye el IVA en el total de hoy. Los importes de los módulos no disponibles son de referencia.</p>
     <div class="cmp18"><table aria-label="Tarifas de ZYRON en dólares estadounidenses"><thead><tr><th scope="col">Módulo</th><th scope="col">Pago inicial único</th><th scope="col">Cuota mensual</th><th scope="col">Prepago de 12 cuotas (−12 %)</th><th scope="col">Primer año mes a mes</th><th scope="col">Primer año con prepago</th></tr>
-</thead><tbody><tr><th scope="row"><a href="#zyron-map-financiero">Ganancias y Pérdidas</a><small>Por módulo</small></th><td data-label="Pago inicial único"><span>USD 648</span></td><td data-label="Cuota mensual"><span>USD 30</span></td><td data-label="Prepago de 12 cuotas (−12 %)"><span>USD 316,80</span></td><td data-label="Primer año mes a mes"><span>USD 1.008</span></td><td data-label="Primer año con prepago"><span>USD 964,80</span></td></tr><tr><th scope="row"><a href="#zyron-map-indicadores">Indicadores de Gestión</a><small>Web</small></th><td data-label="Pago inicial único"><span>USD 648</span></td><td data-label="Cuota mensual"><span>USD 30</span></td><td data-label="Prepago de 12 cuotas (−12 %)"><span>USD 316,80</span></td><td data-label="Primer año mes a mes"><span>USD 1.008</span></td><td data-label="Primer año con prepago"><span>USD 964,80</span></td></tr><tr><th scope="row"><a href="#zyron-map-educacion">Educación</a><small>Referencia por matrícula</small></th><td data-label="Pago inicial único"><span>Sin entrada</span></td><td data-label="Cuota mensual"><span>USD 5 / estudiante<br>USD 10 / docente</span></td><td data-label="Prepago de 12 cuotas (−12 %)"><span>−12 % sobre 12 cuotas</span></td><td data-label="Primer año mes a mes"><span>Según matrícula</span></td><td data-label="Primer año con prepago"><span>Según matrícula</span></td></tr><tr><th scope="row"><a href="#zyron-map-prospectiva">Planificación Prospectiva Estratégica</a><small>Referencia por empresa</small></th><td data-label="Pago inicial único"><span>USD 1.620</span></td><td data-label="Cuota mensual"><span>USD 120</span></td><td data-label="Prepago de 12 cuotas (−12 %)"><span>USD 1.267,20</span></td><td data-label="Primer año mes a mes"><span>USD 3.060</span></td><td data-label="Primer año con prepago"><span>USD 2.887,20</span></td></tr></tbody></table></div>
+</thead><tbody><tr><th scope="row"><a href="#zyron-map-financiero">Ganancias y Pérdidas</a><small>Disponible · Por módulo</small></th><td data-label="Pago inicial único"><span>USD 648</span></td><td data-label="Cuota mensual"><span>USD 30</span></td><td data-label="Prepago de 12 cuotas (−12 %)"><span>USD 316,80</span></td><td data-label="Primer año mes a mes"><span>USD 1.008</span></td><td data-label="Primer año con prepago"><span>USD 964,80</span></td></tr><tr><th scope="row"><a href="#zyron-map-indicadores">Indicadores de Gestión</a><small>Disponible · Web</small></th><td data-label="Pago inicial único"><span>USD 648</span></td><td data-label="Cuota mensual"><span>USD 30</span></td><td data-label="Prepago de 12 cuotas (−12 %)"><span>USD 316,80</span></td><td data-label="Primer año mes a mes"><span>USD 1.008</span></td><td data-label="Primer año con prepago"><span>USD 964,80</span></td></tr><tr><th scope="row"><a href="#zyron-map-educacion">Educación</a><small>No disponible · Referencia por matrícula</small></th><td data-label="Pago inicial único"><span>Sin entrada</span></td><td data-label="Cuota mensual"><span>USD 5 / estudiante<br>USD 10 / docente</span></td><td data-label="Prepago de 12 cuotas (−12 %)"><span>−12 % sobre 12 cuotas</span></td><td data-label="Primer año mes a mes"><span>Según matrícula</span></td><td data-label="Primer año con prepago"><span>Según matrícula</span></td></tr><tr><th scope="row"><a href="#zyron-map-prospectiva">Planificación Prospectiva Estratégica</a><small>No disponible · Referencia por empresa</small></th><td data-label="Pago inicial único"><span>USD 1.620</span></td><td data-label="Cuota mensual"><span>USD 120</span></td><td data-label="Prepago de 12 cuotas (−12 %)"><span>USD 1.267,20</span></td><td data-label="Primer año mes a mes"><span>USD 3.060</span></td><td data-label="Primer año con prepago"><span>USD 2.887,20</span></td></tr></tbody></table></div>
     <p class="p21-nota">El <b>10 % de lanzamiento</b> ya está descontado del pago inicial, que se cobra una sola vez. El <b>12 % por prepago</b> se aplica solo a las 12 cuotas de la suscripción. Al renovar, pagas únicamente la suscripción.</p>
-    <p>Tarifa por confirmar para Odontología, Medicina y Contabilidad y Administración. Estos pilotos solo admiten solicitudes de demostración.</p>
+    <p>Tarifa por confirmar para Odontología, Medicina y Contabilidad y Administración. Las demostraciones requieren autorización y no habilitan la compra.</p>
     <h2>Ejemplos de referencia antes del IVA</h2>
     <div class="casos18"><div class="ej18"><h3>Educación · 100 estudiantes y 10 docentes</h3><ol><li>Estudiantes · 100 × USD 5 = USD 500 al mes.</li><li>Docentes · 10 × USD 10 = USD 100 al mes.</li><li>Cuota mensual · USD 500 + USD 100 = USD 600.</li><li>Mes a mes · USD 600 × 12 = USD 7.200 al año.</li><li>Prepago · USD 7.200 − USD 864 = <b>USD 6.336</b> en un solo pago.</li></ol><p><b>Ahorro por prepago de USD 864.</b> Se mantiene la matrícula durante los 12 meses.</p></div><div class="ej18"><h3>Planificación Prospectiva Estratégica · Una empresa</h3><ol><li>Puesta en marcha · USD 1.800 − USD 180 = USD 1.620 por única vez.</li><li>Mes a mes · USD 120 × 12 = USD 1.440. USD 1.620 + USD 1.440 = <b>USD 3.060</b> el primer año.</li><li>Prepago · USD 1.440 − USD 172,80 = USD 1.267,20. USD 1.620 + USD 1.267,20 = <b>USD 2.887,20</b> el primer año.</li></ol><p><b>Ahorro adicional de USD 172,80 por prepago.</b> Ambas modalidades incluyen el descuento de USD 180 en la puesta en marcha.</p></div></div>
   </section>
   <div class="catalogo-cabecera">
-    <div><h1 id="zyron-services-title">Servicios y módulos de ZYRON</h1></div>
+    <div><h1 id="zyron-services-title">Fichas de los módulos</h1></div>
     <div class="p21-actions"><a class="zyron-preview-cta precio-nav" href="#zyron-map-precios">Módulos y precios</a><a class="zyron-preview-cta" href="https://clientes.zyroninteligencia.com/clientes">Mis módulos</a></div>
   </div>
   <div class="zyron-preview-grid modulos-principales">
     <article id="zyron-map-financiero" tabindex="-1" aria-labelledby="nombre-financiero">
-      <span class="zyron-preview-status">Disponible · Web</span>
+      <span class="zyron-preview-status oferta37">Disponible</span>
       <h2 id="nombre-financiero">Ganancias y Pérdidas</h2>
       <p>Revisa ingresos, costos y gastos para entender la utilidad del período.</p>
       <p class="p21-resumen">USD 648 de entrada + USD 30 al mes por módulo · Antes del IVA</p>
@@ -276,7 +287,7 @@
       </div>
     </article>
     <article id="zyron-map-indicadores" tabindex="-1" aria-labelledby="nombre-indicadores">
-      <span class="zyron-preview-status">Disponible · Web</span>
+      <span class="zyron-preview-status oferta37">Disponible</span>
       <h2 id="nombre-indicadores">Indicadores de Gestión</h2>
       <p>Compara los resultados de tu organización con sus metas y detecta desviaciones.</p>
       <p class="p21-resumen">USD 648 de entrada + USD 30 al mes · Antes del IVA</p>
@@ -292,7 +303,7 @@
       </div>
     </article>
     <article id="zyron-map-educacion" tabindex="-1" aria-labelledby="nombre-educacion">
-      <span class="zyron-preview-status">Piloto</span>
+      <span class="zyron-preview-status">No disponible</span>
       <h2 id="nombre-educacion">Educación</h2>
       <p>Organiza la matrícula, la asistencia y las evaluaciones de cada estudiante.</p>
       <p class="p21-resumen">Referencia · Sin entrada · USD 5 por estudiante y USD 10 por docente al mes · Antes del IVA</p>
@@ -301,7 +312,7 @@
         <p>Consulta la planificación académica, los expedientes y los informes por nivel.</p>
         <div class="p21-detalle"><h3>Ejemplo con 100 estudiantes y 10 docentes</h3><dl><div><dt>Pago inicial</dt><dd>Sin entrada</dd></div><div><dt>Cuota mensual</dt><dd>USD 600</dd></div><div><dt>Prepago de 12 cuotas (−12 %)</dt><dd>USD 6.336</dd></div><div><dt>Primer año mes a mes</dt><dd>USD 7.200</dd></div><div><dt>Primer año con prepago</dt><dd>USD 6.336</dd></div></dl><p>Antes del IVA. Ejemplo de referencia. Sin venta habilitada.</p><a class="p21-volver" href="#zyron-map-precios">Comparar todas las tarifas</a>
         </div>
-        <p class="zc-related">Puedes usar Educación sin otra licencia. Indicadores de Gestión se contrata por separado. USD 648 de entrada y USD 30 al mes antes del IVA. Con primera cuota e IVA en Venezuela, USD 786,48. <a href="#zyron-map-indicadores">Ver ficha y precio de Indicadores</a></p><p class="acceso-info">ZYRON revisa tu solicitud y, si aprueba la prueba, te envía una invitación con instrucciones de acceso. El piloto no requiere pago. Usa solo datos ficticios.</p>
+        <p class="zc-related">Puedes usar Educación sin otra licencia. Indicadores de Gestión se contrata por separado. USD 648 de entrada y USD 30 al mes antes del IVA. Con primera cuota e IVA en Venezuela, USD 786,48. <a href="#zyron-map-indicadores">Ver ficha y precio de Indicadores</a></p><p class="acceso-info">ZYRON revisa tu solicitud y, si aprueba la prueba, te envía una invitación con instrucciones de acceso. La demostración es gratuita. Usa solo datos ficticios.</p>
         <div class="detalle-acciones">
           <a class="zyron-preview-cta" href="#contacto" data-solicitar="educacion">Solicitar demostración</a>
           <a class="zyron-preview-back" href="https://pruebas.zyroninteligencia.com/educacion">Abrir Educación</a>
@@ -310,7 +321,7 @@
       </div>
     </article>
     <article id="zyron-map-odontologia" tabindex="-1" aria-labelledby="nombre-odontologia">
-      <span class="zyron-preview-status">Piloto</span>
+      <span class="zyron-preview-status">No disponible</span>
       <h2 id="nombre-odontologia">Odontología</h2>
       <p>Gestiona la agenda de citas, el odontograma y el expediente de cada paciente.</p>
       <p class="p21-resumen">Tarifa por confirmar</p>
@@ -319,7 +330,7 @@
         <p>Consulta estudios, prepara presupuestos y revisa los informes de atención dental.</p>
         <div class="p21-detalle"><h3>Tarifa</h3><p>Por confirmar. Acceso solo por demostración.</p><a class="p21-volver" href="#zyron-map-precios">Comparar todas las tarifas</a>
         </div>
-        <p class="acceso-info">ZYRON revisa tu solicitud y, si aprueba la prueba, te envía una invitación con instrucciones de acceso. El piloto no requiere pago. Usa solo datos ficticios.</p>
+        <p class="acceso-info">ZYRON revisa tu solicitud y, si aprueba la prueba, te envía una invitación con instrucciones de acceso. La demostración es gratuita. Usa solo datos ficticios.</p>
         <div class="detalle-acciones">
           <a class="zyron-preview-cta" href="#contacto" data-solicitar="odontologia">Solicitar demostración</a>
           <a class="zyron-preview-back" href="https://pruebas.zyroninteligencia.com/odontologia/">Abrir Odontología</a>
@@ -328,16 +339,16 @@
       </div>
     </article>
     <article id="zyron-map-salud" tabindex="-1" aria-labelledby="nombre-salud">
-      <span class="zyron-preview-status">Piloto</span>
+      <span class="zyron-preview-status">No disponible</span>
       <h2 id="nombre-salud">Medicina</h2>
       <p>Prueba Cardiología, desde la historia clínica hasta el seguimiento del paciente.</p>
       <p class="p21-resumen">Tarifa por confirmar</p>
       <a class="zyron-preview-cta zyron-module-card-link" href="#zyron-map-salud" aria-label="Ver ficha de Medicina">Ver ficha</a>
       <div class="zyron-module-details">
-        <p>Solo Cardiología está habilitada para pruebas. Medicina General, Traumatología y Gastroenterología continúan en desarrollo.</p>
+        <p>Solo Cardiología está habilitada para demostraciones. Medicina General, Traumatología y Gastroenterología aún no están habilitadas para pruebas.</p>
         <div class="p21-detalle"><h3>Tarifa</h3><p>Por confirmar. Acceso solo por demostración.</p><a class="p21-volver" href="#zyron-map-precios">Comparar todas las tarifas</a>
         </div>
-        <p class="acceso-info">ZYRON revisa tu solicitud y, si aprueba la prueba, te envía una invitación con instrucciones de acceso. El piloto no requiere pago. Usa solo datos ficticios.</p>
+        <p class="acceso-info">ZYRON revisa tu solicitud y, si aprueba la prueba, te envía una invitación con instrucciones de acceso. La demostración es gratuita. Usa solo datos ficticios.</p>
         <div class="detalle-acciones">
           <a class="zyron-preview-cta" href="#contacto" data-solicitar="medicina">Solicitar demostración</a>
           <a class="zyron-preview-back" href="https://pruebas.zyroninteligencia.com/medicina/">Abrir Medicina</a>
@@ -346,7 +357,7 @@
       </div>
     </article>
     <article id="zyron-map-contabilidad" tabindex="-1" aria-labelledby="nombre-contabilidad">
-      <span class="zyron-preview-status">Piloto</span>
+      <span class="zyron-preview-status">No disponible</span>
       <h2 id="nombre-contabilidad">Contabilidad y Administración</h2>
       <p>Revisa ingresos, gastos, cuentas por cobrar y pagar, tesorería y presupuesto.</p>
       <p class="p21-resumen">Tarifa por confirmar</p>
@@ -355,7 +366,7 @@
         <p>Carga archivos, compara meses y revisa los informes ejecutivo y global. Las explicaciones de IA de la demostración son simuladas.</p>
         <div class="p21-detalle"><h3>Tarifa</h3><p>Por confirmar. Acceso solo por demostración.</p><a class="p21-volver" href="#zyron-map-precios">Comparar todas las tarifas</a>
         </div>
-        <p class="acceso-info">ZYRON revisa tu solicitud y, si aprueba la prueba, te envía una invitación con instrucciones de acceso. El piloto no requiere pago. Usa solo datos ficticios.</p>
+        <p class="acceso-info">ZYRON revisa tu solicitud y, si aprueba la prueba, te envía una invitación con instrucciones de acceso. La demostración es gratuita. Usa solo datos ficticios.</p>
         <div class="detalle-acciones">
           <a class="zyron-preview-cta" href="#contacto" data-solicitar="contabilidad">Solicitar demostración</a>
           <a class="zyron-preview-back" href="https://pruebas.zyroninteligencia.com/contabilidad/">Abrir Contabilidad</a>
@@ -364,7 +375,7 @@
       </div>
     </article>
     <article id="zyron-map-prospectiva" tabindex="-1" aria-labelledby="nombre-prospectiva">
-      <span class="zyron-preview-status">Piloto</span>
+      <span class="zyron-preview-status">No disponible</span>
       <h2 id="nombre-prospectiva">Planificación Prospectiva Estratégica</h2>
       <p>Compara abrir otra sede, ampliar la actual o esperar. Convierte la decisión en un plan de seguimiento.</p>
       <p class="p21-resumen">Referencia · USD 1.620 de entrada + USD 120 al mes por empresa · Antes del IVA</p>
@@ -373,7 +384,7 @@
         <p>Con el método de Michel Godet, analiza los factores que pueden cambiar el futuro de tu organización. Compara escenarios y define acciones, responsables, presupuesto y señales de seguimiento.</p>
         <div class="p21-detalle"><h3>Tarifa por empresa</h3><dl><div><dt>Entrada con descuento</dt><dd>USD 1.620</dd></div><div><dt>Cuota mensual</dt><dd>USD 120</dd></div><div><dt>Prepago de 12 cuotas (−12 %)</dt><dd>USD 1.267,20</dd></div><div><dt>Primer año mes a mes</dt><dd>USD 3.060</dd></div><div><dt>Primer año con prepago</dt><dd>USD 2.887,20</dd></div></dl><p>Antes del IVA. Ejemplo de referencia. Sin venta habilitada.</p><a class="p21-volver" href="#zyron-map-precios">Comparar todas las tarifas</a>
         </div>
-        <p class="zc-related">Puedes usar Planificación Prospectiva Estratégica sin otra licencia. Indicadores de Gestión se contrata por separado. USD 648 de entrada y USD 30 al mes antes del IVA. Con primera cuota e IVA en Venezuela, USD 786,48. <a href="#zyron-map-indicadores">Ver ficha y precio de Indicadores</a></p><p class="acceso-info">ZYRON revisa tu solicitud y, si aprueba la prueba, te envía una invitación con instrucciones de acceso. El piloto no requiere pago.</p>
+        <p class="zc-related">Puedes usar Planificación Prospectiva Estratégica sin otra licencia. Indicadores de Gestión se contrata por separado. USD 648 de entrada y USD 30 al mes antes del IVA. Con primera cuota e IVA en Venezuela, USD 786,48. <a href="#zyron-map-indicadores">Ver ficha y precio de Indicadores</a></p><p class="acceso-info">ZYRON revisa tu solicitud y, si aprueba la prueba, te envía una invitación con instrucciones de acceso. La demostración es gratuita.</p>
         <div class="detalle-acciones">
           <a class="zyron-preview-cta" href="#contacto" data-solicitar="prospectiva">Solicitar demostración</a>
           <a class="zyron-preview-back" href="#zyron-services-preview">Volver a los módulos</a>
@@ -424,7 +435,7 @@
           <li>Instala únicamente los módulos que tengan versión para Windows.</li>
           <li>Inicia el módulo desde su acceso directo de Windows.</li>
         </ol>
-        <p>Para el piloto y la entrega de los instaladores, <a href="/#contacto">contacta a ZYRON</a>.</p>
+        <p>Para la demostración y la entrega de los instaladores, <a href="/#contacto">contacta a ZYRON</a>.</p>
       </div>
       <div id="zyron-start-web" hidden>
         <h3>Acceso por internet</h3>
@@ -453,14 +464,13 @@
 
     <p id="zyron-map-licencias">Solo para administradores de ZYRON · <a class="zyron-preview-back" href="https://clientes.zyroninteligencia.com/administracion">Portal de clientes y licencias</a></p>
   </div>
-  <section class="zyron-module-proposals" aria-labelledby="zyron-module-proposals-title">
-    <h2 id="zyron-module-proposals-title">Módulos en construcción</h2>
-    <p>25 módulos en desarrollo. Abre cada uno para consultar sus funciones en prueba o previstas. Aún no están a la venta.</p>
-    <p><strong>Ensayo web restringido.</strong> Pide una invitación para usar una cuenta ficticia.</p>
+  <section id="zyron-map-modulos" class="zyron-module-proposals" aria-labelledby="zyron-module-proposals-title">
+    <h2 id="zyron-module-proposals-title">Módulos ZYRON</h2>
+    <p>Abre cada módulo para consultar sus funciones.</p>
     <div class="zyron-preview-grid">
       <article data-zyron-sector="legal">
-        <details>
-          <summary><strong>ZYRON Legal</strong> · 8 funciones en prueba</summary>
+        <details id="zyron-map-sector-legal">
+          <summary><strong>ZYRON Legal</strong><span class="etapa36">No disponible</span><span class="cuenta36">8 funciones</span></summary>
           <ul>
             <li>Clientes y consultas</li>
             <li>Expedientes jurídicos</li>
@@ -474,8 +484,8 @@
         </details>
       </article>
       <article data-zyron-sector="fitness">
-        <details>
-          <summary><strong>ZYRON Fitness</strong> · 8 funciones en prueba</summary>
+        <details id="zyron-map-sector-fitness">
+          <summary><strong>ZYRON Fitness</strong><span class="etapa36">No disponible</span><span class="cuenta36">8 funciones</span></summary>
           <ul>
             <li>Clientes y objetivos</li>
             <li>Antecedentes y restricciones</li>
@@ -489,8 +499,8 @@
         </details>
       </article>
       <article data-zyron-sector="restaurantes">
-        <details>
-          <summary><strong>ZYRON Restaurantes</strong> · 9 funciones en prueba</summary>
+        <details id="zyron-map-sector-restaurantes">
+          <summary><strong>ZYRON Restaurantes</strong><span class="etapa36">No disponible</span><span class="cuenta36">9 funciones</span></summary>
           <ul>
             <li>Reservas y mesas</li>
             <li>Pedidos y ventas</li>
@@ -505,8 +515,8 @@
         </details>
       </article>
       <article data-zyron-sector="farmacias">
-        <details>
-          <summary><strong>ZYRON Farmacias</strong> · 8 funciones en prueba</summary>
+        <details id="zyron-map-sector-farmacias">
+          <summary><strong>ZYRON Farmacias</strong><span class="etapa36">No disponible</span><span class="cuenta36">8 funciones</span></summary>
           <ul>
             <li>Catálogo de productos</li>
             <li>Ventas y facturación</li>
@@ -520,8 +530,8 @@
         </details>
       </article>
       <article data-zyron-sector="negocios">
-        <details>
-          <summary><strong>ZYRON Negocios</strong> · 9 funciones en prueba</summary>
+        <details id="zyron-map-sector-negocios">
+          <summary><strong>ZYRON Negocios</strong><span class="etapa36">No disponible</span><span class="cuenta36">9 funciones</span></summary>
           <ul>
             <li>Clientes y contactos</li>
             <li>Cotizaciones</li>
@@ -536,8 +546,8 @@
         </details>
       </article>
       <article data-zyron-sector="inmobiliario">
-        <details>
-          <summary><strong>ZYRON Inmobiliario</strong> · 9 funciones en prueba</summary>
+        <details id="zyron-map-sector-inmobiliario">
+          <summary><strong>ZYRON Inmobiliario</strong><span class="etapa36">No disponible</span><span class="cuenta36">9 funciones</span></summary>
           <ul>
             <li>Cartera de inmuebles</li>
             <li>Propietarios y clientes</li>
@@ -552,8 +562,8 @@
         </details>
       </article>
       <article data-zyron-sector="hoteles">
-        <details>
-          <summary><strong>Hoteles y turismo</strong> · 4 funciones en prueba</summary>
+        <details id="zyron-map-sector-hoteles">
+          <summary><strong>Hoteles y turismo</strong><span class="etapa36">No disponible</span><span class="cuenta36">4 funciones</span></summary>
           <ul>
             <li>Reservas y huéspedes</li>
             <li>Habitaciones y limpieza</li>
@@ -563,8 +573,8 @@
         </details>
       </article>
       <article data-zyron-sector="transporte">
-        <details>
-          <summary><strong>Transporte y logística</strong> · 2 funciones en prueba</summary>
+        <details id="zyron-map-sector-transporte">
+          <summary><strong>Transporte y logística</strong><span class="etapa36">No disponible</span><span class="cuenta36">2 funciones</span></summary>
           <ul>
             <li>Vehículos, conductores y mantenimiento</li>
             <li>Clientes, rutas, entregas y costos</li>
@@ -572,8 +582,8 @@
         </details>
       </article>
       <article data-zyron-sector="industria">
-        <details>
-          <summary><strong>Industria y manufactura</strong> · 3 funciones en prueba</summary>
+        <details id="zyron-map-sector-industria">
+          <summary><strong>Industria y manufactura</strong><span class="etapa36">No disponible</span><span class="cuenta36">3 funciones</span></summary>
           <ul>
             <li>Producción, inventario y calidad</li>
             <li>Mantenimiento y seguridad</li>
@@ -582,8 +592,8 @@
         </details>
       </article>
       <article data-zyron-sector="rrhh">
-        <details>
-          <summary><strong>Recursos humanos</strong> · 3 funciones en prueba</summary>
+        <details id="zyron-map-sector-rrhh">
+          <summary><strong>Recursos humanos</strong><span class="etapa36">No disponible</span><span class="cuenta36">3 funciones</span></summary>
           <ul>
             <li>Personal, reclutamiento y documentación</li>
             <li>Asistencia y capacitación</li>
@@ -592,8 +602,8 @@
         </details>
       </article>
       <article data-zyron-sector="talleres">
-        <details>
-          <summary><strong>Talleres y servicios técnicos</strong> · 2 funciones en prueba</summary>
+        <details id="zyron-map-sector-talleres">
+          <summary><strong>Talleres y servicios técnicos</strong><span class="etapa36">No disponible</span><span class="cuenta36">2 funciones</span></summary>
           <ul>
             <li>Clientes, equipos, órdenes y reparaciones</li>
             <li>Repuestos y garantías</li>
@@ -601,8 +611,8 @@
         </details>
       </article>
       <article data-zyron-sector="agricultura">
-        <details>
-          <summary><strong>Agricultura y ganadería</strong> · 2 funciones en prueba</summary>
+        <details id="zyron-map-sector-agricultura">
+          <summary><strong>Agricultura y ganadería</strong><span class="etapa36">No disponible</span><span class="cuenta36">2 funciones</span></summary>
           <ul>
             <li>Producción, cosechas y registros de animales</li>
             <li>Insumos, equipos e inventario</li>
@@ -610,8 +620,8 @@
         </details>
       </article>
       <article data-zyron-sector="construccion">
-        <details>
-          <summary><strong>Construcción y proyectos</strong> · 3 funciones en prueba</summary>
+        <details id="zyron-map-sector-construccion">
+          <summary><strong>Construcción y proyectos</strong><span class="etapa36">No disponible</span><span class="cuenta36">3 funciones</span></summary>
           <ul>
             <li>Proyectos, presupuesto y avances</li>
             <li>Materiales y contratistas</li>
@@ -620,8 +630,8 @@
         </details>
       </article>
       <article data-zyron-sector="consultoria">
-        <details>
-          <summary><strong>Servicios profesionales y consultoría</strong> · 3 funciones en prueba</summary>
+        <details id="zyron-map-sector-consultoria">
+          <summary><strong>Servicios profesionales y consultoría</strong><span class="etapa36">No disponible</span><span class="cuenta36">3 funciones</span></summary>
           <ul>
             <li>Clientes y propuestas</li>
             <li>Proyectos, horas y entregables</li>
@@ -630,8 +640,8 @@
         </details>
       </article>
       <article data-zyron-sector="veterinarias">
-        <details>
-          <summary><strong>Veterinarias y cuidado animal</strong> · 4 funciones en prueba</summary>
+        <details id="zyron-map-sector-veterinarias">
+          <summary><strong>Veterinarias y cuidado animal</strong><span class="etapa36">No disponible</span><span class="cuenta36">4 funciones</span></summary>
           <ul>
             <li>Pacientes, historias y seguimiento</li>
             <li>Citas veterinarias</li>
@@ -641,19 +651,19 @@
         </details>
       </article>
       <article data-zyron-sector="innovacion">
-        <details>
-          <summary><strong>Innovación y Tecnología</strong> · 4 funciones en prueba</summary>
+        <details id="zyron-map-sector-innovacion">
+          <summary><strong>Innovación y Tecnología</strong><span class="etapa36">No disponible</span><span class="cuenta36">4 funciones</span></summary>
           <ul>
             <li>Registro de ideas</li>
             <li>Evaluación y priorización</li>
-            <li>Prototipos y pilotos</li>
+            <li>Prototipos y pruebas</li>
             <li>Indicadores de innovación</li>
           </ul>
         </details>
       </article>
       <article data-zyron-sector="robotica">
-        <details>
-          <summary><strong>Robótica</strong> · 4 funciones en prueba</summary>
+        <details id="zyron-map-sector-robotica">
+          <summary><strong>Robótica</strong><span class="etapa36">No disponible</span><span class="cuenta36">4 funciones</span></summary>
           <ul>
             <li>Inventario de robots y componentes</li>
             <li>Simulación, pruebas y puesta en marcha</li>
@@ -663,8 +673,8 @@
         </details>
       </article>
       <article data-zyron-sector="automatizacion">
-        <details>
-          <summary><strong>Automatización</strong> · 3 funciones en prueba</summary>
+        <details id="zyron-map-sector-automatizacion">
+          <summary><strong>Automatización</strong><span class="etapa36">No disponible</span><span class="cuenta36">3 funciones</span></summary>
           <ul>
             <li>Mapa de procesos y aprobaciones</li>
             <li>Ejecuciones, alertas y ahorro</li>
@@ -673,8 +683,8 @@
         </details>
       </article>
       <article data-zyron-sector="electronica">
-        <details>
-          <summary><strong>Electrónica</strong> · 4 funciones en prueba</summary>
+        <details id="zyron-map-sector-electronica">
+          <summary><strong>Electrónica</strong><span class="etapa36">No disponible</span><span class="cuenta36">4 funciones</span></summary>
           <ul>
             <li>Inventario de componentes y lotes</li>
             <li>Circuitos, revisiones y prototipos</li>
@@ -684,8 +694,8 @@
         </details>
       </article>
       <article data-zyron-sector="petroleo-energia">
-        <details>
-          <summary><strong>ZYRON Petróleo y Energía</strong> · 5 funciones en prueba</summary>
+        <details id="zyron-map-sector-petroleo-energia">
+          <summary><strong>ZYRON Petróleo y Energía</strong><span class="etapa36">No disponible</span><span class="cuenta36">5 funciones</span></summary>
           <ul>
             <li>Instalaciones y activos energéticos</li>
             <li>Producción, consumo y disponibilidad</li>
@@ -696,8 +706,8 @@
         </details>
       </article>
       <article data-zyron-sector="gestion-ambiental">
-        <details>
-          <summary><strong>ZYRON Gestión Ambiental</strong> · 4 funciones en prueba</summary>
+        <details id="zyron-map-sector-gestion-ambiental">
+          <summary><strong>ZYRON Gestión Ambiental</strong><span class="etapa36">No disponible</span><span class="cuenta36">4 funciones</span></summary>
           <ul>
             <li>Consumos, emisiones, residuos y vertidos</li>
             <li>Permisos, compromisos y alertas</li>
@@ -707,8 +717,8 @@
         </details>
       </article>
       <article data-zyron-sector="resiliencia">
-        <details>
-          <summary><strong>Resiliencia y Gestión Estratégica</strong> · 4 funciones en prueba</summary>
+        <details id="zyron-map-sector-resiliencia">
+          <summary><strong>Resiliencia y Gestión Estratégica</strong><span class="etapa36">No disponible</span><span class="cuenta36">4 funciones</span></summary>
           <ul>
             <li>Evaluación de riesgos e incidentes vinculados</li>
             <li>Planes de continuidad y simulacros</li>
@@ -718,8 +728,8 @@
         </details>
       </article>
       <article data-zyron-sector="organizaciones-publicas">
-        <details>
-          <summary><strong>Organizaciones Públicas</strong> · 4 funciones en prueba</summary>
+        <details id="zyron-map-sector-organizaciones-publicas">
+          <summary><strong>Organizaciones Públicas</strong><span class="etapa36">No disponible</span><span class="cuenta36">4 funciones</span></summary>
           <ul>
             <li>Solicitudes y expedientes ciudadanos</li>
             <li>Tramitación, plazos y respuestas</li>
@@ -728,8 +738,8 @@
           </ul>
         </details>
       </article>
-      <article data-zyron-sector="registro-civil"><details><summary><strong>ZYRON Registro Civil</strong> · En desarrollo · Ensayo restringido</summary><ul><li>Carga de datos</li><li>Revisión de trámites y actos</li><li>Estadísticas y proyección</li><li>Seguimiento de plazos</li><li>Consulta de registros</li></ul><p class="zc-related">Cuando esté disponible, incluirá tres indicadores básicos. Indicadores de Gestión se contrata por separado. USD 648 de entrada y USD 30 al mes antes del IVA. Con primera cuota e IVA en Venezuela, USD 786,48. <a href="#zyron-map-indicadores">Ver ficha y precio de Indicadores</a></p></details></article>
-      <article data-zyron-sector="psicologia-organizacional"><details><summary><strong>Psicología Organizacional</strong> · En diseño · Funciones previstas</summary><ul><li>Campañas de clima y cultura</li><li>Bienestar laboral</li><li>Planes de intervención</li><li>Seguimiento de mejoras</li></ul></details></article>
+      <article data-zyron-sector="registro-civil"><details id="zyron-map-sector-registro-civil"><summary><strong>ZYRON Registro Civil</strong><span class="etapa36">No disponible</span><span class="cuenta36">5 funciones</span></summary><ul><li>Carga de datos</li><li>Revisión de trámites y actos</li><li>Estadísticas y proyección</li><li>Seguimiento de plazos</li><li>Consulta de registros</li></ul><p class="zc-related">Cuando esté disponible, incluirá tres indicadores básicos. Indicadores de Gestión se contrata por separado. USD 648 de entrada y USD 30 al mes antes del IVA. Con primera cuota e IVA en Venezuela, USD 786,48. <a href="#zyron-map-indicadores">Ver ficha y precio de Indicadores</a></p></details></article>
+      <article data-zyron-sector="psicologia-organizacional"><details id="zyron-map-sector-psicologia-organizacional"><summary><strong>Psicología Organizacional</strong><span class="etapa36">No disponible</span><span class="cuenta36">4 funciones</span></summary><ul><li>Campañas de clima y cultura</li><li>Bienestar laboral</li><li>Planes de intervención</li><li>Seguimiento de mejoras</li></ul></details></article>
     </div>
   </section>
 </section>
@@ -812,15 +822,12 @@
     <button type="button" class="site-map-launch" data-site-map-open aria-label="Abrir mapa completo de la página">Mapa ZYRON</button>
     <section id="zyron-services-callout" aria-labelledby="zyron-services-callout-title">
       <div>
-        <h2 id="zyron-services-callout-title">Servicios y módulos de ZYRON</h2>
-        <p>Encuentra <strong class="zyron-keyword">soluciones para tu organización</strong>. Explora los módulos piloto y las propuestas para gestionar citas, expedientes, inventario, cobros e informes.</p>
-        <p><strong class="zyron-keyword">Ensayo web privado</strong> · Ganancias y Pérdidas, Indicadores de Gestión, Educación, Odontología y Contabilidad y Administración. Medicina está en desarrollo. Planificación Prospectiva Estratégica está en ensayo web privado.</p>
-        <p><strong class="zyron-keyword">Áreas prioritarias:</strong> Robótica, electrónica, automatización, innovación y tecnología, ingeniería y gestión de riesgos.</p>
-        <p><strong class="zyron-keyword">Líneas sectoriales diseñadas:</strong> Legal, Fitness, Restaurantes, Farmacias, Negocios e Inmobiliario.</p>
-        <p><strong class="zyron-keyword">Otros sectores propuestos:</strong> Hoteles y turismo, Transporte y logística, Industria y manufactura, Recursos humanos, Talleres y servicios técnicos, Agricultura y ganadería, Construcción y proyectos, Servicios profesionales y consultoría, y Veterinarias y cuidado animal, Organizaciones Públicas, Petróleo y Energía y Gestión Ambiental, entre otros.</p>
+        <h2 id="zyron-services-callout-title">Módulos ZYRON</h2>
+        <p><strong class="zyron-keyword">Disponible</strong> · Ganancias y Pérdidas e Indicadores de Gestión.</p>
+        <p><strong>No disponible</strong> · Los otros 30 módulos aún no se pueden contratar. Algunas fichas permiten solicitar una demostración.</p>
       </div>
       <a class="zyron-preview-cta precio-nav" href="#zyron-map-precios">Módulos y precios</a>
-      <a class="zyron-preview-cta" href="#zyron-services-preview">Ver servicios y módulos <span aria-hidden="true">→</span></a>
+      <a class="zyron-preview-cta" href="#zyron-services-preview">Ver módulos <span aria-hidden="true">→</span></a>
     </section>
     <section id="inicio" class="floating-features" aria-label="Ventanas principales del ecosistema ZYRON">
       <a class="feature-window" href="#inteligencia-organizacional">
@@ -1778,7 +1785,7 @@
         <h2>Contacta al equipo de ZYRON</h2>
       </div>
       <form data-buzon="zyron.inteligencia@gmail.com" class="contact-form" action="https://mail.google.com/mail/" method="get">
-        <section id="ruta-contacto" data-quote="Recibes la cotización, la revisas y la aceptas. Luego pagas y envías el comprobante. ZYRON verifica el abono y te envía el acceso." data-demo="ZYRON revisa tu solicitud y, si aprueba la prueba, te envía una invitación con instrucciones de acceso. El piloto no requiere pago." hidden><strong id="resumen-contacto"></strong><b>Qué sigue</b><span id="pasos-contacto"></span></section>
+        <section id="ruta-contacto" data-quote="Recibes la cotización, la revisas y la aceptas. Luego pagas y envías el comprobante. ZYRON verifica el abono y te envía el acceso." data-demo="ZYRON revisa tu solicitud y, si aprueba la prueba, te envía una invitación con instrucciones de acceso. La demostración es gratuita." hidden><strong id="resumen-contacto"></strong><b>Qué sigue</b><span id="pasos-contacto"></span></section>
         <input name="nombre" placeholder="Nombre y apellido" required />
         <input name="empresa" placeholder="Empresa o institución" />
         <input name="cargo" placeholder="Cargo" />
@@ -1812,18 +1819,19 @@
     <div class="site-map-head"><span>Mapa ZYRON</span><h2>Centro de Navegación Inteligente.</h2><p>Recorre ZYRON como un viaje: conocer, comprender, descubrir, aprender, investigar, aplicar y contactar.</p><label class="site-map-search"><span>Buscar contenido</span><input type="search" placeholder="Buscar contenido..." data-site-map-search /></label></div>
     <div class="site-search-results" data-site-search-results aria-live="polite"></div>
     <div class="site-map-grid">
-      <section><h3>Servicios y módulos de ZYRON</h3>
+      <section><h3>Módulos ZYRON</h3>
         <a href="#zyron-map-precios" data-site-map-link data-search-terms="Compara tarifas, cuotas mensuales, descuentos y precios de los módulos de ZYRON.">Módulos y precios</a>
-        <a href="#zyron-map-catalog" data-site-map-link data-search-terms="Servicios y módulos de ZYRON">Servicios y módulos de ZYRON</a>
+        <a href="#zyron-map-modulos" data-site-map-link data-search-terms="ZYRON Legal ZYRON Fitness ZYRON Restaurantes ZYRON Farmacias ZYRON Negocios ZYRON Inmobiliario Hoteles y turismo Transporte y logística Industria y manufactura Recursos humanos Talleres y servicios técnicos Agricultura y ganadería Construcción y proyectos Servicios profesionales y consultoría Veterinarias y cuidado animal Innovación y Tecnología Robótica Automatización Electrónica ZYRON Petróleo y Energía ZYRON Gestión Ambiental Resiliencia y Gestión Estratégica Organizaciones Públicas ZYRON Registro Civil Psicología Organizacional">Módulos ZYRON</a>
+        <a href="#zyron-map-catalog" data-site-map-link data-search-terms="Módulos ZYRON">Módulos ZYRON</a>
 
 
-        <a href="#zyron-map-financiero" data-site-map-link data-search-terms="Servicios y módulos de ZYRON Ganancias y Pérdidas Estados Financieros utilidad resultados">Ganancias y Pérdidas</a>
-        <a href="#zyron-map-indicadores" data-site-map-link data-search-terms="Servicios y módulos de ZYRON Indicadores de Gestión metas semáforo gestión">Indicadores de Gestión</a>
-        <a href="#zyron-map-educacion" data-site-map-link data-search-terms="Servicios y módulos de ZYRON Educación asistencia profesores estudiantes evaluación matrícula">Educación</a>
-        <a href="#zyron-map-odontologia" data-site-map-link data-search-terms="Servicios y módulos de ZYRON Odontología odontograma dientes consulta dental">Odontología</a>
-        <a href="#zyron-map-salud" data-site-map-link data-search-terms="Servicios y módulos de ZYRON Medicina ZYRON Salud cardiología historia clínica">Medicina</a>
-        <a href="#zyron-map-contabilidad" data-site-map-link data-search-terms="Servicios y módulos de ZYRON Contabilidad y Administración cobranza pagos tesorería presupuesto">Contabilidad y Administración</a>
-        <a href="#zyron-map-prospectiva" data-site-map-link data-search-terms="Servicios y módulos de ZYRON Planificación Prospectiva Estratégica escenarios plan estrategia prospectiva MICMAC MACTOR">Planificación Prospectiva Estratégica</a>
+        <a href="#zyron-map-financiero" data-site-map-link data-search-terms="Módulos ZYRON Ganancias y Pérdidas Estados Financieros utilidad resultados">Ganancias y Pérdidas</a>
+        <a href="#zyron-map-indicadores" data-site-map-link data-search-terms="Módulos ZYRON Indicadores de Gestión metas semáforo gestión">Indicadores de Gestión</a>
+        <a href="#zyron-map-educacion" data-site-map-link data-search-terms="Módulos ZYRON Educación asistencia profesores estudiantes evaluación matrícula">Educación</a>
+        <a href="#zyron-map-odontologia" data-site-map-link data-search-terms="Módulos ZYRON Odontología odontograma dientes consulta dental">Odontología</a>
+        <a href="#zyron-map-salud" data-site-map-link data-search-terms="Módulos ZYRON Medicina ZYRON Salud cardiología historia clínica">Medicina</a>
+        <a href="#zyron-map-contabilidad" data-site-map-link data-search-terms="Módulos ZYRON Contabilidad y Administración cobranza pagos tesorería presupuesto">Contabilidad y Administración</a>
+        <a href="#zyron-map-prospectiva" data-site-map-link data-search-terms="Módulos ZYRON Planificación Prospectiva Estratégica escenarios plan estrategia prospectiva MICMAC MACTOR">Planificación Prospectiva Estratégica</a>
 
       </section>
       <section><h3>1. Entrada principal</h3><a href="#top" data-site-map-link data-search-terms="home portada inicio principal">Inicio</a><a href="#sobre-zyron" data-site-map-link data-search-terms="quien es identidad presentacion">Quién es ZYRON</a><a href="#objeto-zyron" data-site-map-link data-search-terms="objeto social servicios consultoria investigacion formacion resiliencia proteccion estrategica">Objeto de ZYRON</a><a href="#centro-doctrina" data-site-map-link data-search-terms="doctrina filosofia principios">Centro de doctrina</a><a href="#doctrina-zyron" data-site-map-link data-search-terms="institucional oficial doctrina">Contenido institucional oficial</a><a href="#factores-estrategicos" data-site-map-link data-search-terms="mision vision valores proposito estrategia">Factores estratégicos</a><a href="#desafio" data-site-map-link data-search-terms="reto problema transformacion">El desafío</a><a href="#ecosistema" data-site-map-link data-search-terms="ecosistema internacional arquitectura zyron">Ecosistema</a></section>
@@ -1995,716 +2003,7 @@
   </script>
   <script src="js/app.js?v=35"></script>
   <script src="js/site-quality.js?v=20261218-visitas"></script>
-<script type="application/json" id="zc-data">[
- {
-  "id": "indicadores",
-  "anchor": "indicadores",
-  "name": "Indicadores de Gestión",
-  "sector": "Gestión",
-  "what": "Detecta qué resultados se apartan de la meta y cuánto falta para alcanzarla.",
-  "functions": [
-   "Metas y fórmulas",
-   "Mediciones e historial",
-   "Brechas y semáforos",
-   "Comparación de periodos",
-   "Seguimiento de acciones",
-   "Tablero de sectores autorizados",
-   "Objetivos, metas y mediciones",
-   "Consulta de indicadores e informes",
-   "Margen operativo de cierres autorizados"
-  ],
-  "report": "Informe de gestión y evolución de indicadores.",
-  "why": "Explica desviaciones para priorizar acciones. Las fórmulas calculan las brechas.",
-  "ask": "¿Qué meta se alejó más este mes?",
-  "example": "Con 80 unidades frente a una meta de 100 faltan 20. ",
-  "venta": true,
-  "ai": "En ensayo",
-  "status": "Disponible",
-  "web": true,
-  "win": true,
-  "closed": false,
-  "link": "Funciona por sí solo. Consultar cierres o datos educativos requiere la licencia del módulo de origen y permisos.",
-  "q": {
-   "discount": 12,
-   "entry": "USD 648",
-   "month": "USD 30",
-   "annual": "USD 316,80",
-   "monthly": [
-    [
-     "USD 678",
-     "USD 108,48",
-     "USD 786,48"
-    ],
-    [
-     "USD 964,80",
-     "USD 154,37",
-     "USD 1.119,17"
-    ]
-   ],
-   "rate": 16,
-   "first": "USD 1.008",
-   "pre": "USD 964,80"
-  }
- },
- {
-  "id": "estados-financieros",
-  "anchor": "financiero",
-  "name": "Ganancias y Pérdidas",
-  "sector": "Finanzas",
-  "what": "Carga el estado de resultados y descubre qué partidas cambiaron la utilidad.",
-  "functions": [
-   "Carga y revisión de estados",
-   "Conciliación de importes",
-   "Variaciones y proporciones",
-   "Historial de cierres",
-   "Tendencias y comparación de periodos",
-   "Ganancias y Pérdidas",
-   "Carga y análisis de estados financieros",
-   "Informes y cierres"
-  ],
-  "report": "PDF ejecutivo y detallado. Comparativos si hay periodos compatibles.",
-  "why": "Explica variaciones para distinguir un mayor gasto de una caída de ingresos.",
-  "ask": "¿Qué gasto explica la caída de la utilidad?",
-  "example": "Si las ventas no cambian y el gasto aumenta 200, la utilidad baja 200, sin otros cambios.",
-  "venta": true,
-  "ai": "En ensayo",
-  "status": "Disponible",
-  "web": true,
-  "win": true,
-  "closed": false,
-  "link": "Integración opcional. Puedes usar Ganancias y Pérdidas por sí solo. Sus cierres autorizados pueden alimentar el tablero común.",
-  "q": {
-   "discount": 12,
-   "entry": "USD 648",
-   "month": "USD 30",
-   "annual": "USD 316,80",
-   "monthly": [
-    [
-     "USD 678",
-     "USD 108,48",
-     "USD 786,48"
-    ],
-    [
-     "USD 964,80",
-     "USD 154,37",
-     "USD 1.119,17"
-    ]
-   ],
-   "rate": 16,
-   "first": "USD 1.008",
-   "pre": "USD 964,80"
-  }
- },
- {
-  "id": "prospectiva",
-  "anchor": "prospectiva",
-  "name": "Planificación Prospectiva Estratégica",
-  "sector": "Gestión",
-  "what": "Compara escenarios y convierte la estrategia elegida en un plan de seguimiento.",
-  "functions": [
-   "Diagnóstico",
-   "FODA y Kendall",
-   "MICMAC",
-   "MACTOR",
-   "MORPHOL",
-   "SMIC-Prob-Expert",
-   "MULTIPOL",
-   "Plan y seguimiento",
-   "Simulación e historial",
-   "Diagnóstico y variables clave",
-   "Análisis de actores y escenarios",
-   "Comparación de decisiones y seguimiento"
-  ],
-  "report": "Guías e informes ejecutivo y global según etapa. Alcance final por confirmar.",
-  "why": "Propone hipótesis para explorar riesgos. El equipo valida los supuestos.",
-  "ask": "¿Qué cambia si baja la demanda?",
-  "example": "Comparar abrir otra sede, ampliar o esperar.",
-  "venta": false,
-  "ai": "En ensayo",
-  "status": "Piloto",
-  "web": true,
-  "win": false,
-  "closed": false,
-  "link": "Integración opcional. El plan funciona solo. Envío de metas a Indicadores de Gestión por confirmar.",
-  "q": {
-   "discount": 12,
-   "entry": "USD 1.620",
-   "month": "USD 120",
-   "annual": "USD 1.267,20",
-   "monthly": [
-    [
-     "USD 1.740",
-     "USD 278,40",
-     "USD 2.018,40"
-    ],
-    [
-     "USD 2.887,20",
-     "USD 461,95",
-     "USD 3.349,15"
-    ]
-   ],
-   "rate": 16,
-   "first": "USD 3.060",
-   "pre": "USD 2.887,20"
-  }
- },
- {
-  "id": "contabilidad",
-  "anchor": "contabilidad",
-  "name": "Contabilidad y Administración",
-  "sector": "Finanzas",
-  "what": "Reúne ingresos, pagos y cuentas pendientes para revisar la caja.",
-  "functions": [
-   "Ingresos y gastos",
-   "Cuentas por cobrar y pagar",
-   "Tesorería",
-   "Presupuesto",
-   "Conciliación bancaria",
-   "Libro auxiliar",
-   "Cobros, pagos y tesorería",
-   "Presupuesto, comparativos e informes"
-  ],
-  "report": "Saldos y movimientos. Exportaciones por confirmar.",
-  "why": "La explicación de movimientos ayudaría a localizar diferencias. Funcionamiento por confirmar.",
-  "ask": "¿Qué cobros siguen pendientes?",
-  "example": "Una factura de 900 con un abono de 300 deja 600 por cobrar.",
-  "venta": false,
-  "ai": "Por confirmar",
-  "status": "Piloto",
-  "web": true,
-  "win": false,
-  "closed": false,
-  "link": "Funciona por sí solo. No necesita otra licencia para su actividad principal."
- },
- {
-  "id": "educacion",
-  "anchor": "educacion",
-  "name": "Educación",
-  "sector": "Educación",
-  "what": "Sigue a cada estudiante desde la inscripción hasta el informe académico.",
-  "functions": [
-   "Inscripción y expediente",
-   "Importación institucional",
-   "Planificación académica",
-   "Asistencia",
-   "Evaluaciones",
-   "Seguimiento por estudiante",
-   "Inscripción y expedientes",
-   "Calificaciones",
-   "Perfil y progreso",
-   "Alertas de seguimiento",
-   "Actividades de refuerzo",
-   "Comunicación con representantes",
-   "Administración y pagos",
-   "Indicadores e informes"
-  ],
-  "report": "Informes por estudiante e institución.",
-  "why": "Resume el desempeño para orientar la revisión del docente.",
-  "ask": "¿Qué grupo tuvo más ausencias?",
-  "example": "5 ausencias en 100 asistencias previstas representan el 5 %.",
-  "venta": false,
-  "ai": "En ensayo",
-  "status": "Piloto",
-  "web": true,
-  "win": false,
-  "closed": false,
-  "link": "Integración opcional. Funciona por sí solo. El seguimiento consolidado requiere Indicadores de Gestión.",
-  "q": {
-   "discount": 12,
-   "entry": "USD 0",
-   "month": "USD 600",
-   "annual": "USD 6.336",
-   "monthly": [
-    [
-     "USD 600",
-     "USD 96",
-     "USD 696"
-    ],
-    [
-     "USD 6.336",
-     "USD 1.013,76",
-     "USD 7.349,76"
-    ]
-   ],
-   "rate": 16,
-   "first": "USD 7.200",
-   "pre": "USD 6.336"
-  },
-  "edu": [
-   "USD 5",
-   "USD 10"
-  ]
- },
- {
-  "id": "odontologia",
-  "anchor": "odontologia",
-  "name": "Odontología (ZYRON Salud)",
-  "sector": "Salud",
-  "what": "Reúne historia, odontograma y presupuesto para dar continuidad a cada consulta.",
-  "functions": [
-   "Agenda",
-   "Historia odontológica",
-   "Odontograma",
-   "Plan de tratamiento",
-   "Presupuestos y cobros",
-   "Agenda y confirmación de citas",
-   "Odontograma e historial por pieza dental",
-   "Presupuestos e informes de consulta",
-   "Estudios adjuntos y seguimiento de tratamientos"
-  ],
-  "report": "Resumen de atención y presupuesto. Formatos por confirmar.",
-  "why": "Ordena notas para que el odontólogo las revise y firme.",
-  "ask": "¿Qué datos faltan en la ficha de esta cita?",
-  "example": "Una cita vincula el registro dental y su presupuesto.",
-  "venta": false,
-  "ai": "En ensayo",
-  "status": "Piloto",
-  "web": true,
-  "win": true,
-  "closed": true,
-  "link": "Funciona por sí solo. No necesita la licencia de Medicina."
- },
- {
-  "id": "medicina",
-  "anchor": "salud",
-  "name": "Medicina (ZYRON Salud)",
-  "sector": "Salud",
-  "what": "Organiza la consulta de Cardiología y el seguimiento del paciente.",
-  "functions": [
-   "Agenda de Cardiología",
-   "Historia clínica",
-   "Estudios",
-   "Consulta",
-   "Seguimiento",
-   "Historia clínica general",
-   "Cardiología, órdenes y estudios",
-   "Constancias y seguimiento"
-  ],
-  "report": "Resumen de consulta. Otras especialidades e informes por confirmar.",
-  "why": "Organiza antecedentes para la revisión del médico. Toda decisión es profesional.",
-  "ask": "¿Qué estudios se adjuntaron a esta consulta?",
-  "example": "La cita de las 11:50 reúne antecedentes y estudios.",
-  "venta": false,
-  "ai": "En ensayo",
-  "status": "Piloto",
-  "web": true,
-  "win": false,
-  "closed": true,
-  "link": "Funciona por sí solo. No necesita otra licencia para su actividad principal."
- },
- {
-  "id": "legal",
-  "name": "ZYRON Legal",
-  "sector": "Servicios profesionales",
-  "what": "Controla expedientes, plazos y cobros para saber qué caso atender primero.",
-  "ask": "¿Qué expedientes tienen plazos próximos?",
-  "example": "Un honorario de 400 con un abono de 100 deja 300 pendientes.",
-  "extra": [],
-  "status": "En desarrollo",
-  "web": true,
-  "ai": "En ensayo",
-  "why": "Resume el estado del expediente para preparar la revisión del abogado. Pregunta por validar.",
-  "report": "PDF ejecutivo y global del recorrido de ensayo.",
-  "link": "Integración opcional. Funciona por sí solo con tres indicadores básicos. Crear, ajustar o consolidar mediciones requiere Indicadores de Gestión."
- },
- {
-  "id": "fitness",
-  "name": "ZYRON Fitness",
-  "sector": "Bienestar",
-  "what": "Coordina rutinas, reservas y membresías para organizar las sesiones.",
-  "ask": "¿Qué membresías vencen esta semana?",
-  "example": "Un socio reserva una clase y registra 45 minutos de entrenamiento.",
-  "extra": [],
-  "status": "En desarrollo",
-  "web": true,
-  "ai": "En ensayo",
-  "why": "Organiza restricciones y progreso para revisar la próxima sesión con el entrenador. Pregunta por validar.",
-  "report": "PDF ejecutivo y global del recorrido de ensayo.",
-  "link": "Integración opcional. Funciona por sí solo con tres indicadores básicos. Crear, ajustar o consolidar mediciones requiere Indicadores de Gestión."
- },
- {
-  "id": "restaurantes",
-  "name": "ZYRON Restaurantes",
-  "sector": "Alimentos y turismo",
-  "what": "Calcula el costo del plato y concilia lo servido, cobrado y pendiente.",
-  "ask": "¿Cuánto cuesta servir este plato?",
-  "example": "Una mesa sirve seis unidades por 38 USD netos. El costo de 26,53 deja 11,47 de ganancia estimada antes de devoluciones.",
-  "extra": [
-   "Menús y turnos",
-   "Revisión de cocina",
-   "Preparación",
-   "Servicio en sala",
-   "Cobros",
-   "Cierre diario",
-   "Estructura de costos y precio por plato",
-   "Caja, abonos y devoluciones"
-  ],
-  "status": "En desarrollo",
-  "web": true,
-  "ai": "En ensayo",
-  "why": "Desglosa el costo de cada porción para revisar el margen antes de cambiar el precio. Pregunta por validar.",
-  "report": "PDF ejecutivo y global del recorrido de ensayo.",
-  "link": "Integración opcional. Funciona por sí solo con tres indicadores básicos. Crear, ajustar o consolidar mediciones requiere Indicadores de Gestión."
- },
- {
-  "id": "farmacias",
-  "name": "ZYRON Farmacias",
-  "sector": "Salud",
-  "what": "Controla existencias por lote y separa los productos retenidos o vencidos.",
-  "ask": "¿Qué lotes habilitados vencen primero?",
-  "example": "De 12 cajas se devuelve una y se venden tres. Un conteo de siete exige justificar el faltante de una caja.",
-  "extra": [
-   "Devolución al proveedor",
-   "Detalle de venta",
-   "Recepción de receta",
-   "Preparar pedido",
-   "Propuesta de reposición",
-   "Conteo físico y ajuste por lote"
-  ],
-  "status": "En desarrollo",
-  "web": true,
-  "ai": "En ensayo",
-  "why": "Ayuda a localizar vencimientos para que el farmacéutico revise las existencias. Pregunta por validar.",
-  "report": "PDF ejecutivo y global del recorrido de ensayo.",
-  "link": "Integración opcional. Funciona por sí solo con tres indicadores básicos. Crear, ajustar o consolidar mediciones requiere Indicadores de Gestión."
- },
- {
-  "id": "negocios",
-  "name": "ZYRON Negocios",
-  "sector": "Comercio",
-  "what": "Sigue un pedido hasta el cobro y detecta productos que debes reponer.",
-  "ask": "¿Qué pedidos siguen por cobrar?",
-  "example": "Una venta de 100 con un abono de 60 deja un saldo de 40.",
-  "extra": [],
-  "status": "En desarrollo",
-  "web": true,
-  "ai": "En ensayo",
-  "why": "Resume saldos para priorizar los próximos cobros. Pregunta por validar.",
-  "report": "PDF ejecutivo y global del recorrido de ensayo.",
-  "link": "Integración opcional. Funciona por sí solo con tres indicadores básicos. Crear, ajustar o consolidar mediciones requiere Indicadores de Gestión."
- },
- {
-  "id": "inmobiliario",
-  "name": "ZYRON Inmobiliario",
-  "sector": "Inmuebles",
-  "what": "Relaciona inmuebles, visitas y acuerdos para seguir cada oportunidad.",
-  "ask": "¿Qué visitas terminaron en acuerdo?",
-  "example": "Dos acuerdos en diez visitas equivalen al 20 %.",
-  "extra": [],
-  "status": "En desarrollo",
-  "web": true,
-  "ai": "En ensayo",
-  "why": "Relaciona visitas y acuerdos para orientar el seguimiento de clientes. Pregunta por validar.",
-  "report": "PDF ejecutivo y global del recorrido de ensayo.",
-  "link": "Integración opcional. Funciona por sí solo con tres indicadores básicos. Crear, ajustar o consolidar mediciones requiere Indicadores de Gestión."
- },
- {
-  "id": "hoteles",
-  "name": "Hoteles y turismo",
-  "sector": "Alimentos y turismo",
-  "what": "Comprueba disponibilidad, ocupación e ingresos por habitación.",
-  "ask": "¿Qué habitaciones quedan por limpiar?",
-  "example": "Ocho de diez habitaciones ocupadas equivalen al 80 %.",
-  "extra": [],
-  "status": "En desarrollo",
-  "web": true,
-  "ai": "En ensayo",
-  "why": "Ordena pendientes de limpieza para preparar las próximas entradas. Pregunta por validar.",
-  "report": "PDF ejecutivo y global del recorrido de ensayo.",
-  "link": "Integración opcional. Funciona por sí solo con tres indicadores básicos. Crear, ajustar o consolidar mediciones requiere Indicadores de Gestión."
- },
- {
-  "id": "transporte",
-  "name": "Transporte y logística",
-  "sector": "Logística",
-  "what": "Sigue los despachos y comprueba la puntualidad de las entregas.",
-  "ask": "¿Qué envíos se retrasaron?",
-  "example": "Cuatro entregas puntuales de cinco representan el 80 % sobre una muestra pequeña.",
-  "extra": [],
-  "status": "En desarrollo",
-  "web": true,
-  "ai": "En ensayo",
-  "why": "Resume demoras para revisar las rutas afectadas. Pregunta por validar.",
-  "report": "PDF ejecutivo y global del recorrido de ensayo.",
-  "link": "Integración opcional. Funciona por sí solo con tres indicadores básicos. Crear, ajustar o consolidar mediciones requiere Indicadores de Gestión."
- },
- {
-  "id": "industria",
-  "name": "Industria y manufactura",
-  "sector": "Operaciones",
-  "what": "Relaciona producción y controles de calidad para detectar fallas.",
-  "ask": "¿Dónde se concentraron los defectos?",
-  "example": "Relacionar un lote con sus defectos y la revisión de la máquina.",
-  "extra": [],
-  "status": "En desarrollo",
-  "web": false,
-  "ai": "En desarrollo",
-  "why": "Uso previsto para detectar pendientes en producción, inventario y calidad.",
-  "report": "Informes disponibles por confirmar.",
-  "link": "Por confirmar. Integración con Indicadores de Gestión prevista."
- },
- {
-  "id": "rrhh",
-  "name": "Recursos humanos",
-  "sector": "Gestión",
-  "what": "Reúne asistencia, formación y desempeño del personal.",
-  "ask": "¿Qué capacitaciones siguen pendientes?",
-  "example": "Revisar quién completó la inducción.",
-  "extra": [],
-  "status": "En desarrollo",
-  "web": false,
-  "ai": "En desarrollo",
-  "why": "Uso previsto para detectar pendientes en personal, reclutamiento y documentación.",
-  "report": "Informes disponibles por confirmar.",
-  "link": "Por confirmar. Integración con Indicadores de Gestión prevista."
- },
- {
-  "id": "talleres",
-  "name": "Talleres y servicios técnicos",
-  "sector": "Servicios profesionales",
-  "what": "Sigue el equipo desde el diagnóstico hasta la entrega y la garantía.",
-  "ask": "¿Qué repuestos se usaron en esta orden?",
-  "example": "Consultar lo que autorizó el cliente y el plazo de garantía.",
-  "extra": [
-   "Recepción del equipo",
-   "Diagnóstico",
-   "Presupuesto",
-   "Aprobación del cliente",
-   "Orden de trabajo",
-   "Entradas al almacén",
-   "Consumo de repuestos",
-   "Mano de obra y prueba",
-   "Entrega del equipo",
-   "Seguimiento de garantía"
-  ],
-  "status": "En desarrollo",
-  "web": true,
-  "ai": "En ensayo",
-  "why": "Reúne los repuestos de cada orden para comprobar los costos. Pregunta por validar.",
-  "report": "PDF ejecutivo y global del recorrido de ensayo.",
-  "link": "Integración opcional. Funciona por sí solo con tres indicadores básicos. Crear, ajustar o consolidar mediciones requiere Indicadores de Gestión."
- },
- {
-  "id": "agricultura",
-  "name": "Agricultura y ganadería",
-  "sector": "Operaciones",
-  "what": "Ordena cosechas, animales e insumos para revisar el uso de recursos.",
-  "ask": "¿Qué insumos se usaron en la cosecha?",
-  "example": "Relacionar el consumo de semillas con la cosecha.",
-  "extra": [],
-  "status": "En desarrollo",
-  "web": false,
-  "ai": "En desarrollo",
-  "why": "Uso previsto para detectar pendientes en producción, cosechas y registros de animales.",
-  "report": "Informes disponibles por confirmar.",
-  "link": "Por confirmar. Integración con Indicadores de Gestión prevista."
- },
- {
-  "id": "construccion",
-  "name": "Construcción y proyectos",
-  "sector": "Inmuebles",
-  "what": "Compara el avance de una obra con su presupuesto y pagos.",
-  "ask": "¿Qué contratistas tienen pagos pendientes?",
-  "example": "Revisar avance y pagos antes del siguiente desembolso.",
-  "extra": [],
-  "status": "En desarrollo",
-  "web": false,
-  "ai": "En desarrollo",
-  "why": "Uso previsto para detectar pendientes en proyectos, presupuesto y avances.",
-  "report": "Informes disponibles por confirmar.",
-  "link": "Por confirmar. Integración con Indicadores de Gestión prevista."
- },
- {
-  "id": "consultoria",
-  "name": "Servicios profesionales y consultoría",
-  "sector": "Servicios profesionales",
-  "what": "Compara alcance, horas y honorarios para conocer el margen de cada proyecto.",
-  "ask": "¿Cómo afecta el nuevo alcance al margen?",
-  "example": "Un cambio aprobado lleva el proyecto de 20 a 30 horas.",
-  "extra": [
-   "Apertura del proyecto",
-   "Hitos y plazos",
-   "Cambios de alcance",
-   "Horas y costos",
-   "Entregables",
-   "Aprobación de entregas",
-   "Honorarios",
-   "Cobros",
-   "Cierre del trabajo"
-  ],
-  "status": "En desarrollo",
-  "web": true,
-  "ai": "En ensayo",
-  "why": "Resume los cambios de horas y costos para revisar la rentabilidad. Pregunta por validar.",
-  "report": "PDF ejecutivo y global del recorrido de ensayo.",
-  "link": "Integración opcional. Funciona por sí solo con tres indicadores básicos. Crear, ajustar o consolidar mediciones requiere Indicadores de Gestión."
- },
- {
-  "id": "veterinarias",
-  "name": "Veterinarias y cuidado animal",
-  "sector": "Salud",
-  "what": "Organiza citas, historias y cobros para cada animal atendido.",
-  "ask": "¿Qué controles están pendientes?",
-  "example": "Relacionar una cita con su próximo control.",
-  "extra": [],
-  "status": "En desarrollo",
-  "web": false,
-  "ai": "En desarrollo",
-  "why": "Uso previsto para detectar pendientes en pacientes, historias y seguimiento.",
-  "report": "Informes disponibles por confirmar.",
-  "link": "Por confirmar. Integración con Indicadores de Gestión prevista."
- },
- {
-  "id": "innovacion",
-  "name": "Innovación y Tecnología",
-  "sector": "Tecnología",
-  "what": "Prioriza ideas y sigue sus prototipos hasta la evaluación.",
-  "ask": "¿Qué ideas tienen mayor prioridad?",
-  "example": "Ordenar tres ideas antes de invertir en un piloto.",
-  "extra": [],
-  "status": "En desarrollo",
-  "web": false,
-  "ai": "En desarrollo",
-  "why": "Uso previsto para detectar pendientes en registro de ideas.",
-  "report": "Informes disponibles por confirmar.",
-  "link": "Por confirmar. Integración con Indicadores de Gestión prevista."
- },
- {
-  "id": "robotica",
-  "name": "Robótica",
-  "sector": "Tecnología",
-  "what": "Sigue pruebas y mantenimiento de robots para planificar intervenciones.",
-  "ask": "¿Qué equipos tienen revisiones próximas?",
-  "example": "Relacionar una falla con la última prueba.",
-  "extra": [],
-  "status": "En desarrollo",
-  "web": false,
-  "ai": "En desarrollo",
-  "why": "Uso previsto para detectar pendientes en inventario de robots y componentes.",
-  "report": "Informes disponibles por confirmar.",
-  "link": "Por confirmar. Integración con Indicadores de Gestión prevista."
- },
- {
-  "id": "automatizacion",
-  "name": "Automatización",
-  "sector": "Tecnología",
-  "what": "Identifica tareas repetidas y mide tiempos ahorrados.",
-  "ask": "¿Qué proceso ahorra más tiempo?",
-  "example": "Comparar el tiempo de una tarea antes y después del cambio.",
-  "extra": [],
-  "status": "En desarrollo",
-  "web": false,
-  "ai": "En desarrollo",
-  "why": "Uso previsto para detectar pendientes en mapa de procesos y aprobaciones.",
-  "report": "Informes disponibles por confirmar.",
-  "link": "Por confirmar. Integración con Indicadores de Gestión prevista."
- },
- {
-  "id": "electronica",
-  "name": "Electrónica",
-  "sector": "Tecnología",
-  "what": "Rastrea componentes y pruebas para investigar fallas de prototipos.",
-  "ask": "¿Qué lotes aparecen en pruebas fallidas?",
-  "example": "Ubicar el lote usado en un circuito.",
-  "extra": [],
-  "status": "En desarrollo",
-  "web": false,
-  "ai": "En desarrollo",
-  "why": "Uso previsto para detectar pendientes en inventario de componentes y lotes.",
-  "report": "Informes disponibles por confirmar.",
-  "link": "Por confirmar. Integración con Indicadores de Gestión prevista."
- },
- {
-  "id": "petroleo-energia",
-  "name": "ZYRON Petróleo y Energía",
-  "sector": "Operaciones",
-  "what": "Contrasta producción, disponibilidad y costos de los activos.",
-  "ask": "¿Qué activo tuvo más interrupciones?",
-  "example": "Contrastar la parada de un equipo con su producción.",
-  "extra": [],
-  "status": "En desarrollo",
-  "web": false,
-  "ai": "En desarrollo",
-  "why": "Uso previsto para detectar pendientes en instalaciones y activos energéticos.",
-  "report": "Informes disponibles por confirmar.",
-  "link": "Por confirmar. Integración con Indicadores de Gestión prevista."
- },
- {
-  "id": "gestion-ambiental",
-  "name": "ZYRON Gestión Ambiental",
-  "sector": "Operaciones",
-  "what": "Reúne consumos, incidentes y compromisos para vigilar su cumplimiento.",
-  "ask": "¿Qué permisos están por vencer?",
-  "example": "Revisar el consumo de agua frente al periodo anterior.",
-  "extra": [],
-  "status": "En desarrollo",
-  "web": false,
-  "ai": "En desarrollo",
-  "why": "Uso previsto para detectar pendientes en consumos, emisiones, residuos y vertidos.",
-  "report": "Informes disponibles por confirmar.",
-  "link": "Por confirmar. Integración con Indicadores de Gestión prevista."
- },
- {
-  "id": "resiliencia",
-  "name": "Resiliencia y Gestión Estratégica",
-  "sector": "Gestión",
-  "what": "Vincula incidentes y planes de continuidad con medidas de recuperación.",
-  "ask": "¿Qué acciones del simulacro siguen abiertas?",
-  "example": "Consultar la medida pendiente después de un simulacro.",
-  "extra": [],
-  "status": "En desarrollo",
-  "web": false,
-  "ai": "En desarrollo",
-  "why": "Uso previsto para detectar pendientes en evaluación de riesgos e incidentes vinculados.",
-  "report": "Informes disponibles por confirmar.",
-  "link": "Por confirmar. Integración con Indicadores de Gestión prevista."
- },
- {
-  "id": "organizaciones-publicas",
-  "name": "Organizaciones Públicas",
-  "sector": "Sector público",
-  "what": "Sigue expedientes y tiempos de respuesta para atender solicitudes ciudadanas.",
-  "ask": "¿Qué solicitudes exceden su plazo?",
-  "example": "Localizar trámites sin respuesta antes de cerrar el mes.",
-  "extra": [],
-  "status": "En desarrollo",
-  "web": false,
-  "ai": "En desarrollo",
-  "why": "Uso previsto para detectar pendientes en solicitudes y expedientes ciudadanos.",
-  "report": "Informes disponibles por confirmar.",
-  "link": "Por confirmar. Integración con Indicadores de Gestión prevista."
- },
- {
-  "id": "registro-civil",
-  "name": "ZYRON Registro Civil",
-  "sector": "Sector público",
-  "web": true,
-  "what": "Revisa trámites y actos de la oficina para detectar retrasos y registros incompletos.",
-  "report": "Informes ejecutivo y global en ensayo.",
-  "ai": "En ensayo",
-  "why": "Ayuda a consultar los datos de la oficina y revisar trámites pendientes. Alcance por confirmar.",
-  "ask": "¿Qué trámites siguen pendientes?",
-  "example": "Al revisar una carga de nueve filas, el equipo identifica una incompleta y un posible duplicado.",
-  "link": "Integración opcional. Tres indicadores básicos de puntualidad, duración y pendientes. Consolidarlos requiere Indicadores de Gestión. Conexión por confirmar.",
-  "note": "En desarrollo · Ensayo restringido",
-  "status": "En desarrollo"
- },
- {
-  "id": "psicologia-organizacional",
-  "name": "Psicología Organizacional",
-  "sector": "Gestión",
-  "web": false,
-  "what": "Permitirá comparar el clima laboral entre campañas y seguir las mejoras acordadas.",
-  "report": "Informes y formatos por confirmar.",
-  "ai": "En desarrollo",
-  "why": "Se prevé resumir tendencias del equipo con resultados agregados para orientar acciones de mejora.",
-  "ask": "¿Cómo cambió la participación entre campañas?",
-  "example": "Si participan 40 de 50 personas, la participación del equipo es del 80 %.",
-  "link": "Por confirmar. La integración con Indicadores de Gestión está en diseño.",
-  "note": "En diseño · Funciones previstas",
-  "status": "En desarrollo"
- }
-]</script><script src="js/comparar34.js?v=35"></script></body>
+<script type="application/json" id="zc-data">[{"id": "indicadores", "anchor": "indicadores", "name": "Indicadores de Gestión", "sector": "Gestión", "what": "Detecta qué resultados se apartan de la meta y cuánto falta para alcanzarla.", "functions": ["Metas y fórmulas", "Mediciones e historial", "Brechas y semáforos", "Comparación de periodos", "Seguimiento de acciones", "Tablero de sectores autorizados", "Objetivos, metas y mediciones", "Consulta de indicadores e informes", "Margen operativo de cierres autorizados"], "report": "Informe de gestión y evolución de indicadores.", "why": "Explica desviaciones para priorizar acciones. Las fórmulas calculan las brechas.", "ask": "¿Qué meta se alejó más este mes?", "example": "Con 80 unidades frente a una meta de 100 faltan 20. ", "venta": true, "ai": "Ejemplo de uso", "status": "Disponible", "web": true, "win": true, "closed": false, "link": "Funciona por sí solo. Consultar cierres o datos educativos requiere la licencia del módulo de origen y permisos.", "q": {"discount": 12, "entry": "USD 648", "month": "USD 30", "annual": "USD 316,80", "monthly": [["USD 678", "USD 108,48", "USD 786,48"], ["USD 964,80", "USD 154,37", "USD 1.119,17"]], "rate": 16, "first": "USD 1.008", "pre": "USD 964,80"}, "sectorial": false}, {"id": "estados-financieros", "anchor": "financiero", "name": "Ganancias y Pérdidas", "sector": "Finanzas", "what": "Carga el estado de resultados y descubre qué partidas cambiaron la utilidad.", "functions": ["Carga y revisión de estados", "Conciliación de importes", "Variaciones y proporciones", "Historial de cierres", "Tendencias y comparación de periodos", "Ganancias y Pérdidas", "Carga y análisis de estados financieros", "Informes y cierres"], "report": "PDF ejecutivo y detallado. Comparativos si hay periodos compatibles.", "why": "Explica variaciones para distinguir un mayor gasto de una caída de ingresos.", "ask": "¿Qué gasto explica la caída de la utilidad?", "example": "Si las ventas no cambian y el gasto aumenta 200, la utilidad baja 200, sin otros cambios.", "venta": true, "ai": "Ejemplo de uso", "status": "Disponible", "web": true, "win": true, "closed": false, "link": "Integración opcional. Puedes usar Ganancias y Pérdidas por sí solo. Sus cierres autorizados pueden alimentar el tablero común.", "q": {"discount": 12, "entry": "USD 648", "month": "USD 30", "annual": "USD 316,80", "monthly": [["USD 678", "USD 108,48", "USD 786,48"], ["USD 964,80", "USD 154,37", "USD 1.119,17"]], "rate": 16, "first": "USD 1.008", "pre": "USD 964,80"}, "sectorial": false}, {"id": "prospectiva", "anchor": "prospectiva", "name": "Planificación Prospectiva Estratégica", "sector": "Gestión", "what": "Compara escenarios y convierte la estrategia elegida en un plan de seguimiento.", "functions": ["Diagnóstico", "FODA y Kendall", "MICMAC", "MACTOR", "MORPHOL", "SMIC-Prob-Expert", "MULTIPOL", "Plan y seguimiento", "Simulación e historial", "Diagnóstico y variables clave", "Análisis de actores y escenarios", "Comparación de decisiones y seguimiento"], "report": "Guías e informes ejecutivo y global según etapa. Alcance final por confirmar.", "why": "Propone hipótesis para explorar riesgos. El equipo valida los supuestos.", "ask": "¿Qué cambia si baja la demanda?", "example": "Comparar abrir otra sede, ampliar o esperar.", "venta": false, "ai": "Ejemplo de uso", "status": "No disponible", "web": true, "win": false, "closed": false, "link": "Integración opcional. El plan funciona solo. Envío de metas a Indicadores de Gestión por confirmar.", "q": {"discount": 12, "entry": "USD 1.620", "month": "USD 120", "annual": "USD 1.267,20", "monthly": [["USD 1.740", "USD 278,40", "USD 2.018,40"], ["USD 2.887,20", "USD 461,95", "USD 3.349,15"]], "rate": 16, "first": "USD 3.060", "pre": "USD 2.887,20"}, "sectorial": false}, {"id": "contabilidad", "anchor": "contabilidad", "name": "Contabilidad y Administración", "sector": "Finanzas", "what": "Reúne ingresos, pagos y cuentas pendientes para revisar la caja.", "functions": ["Ingresos y gastos", "Cuentas por cobrar y pagar", "Tesorería", "Presupuesto", "Conciliación bancaria", "Libro auxiliar", "Cobros, pagos y tesorería", "Presupuesto, comparativos e informes"], "report": "Saldos y movimientos. Exportaciones por confirmar.", "why": "La explicación de movimientos ayudaría a localizar diferencias. Funcionamiento por confirmar.", "ask": "¿Qué cobros siguen pendientes?", "example": "Una factura de 900 con un abono de 300 deja 600 por cobrar.", "venta": false, "ai": "Alcance por confirmar", "status": "No disponible", "web": true, "win": false, "closed": false, "link": "Funciona por sí solo. No necesita otra licencia para su actividad principal.", "sectorial": false}, {"id": "educacion", "anchor": "educacion", "name": "Educación", "sector": "Educación", "what": "Sigue a cada estudiante desde la inscripción hasta el informe académico.", "functions": ["Inscripción y expediente", "Importación institucional", "Planificación académica", "Asistencia", "Evaluaciones", "Seguimiento por estudiante", "Inscripción y expedientes", "Calificaciones", "Perfil y progreso", "Alertas de seguimiento", "Actividades de refuerzo", "Comunicación con representantes", "Administración y pagos", "Indicadores e informes"], "report": "Informes por estudiante e institución.", "why": "Resume el desempeño para orientar la revisión del docente.", "ask": "¿Qué grupo tuvo más ausencias?", "example": "5 ausencias en 100 asistencias previstas representan el 5 %.", "venta": false, "ai": "Ejemplo de uso", "status": "No disponible", "web": true, "win": false, "closed": false, "link": "Integración opcional. Funciona por sí solo. El seguimiento consolidado requiere Indicadores de Gestión.", "q": {"discount": 12, "entry": "USD 0", "month": "USD 600", "annual": "USD 6.336", "monthly": [["USD 600", "USD 96", "USD 696"], ["USD 6.336", "USD 1.013,76", "USD 7.349,76"]], "rate": 16, "first": "USD 7.200", "pre": "USD 6.336"}, "edu": ["USD 5", "USD 10"], "sectorial": false}, {"id": "odontologia", "anchor": "odontologia", "name": "Odontología (ZYRON Salud)", "sector": "Salud", "what": "Reúne historia, odontograma y presupuesto para dar continuidad a cada consulta.", "functions": ["Agenda", "Historia odontológica", "Odontograma", "Plan de tratamiento", "Presupuestos y cobros", "Agenda y confirmación de citas", "Odontograma e historial por pieza dental", "Presupuestos e informes de consulta", "Estudios adjuntos y seguimiento de tratamientos"], "report": "Resumen de atención y presupuesto. Formatos por confirmar.", "why": "Ordena notas para que el odontólogo las revise y firme.", "ask": "¿Qué datos faltan en la ficha de esta cita?", "example": "Una cita vincula el registro dental y su presupuesto.", "venta": false, "ai": "Ejemplo de uso", "status": "No disponible", "web": true, "win": true, "closed": true, "link": "Funciona por sí solo. No necesita la licencia de Medicina.", "sectorial": false}, {"id": "medicina", "anchor": "salud", "name": "Medicina (ZYRON Salud)", "sector": "Salud", "what": "Organiza la consulta de Cardiología y el seguimiento del paciente.", "functions": ["Agenda de Cardiología", "Historia clínica", "Estudios", "Consulta", "Seguimiento", "Historia clínica general", "Cardiología, órdenes y estudios", "Constancias y seguimiento"], "report": "Resumen de consulta. Otras especialidades e informes por confirmar.", "why": "Organiza antecedentes para la revisión del médico. Toda decisión es profesional.", "ask": "¿Qué estudios se adjuntaron a esta consulta?", "example": "La cita de las 11:50 reúne antecedentes y estudios.", "venta": false, "ai": "Ejemplo de uso", "status": "No disponible", "web": true, "win": false, "closed": true, "link": "Funciona por sí solo. No necesita otra licencia para su actividad principal.", "sectorial": false}, {"id": "legal", "name": "ZYRON Legal", "sector": "Servicios profesionales", "what": "Controla expedientes, plazos y cobros para saber qué caso atender primero.", "ask": "¿Qué expedientes tienen plazos próximos?", "example": "Un honorario de 400 con un abono de 100 deja 300 pendientes.", "extra": [], "status": "No disponible", "web": true, "ai": "Ejemplo de uso", "why": "Resume el estado del expediente para preparar la revisión del abogado.", "report": "PDF ejecutivo y global.", "link": "Integración opcional. Funciona por sí solo con tres indicadores básicos. Crear, ajustar o consolidar mediciones requiere Indicadores de Gestión.", "sectorial": true}, {"id": "fitness", "name": "ZYRON Fitness", "sector": "Bienestar", "what": "Coordina rutinas, reservas y membresías para organizar las sesiones.", "ask": "¿Qué membresías vencen esta semana?", "example": "Un socio reserva una clase y registra 45 minutos de entrenamiento.", "extra": [], "status": "No disponible", "web": true, "ai": "Ejemplo de uso", "why": "Organiza restricciones y progreso para revisar la próxima sesión con el entrenador.", "report": "PDF ejecutivo y global.", "link": "Integración opcional. Funciona por sí solo con tres indicadores básicos. Crear, ajustar o consolidar mediciones requiere Indicadores de Gestión.", "sectorial": true}, {"id": "restaurantes", "name": "ZYRON Restaurantes", "sector": "Alimentos y turismo", "what": "Calcula el costo del plato y concilia lo servido, cobrado y pendiente.", "ask": "¿Cuánto cuesta servir este plato?", "example": "Una mesa sirve seis unidades por 38 USD netos. El costo de 26,53 deja 11,47 de ganancia estimada antes de devoluciones.", "extra": ["Menús y turnos", "Revisión de cocina", "Preparación", "Servicio en sala", "Cobros", "Cierre diario", "Estructura de costos y precio por plato", "Caja, abonos y devoluciones"], "status": "No disponible", "web": true, "ai": "Ejemplo de uso", "why": "Desglosa el costo de cada porción para revisar el margen antes de cambiar el precio.", "report": "PDF ejecutivo y global.", "link": "Integración opcional. Funciona por sí solo con tres indicadores básicos. Crear, ajustar o consolidar mediciones requiere Indicadores de Gestión.", "sectorial": true}, {"id": "farmacias", "name": "ZYRON Farmacias", "sector": "Salud", "what": "Controla existencias por lote y separa los productos retenidos o vencidos.", "ask": "¿Qué lotes habilitados vencen primero?", "example": "De 12 cajas se devuelve una y se venden tres. Un conteo de siete exige justificar el faltante de una caja.", "extra": ["Devolución al proveedor", "Detalle de venta", "Recepción de receta", "Preparar pedido", "Propuesta de reposición", "Conteo físico y ajuste por lote"], "status": "No disponible", "web": true, "ai": "Ejemplo de uso", "why": "Ayuda a localizar vencimientos para que el farmacéutico revise las existencias.", "report": "PDF ejecutivo y global.", "link": "Integración opcional. Funciona por sí solo con tres indicadores básicos. Crear, ajustar o consolidar mediciones requiere Indicadores de Gestión.", "sectorial": true}, {"id": "negocios", "name": "ZYRON Negocios", "sector": "Comercio", "what": "Sigue un pedido hasta el cobro y detecta productos que debes reponer.", "ask": "¿Qué pedidos siguen por cobrar?", "example": "Una venta de 100 con un abono de 60 deja un saldo de 40.", "extra": [], "status": "No disponible", "web": true, "ai": "Ejemplo de uso", "why": "Resume saldos para priorizar los próximos cobros.", "report": "PDF ejecutivo y global.", "link": "Integración opcional. Funciona por sí solo con tres indicadores básicos. Crear, ajustar o consolidar mediciones requiere Indicadores de Gestión.", "sectorial": true}, {"id": "inmobiliario", "name": "ZYRON Inmobiliario", "sector": "Inmuebles", "what": "Relaciona inmuebles, visitas y acuerdos para seguir cada oportunidad.", "ask": "¿Qué visitas terminaron en acuerdo?", "example": "Dos acuerdos en diez visitas equivalen al 20 %.", "extra": [], "status": "No disponible", "web": true, "ai": "Ejemplo de uso", "why": "Relaciona visitas y acuerdos para orientar el seguimiento de clientes.", "report": "PDF ejecutivo y global.", "link": "Integración opcional. Funciona por sí solo con tres indicadores básicos. Crear, ajustar o consolidar mediciones requiere Indicadores de Gestión.", "sectorial": true}, {"id": "hoteles", "name": "Hoteles y turismo", "sector": "Alimentos y turismo", "what": "Comprueba disponibilidad, ocupación e ingresos por habitación.", "ask": "¿Qué habitaciones quedan por limpiar?", "example": "Ocho de diez habitaciones ocupadas equivalen al 80 %.", "extra": [], "status": "No disponible", "web": true, "ai": "Ejemplo de uso", "why": "Ordena pendientes de limpieza para preparar las próximas entradas.", "report": "PDF ejecutivo y global.", "link": "Integración opcional. Funciona por sí solo con tres indicadores básicos. Crear, ajustar o consolidar mediciones requiere Indicadores de Gestión.", "sectorial": true}, {"id": "transporte", "name": "Transporte y logística", "sector": "Logística", "what": "Sigue los despachos y comprueba la puntualidad de las entregas.", "ask": "¿Qué envíos se retrasaron?", "example": "Cuatro entregas puntuales de cinco representan el 80 % sobre una muestra pequeña.", "extra": [], "status": "No disponible", "web": true, "ai": "Ejemplo de uso", "why": "Resume demoras para revisar las rutas afectadas.", "report": "PDF ejecutivo y global.", "link": "Integración opcional. Funciona por sí solo con tres indicadores básicos. Crear, ajustar o consolidar mediciones requiere Indicadores de Gestión.", "sectorial": true}, {"id": "industria", "name": "Industria y manufactura", "sector": "Operaciones", "what": "Relaciona producción y controles de calidad para detectar fallas.", "ask": "¿Dónde se concentraron los defectos?", "example": "Relacionar un lote con sus defectos y la revisión de la máquina.", "extra": [], "status": "No disponible", "web": false, "ai": "Alcance por confirmar", "why": "Uso previsto para detectar pendientes en producción, inventario y calidad.", "report": "Informes disponibles por confirmar.", "link": "Por confirmar. Integración con Indicadores de Gestión prevista.", "sectorial": true}, {"id": "rrhh", "name": "Recursos humanos", "sector": "Gestión", "what": "Reúne asistencia, formación y desempeño del personal.", "ask": "¿Qué capacitaciones siguen pendientes?", "example": "Revisar quién completó la inducción.", "extra": [], "status": "No disponible", "web": false, "ai": "Alcance por confirmar", "why": "Uso previsto para detectar pendientes en personal, reclutamiento y documentación.", "report": "Informes disponibles por confirmar.", "link": "Por confirmar. Integración con Indicadores de Gestión prevista.", "sectorial": true}, {"id": "talleres", "name": "Talleres y servicios técnicos", "sector": "Servicios profesionales", "what": "Sigue el equipo desde el diagnóstico hasta la entrega y la garantía.", "ask": "¿Qué repuestos se usaron en esta orden?", "example": "Consultar lo que autorizó el cliente y el plazo de garantía.", "extra": ["Recepción del equipo", "Diagnóstico", "Presupuesto", "Aprobación del cliente", "Orden de trabajo", "Entradas al almacén", "Consumo de repuestos", "Mano de obra y prueba", "Entrega del equipo", "Seguimiento de garantía"], "status": "No disponible", "web": true, "ai": "Ejemplo de uso", "why": "Reúne los repuestos de cada orden para comprobar los costos.", "report": "PDF ejecutivo y global.", "link": "Integración opcional. Funciona por sí solo con tres indicadores básicos. Crear, ajustar o consolidar mediciones requiere Indicadores de Gestión.", "sectorial": true}, {"id": "agricultura", "name": "Agricultura y ganadería", "sector": "Operaciones", "what": "Ordena cosechas, animales e insumos para revisar el uso de recursos.", "ask": "¿Qué insumos se usaron en la cosecha?", "example": "Relacionar el consumo de semillas con la cosecha.", "extra": [], "status": "No disponible", "web": false, "ai": "Alcance por confirmar", "why": "Uso previsto para detectar pendientes en producción, cosechas y registros de animales.", "report": "Informes disponibles por confirmar.", "link": "Por confirmar. Integración con Indicadores de Gestión prevista.", "sectorial": true}, {"id": "construccion", "name": "Construcción y proyectos", "sector": "Inmuebles", "what": "Compara el avance de una obra con su presupuesto y pagos.", "ask": "¿Qué contratistas tienen pagos pendientes?", "example": "Revisar avance y pagos antes del siguiente desembolso.", "extra": [], "status": "No disponible", "web": false, "ai": "Alcance por confirmar", "why": "Uso previsto para detectar pendientes en proyectos, presupuesto y avances.", "report": "Informes disponibles por confirmar.", "link": "Por confirmar. Integración con Indicadores de Gestión prevista.", "sectorial": true}, {"id": "consultoria", "name": "Servicios profesionales y consultoría", "sector": "Servicios profesionales", "what": "Compara alcance, horas y honorarios para conocer el margen de cada proyecto.", "ask": "¿Cómo afecta el nuevo alcance al margen?", "example": "Un cambio aprobado lleva el proyecto de 20 a 30 horas.", "extra": ["Apertura del proyecto", "Hitos y plazos", "Cambios de alcance", "Horas y costos", "Entregables", "Aprobación de entregas", "Honorarios", "Cobros", "Cierre del trabajo"], "status": "No disponible", "web": true, "ai": "Ejemplo de uso", "why": "Resume los cambios de horas y costos para revisar la rentabilidad.", "report": "PDF ejecutivo y global.", "link": "Integración opcional. Funciona por sí solo con tres indicadores básicos. Crear, ajustar o consolidar mediciones requiere Indicadores de Gestión.", "sectorial": true}, {"id": "veterinarias", "name": "Veterinarias y cuidado animal", "sector": "Salud", "what": "Organiza citas, historias y cobros para cada animal atendido.", "ask": "¿Qué controles están pendientes?", "example": "Relacionar una cita con su próximo control.", "extra": [], "status": "No disponible", "web": false, "ai": "Alcance por confirmar", "why": "Uso previsto para detectar pendientes en pacientes, historias y seguimiento.", "report": "Informes disponibles por confirmar.", "link": "Por confirmar. Integración con Indicadores de Gestión prevista.", "sectorial": true}, {"id": "innovacion", "name": "Innovación y Tecnología", "sector": "Tecnología", "what": "Prioriza ideas y sigue sus prototipos hasta la evaluación.", "ask": "¿Qué ideas tienen mayor prioridad?", "example": "Ordenar tres ideas antes de invertir en una prueba.", "extra": [], "status": "No disponible", "web": false, "ai": "Alcance por confirmar", "why": "Uso previsto para detectar pendientes en registro de ideas.", "report": "Informes disponibles por confirmar.", "link": "Por confirmar. Integración con Indicadores de Gestión prevista.", "sectorial": true}, {"id": "robotica", "name": "Robótica", "sector": "Tecnología", "what": "Sigue pruebas y mantenimiento de robots para planificar intervenciones.", "ask": "¿Qué equipos tienen revisiones próximas?", "example": "Relacionar una falla con la última prueba.", "extra": [], "status": "No disponible", "web": false, "ai": "Alcance por confirmar", "why": "Uso previsto para detectar pendientes en inventario de robots y componentes.", "report": "Informes disponibles por confirmar.", "link": "Por confirmar. Integración con Indicadores de Gestión prevista.", "sectorial": true}, {"id": "automatizacion", "name": "Automatización", "sector": "Tecnología", "what": "Identifica tareas repetidas y mide tiempos ahorrados.", "ask": "¿Qué proceso ahorra más tiempo?", "example": "Comparar el tiempo de una tarea antes y después del cambio.", "extra": [], "status": "No disponible", "web": false, "ai": "Alcance por confirmar", "why": "Uso previsto para detectar pendientes en mapa de procesos y aprobaciones.", "report": "Informes disponibles por confirmar.", "link": "Por confirmar. Integración con Indicadores de Gestión prevista.", "sectorial": true}, {"id": "electronica", "name": "Electrónica", "sector": "Tecnología", "what": "Rastrea componentes y pruebas para investigar fallas de prototipos.", "ask": "¿Qué lotes aparecen en pruebas fallidas?", "example": "Ubicar el lote usado en un circuito.", "extra": [], "status": "No disponible", "web": false, "ai": "Alcance por confirmar", "why": "Uso previsto para detectar pendientes en inventario de componentes y lotes.", "report": "Informes disponibles por confirmar.", "link": "Por confirmar. Integración con Indicadores de Gestión prevista.", "sectorial": true}, {"id": "petroleo-energia", "name": "ZYRON Petróleo y Energía", "sector": "Operaciones", "what": "Contrasta producción, disponibilidad y costos de los activos.", "ask": "¿Qué activo tuvo más interrupciones?", "example": "Contrastar la parada de un equipo con su producción.", "extra": [], "status": "No disponible", "web": false, "ai": "Alcance por confirmar", "why": "Uso previsto para detectar pendientes en instalaciones y activos energéticos.", "report": "Informes disponibles por confirmar.", "link": "Por confirmar. Integración con Indicadores de Gestión prevista.", "sectorial": true}, {"id": "gestion-ambiental", "name": "ZYRON Gestión Ambiental", "sector": "Operaciones", "what": "Reúne consumos, incidentes y compromisos para vigilar su cumplimiento.", "ask": "¿Qué permisos están por vencer?", "example": "Revisar el consumo de agua frente al periodo anterior.", "extra": [], "status": "No disponible", "web": false, "ai": "Alcance por confirmar", "why": "Uso previsto para detectar pendientes en consumos, emisiones, residuos y vertidos.", "report": "Informes disponibles por confirmar.", "link": "Por confirmar. Integración con Indicadores de Gestión prevista.", "sectorial": true}, {"id": "resiliencia", "name": "Resiliencia y Gestión Estratégica", "sector": "Gestión", "what": "Vincula incidentes y planes de continuidad con medidas de recuperación.", "ask": "¿Qué acciones del simulacro siguen abiertas?", "example": "Consultar la medida pendiente después de un simulacro.", "extra": [], "status": "No disponible", "web": false, "ai": "Alcance por confirmar", "why": "Uso previsto para detectar pendientes en evaluación de riesgos e incidentes vinculados.", "report": "Informes disponibles por confirmar.", "link": "Por confirmar. Integración con Indicadores de Gestión prevista.", "sectorial": true}, {"id": "organizaciones-publicas", "name": "Organizaciones Públicas", "sector": "Sector público", "what": "Sigue expedientes y tiempos de respuesta para atender solicitudes ciudadanas.", "ask": "¿Qué solicitudes exceden su plazo?", "example": "Localizar trámites sin respuesta antes de cerrar el mes.", "extra": [], "status": "No disponible", "web": false, "ai": "Alcance por confirmar", "why": "Uso previsto para detectar pendientes en solicitudes y expedientes ciudadanos.", "report": "Informes disponibles por confirmar.", "link": "Por confirmar. Integración con Indicadores de Gestión prevista.", "sectorial": true}, {"id": "registro-civil", "name": "ZYRON Registro Civil", "sector": "Sector público", "web": true, "what": "Revisa trámites y actos de la oficina para detectar retrasos y registros incompletos.", "report": "Informes ejecutivo y global.", "ai": "Ejemplo de uso", "why": "Ayuda a consultar los datos de la oficina y revisar trámites pendientes. Alcance por confirmar.", "ask": "¿Qué trámites siguen pendientes?", "example": "Al revisar una carga de nueve filas, el equipo identifica una incompleta y un posible duplicado.", "link": "Integración opcional. Tres indicadores básicos de puntualidad, duración y pendientes. Consolidarlos requiere Indicadores de Gestión. Conexión por confirmar.", "status": "No disponible", "sectorial": true}, {"id": "psicologia-organizacional", "name": "Psicología Organizacional", "sector": "Gestión", "web": false, "what": "Permite comparar el clima laboral entre campañas y seguir las mejoras acordadas.", "report": "Informes y formatos por confirmar.", "ai": "Alcance por confirmar", "why": "Se prevé resumir tendencias del equipo con resultados agregados para orientar acciones de mejora.", "ask": "¿Cómo cambió la participación entre campañas?", "example": "Si participan 40 de 50 personas, la participación del equipo es del 80 %.", "link": "Integración con Indicadores de Gestión por confirmar.", "status": "No disponible", "sectorial": true}]</script><script src="js/comparar34.js?v=37"></script></body>
 </html>
 
 

@@ -2,7 +2,7 @@
 'use strict'
 const get=id=>document.getElementById(id),op=get('zc-open'),all=JSON.parse(get('zc-data').textContent)
 // Los sectores usan la misma lista de funciones que se muestra al pie de la página.
-for(const m of all)if(m.status==='En desarrollo'){
+for(const m of all)if(m.sectorial){
  const source=document.querySelector('[data-zyron-sector="'+m.id+'"]')
  m.functions=Array.from(source.querySelectorAll('li'),li=>li.textContent.trim())
 }
@@ -20,8 +20,8 @@ d.innerHTML=`
 <button id="zc-toggle" aria-expanded="false" aria-controls="zc-filters">Filtros</button>
 <div id="zc-filters">
 <label>Sector<select id="zc-sec"><option value="">Todos los sectores</option>${opts([...new Set(all.map(m=>m.sector))].sort((a,b)=>a.localeCompare(b,'es')))}</select></label>
-<label>Modalidad<select id="zc-mod"><option value="">Todas</option><option value="web">Web</option><option value="win">Web (Windows en piloto)</option><option value="unknown">Por confirmar</option></select></label>
-<label>Estado<select id="zc-state"><option value="">Todos</option>${opts(['Disponible','Piloto','En desarrollo'])}</select></label>
+<label>Modalidad<select id="zc-mod"><option value="">Todas</option><option value="web">Web</option><option value="win">Web y Windows</option><option value="unknown">Por confirmar</option></select></label>
+<label>Estado<select id="zc-state"><option value="">Todos</option>${opts([...new Set(all.map(m=>m.status))])}</select></label>
 <button id="zc-reset">Limpiar</button></div></div>
 <div class="zc-bar"><span id="zc-count" role="status"></span><div id="zc-pages" hidden><button aria-label="Columnas anteriores" title="Columnas anteriores" id="zc-prev">←</button><button aria-label="Columnas siguientes" title="Columnas siguientes" id="zc-next">→</button></div><button id="zc-pick" disabled>Comparar selección</button></div>
 <div id="zc-scroll" tabindex="0" role="region" aria-label="Resultados de la comparación. Desplázate para consultar todas las columnas."></div>
@@ -40,32 +40,32 @@ const quote=m=>{
  return (m.venta?'':'<b>Solo referencia</b><br>')+
  (m.edu?'Sin entrada. Al mes, '+m.edu[0]+' por estudiante activo y '+m.edu[1]+' por docente habilitado.<br>Con 100 y 10, respectivamente, el prepago es '+q.annual+'.':
  'Entrada <b>'+q.entry+'</b><br>Al mes <b>'+q.month+'</b>'+'<br>Prepago de 12 cuotas (−'+q.discount+' %) <b>'+q.annual+'</b>')+
- (m.venta?'<span data-current>'+current(m)+'</span>':'<br>Sin cobro en el piloto.')
+ (m.venta?'<span data-current>'+current(m)+'</span>':'<br>Solo como referencia.')
 }
 const route=document.querySelector('#ruta-contacto').dataset
 const steps=key=>'<span class="zc-steps"><b>Qué sigue</b>'+esc(route[key])+'</span>'
 function related(m){
- if(!['estados-financieros','educacion','prospectiva'].includes(m.id)&&!(m.status==='En desarrollo'&&m.web))return ''
+ if(!['estados-financieros','educacion','prospectiva'].includes(m.id)&&!(m.sectorial&&m.web))return ''
  const q=find('indicadores').q
  return '<details class="zc-extra"><summary>Precio de Indicadores</summary>Entrada '+q.entry+' y '+q.month+' al mes antes del IVA. Con primera cuota e IVA en Venezuela, '+q.monthly[0][2]+'.<a data-go href="#zyron-map-indicadores">Ver ficha y precio de Indicadores</a></details>'
 }
 function fields(m){
- const list=m.functions, more=m.extra||[], dev=m.status==='En desarrollo'
+ const list=m.functions, more=m.extra||[], dev=m.sectorial
  const info=(a)=>'<ul>'+a.map(l=>'<li>'+esc(l)+'</li>').join('')+'</ul>'
  const links=(dev&&m.web?'Integración opcional. Cuando esté disponible incluirá tres indicadores básicos. Para crear, ajustar o consolidar mediciones necesitarás otra licencia.':m.link).split('. ')
  const ai=esc(m.why)+'<em>Ejemplo · «'+esc(m.ask)+'»</em>'
  return ['<span class="zc-status '+(dev?'build':m.venta?'sale':'trial')+'">'+m.status+'</span><b class="zc-name">'+esc(m.name)+'</b><span class="zc-sector">'+esc(m.sector)+'</span>',
  esc(m.what),
- esc(list.slice(0,2).join(' · '))+'<details><summary>Ver funciones ('+(list.length+more.length)+')</summary>'+info(list)+(more.length?'<b>También en ensayo local</b>'+info(more):'')+'</details><span class="zc-report">'+esc(m.report)+'</span>',
+ esc(list.slice(0,2).join(' · '))+'<details><summary>Ver funciones ('+(list.length+more.length)+')</summary>'+info(list)+(more.length?'<b>Otras funciones</b>'+info(more):'')+'</details><span class="zc-report">'+esc(m.report)+'</span>',
  '<b>'+m.ai+'</b><br>'+(m.venta?'Los cálculos funcionan sin IA. ':'')+ai,
- (m.web?'<b>Web · '+m.status+'</b><br>Navegador y cuenta. Sin instalación.'+(dev?' Acceso de prueba restringido.':m.closed?' Por invitación y con revisión profesional.':m.venta?'':' Por invitación.'):'<b>Por confirmar</b><br>Instalación por confirmar.')+(m.win?'<span class="zc-report"><b>Windows · Piloto</b><br>Requiere instalación. No se vende para Windows.</span>':m.edu?'<span class="zc-report">Windows por confirmar.</span>':''),
+ (m.web?'<b>Web · '+m.status+'</b><br>'+(dev?'Se utiliza en el navegador.':'Navegador y cuenta. Sin instalación.'+(m.closed?' Requiere revisión profesional.':'')):'<b>Por confirmar</b><br>Instalación por confirmar.')+(m.win?'<span class="zc-report"><b>Windows · No disponible</b><br>Requiere instalación. No se vende para Windows.</span>':m.edu?'<span class="zc-report">Windows por confirmar.</span>':''),
  '<b>'+esc(links.shift())+'</b><br>'+esc(links.join('. '))+(related(m)?'<span class="zc-separate">Indicadores de Gestión se contrata por separado.</span>'+related(m):''),
  quote(m),
- dev?'<details><summary>Ver ejemplo</summary>'+esc(m.example)+'</details><span class="zc-report">Sin venta</span>':btn(m,m.venta?'Cotizar':'Solicitar demostración')+(m.venta?'':steps('demo'))+'<a href="#zyron-map-'+m.anchor+'" data-go>Ver ficha</a>']
+ dev?'<details><summary>Ver ejemplo</summary>'+esc(m.example)+'</details><a data-go href="#zyron-map-sector-'+m.id+'">Ver ficha</a>':btn(m,m.venta?'Cotizar':'Solicitar demostración')+(m.venta?'':steps('demo'))+'<a href="#zyron-map-'+m.anchor+'" data-go>Ver ficha</a>']
 }
 function quoteForm(m){
  const q=m.q
- return '<form class="zc-calc" data-id="'+m.id+'"><label>Forma de pago<select aria-label="Forma de pago"><option>Mensual</option><option>Prepago anual</option></select></label><div class="zc-calc-rows"></div><button class="zc-action">Pedir cotización</button>'+steps('quote')+'</form>'
+ return '<form class="zc-calc" data-id="'+m.id+'"><label>Forma de pago<select aria-label="Forma de pago"><option>Mensual</option><option>Prepago anual</option></select></label><div class="zc-calc-rows"></div><button class="zc-action">Pedir cotización</button><a class="guia-compra35" href="manual-del-comprador-zyron.pdf" target="_blank" rel="noopener" aria-label="Cómo comprar módulos (PDF, abre en otra pestaña)">Cómo comprar módulos</a>'+steps('quote')+'</form>'
 }
 function showTotal(form){
  const m=find(form.dataset.id),q=m.q,i=form.querySelector('select').selectedIndex,[base,iva,total]=q.monthly[i]
@@ -81,15 +81,17 @@ function showTotal(form){
 let only=false
 function availability(m){return !mode.value||(mode.value==='web'?m.web&&!m.win:mode.value==='win'?m.web&&m.win:!m.web&&!m.win)}
 function render(){
- const words=norm(needle.value).trim().split(/\s+/)
+ const query=norm(needle.value).trim()
+ const porEstado=['disponible','no disponible'].includes(query)
+ const words=porEstado?[]:query.split(/\s+/)
  const exact=all.find(m=>norm(m.name)===norm(needle.value.trim()))
- const set=all.filter(m=>only?selected.has(m.id):(!exact||m===exact)&&(!sec.value||m.sector===sec.value)&&(!state.value||m.status===state.value)&&availability(m)&&words.every(w=>norm([m.name,m.sector,m.what,...m.functions,...m.extra||[],m.report,m.ask,m.link,m.id,m.ai,m.why,m.id==='rrhh'?'Talento Humano':''].join(' ')).includes(w)))
+ const set=all.filter(m=>only?selected.has(m.id):(!exact||m===exact)&&(!sec.value||m.sector===sec.value)&&(!state.value||m.status===state.value)&&availability(m)&&(!porEstado||norm(m.status)===query)&&words.every(w=>norm([m.name,m.sector,m.what,...m.functions,...m.extra||[],m.report,m.ask,m.link,m.id,m.ai,m.why,m.id==='rrhh'?'Talento Humano':''].join(' ')).includes(w)))
  get('zc-count').textContent=set.length+' de '+all.length+' módulos'
  get('zc-tools').hidden=only;toggle.textContent='Filtros'+([state,mode,sec].some(s=>s.value)?' ('+[state,mode,sec].filter(s=>s.value).length+')':'')
  const cards=mobile.matches
  const rows=set.map(m=>{
  const f=fields(m),check='<label class="zc-select"><input type="checkbox" data-choice="'+m.id+'" aria-label="Comparar '+esc(m.name)+'" '+(selected.has(m.id)?'checked':'')+'>Comparar</label>'
- return cards?'<article data-module="'+m.id+'"><details class="zc-card"><summary>'+f[0]+(m.venta?'<span class="zc-quick">'+m.q.monthly[plans.get(m.id)||0][2]+' con IVA · Cotizar</span>':m.status==='En desarrollo'?'<span class="zc-quick">Sin venta</span>':'<span class="zc-quick">Solicitar demostración</span>')+'</summary>'+f.slice(1).map((v,i)=>'<div><h3>'+cols[i+1]+'</h3>'+v+'</div>').join('')+'</details>'+check+'</article>':
+ return cards?'<article data-module="'+m.id+'"><details class="zc-card"><summary>'+f[0]+(m.venta?'<span class="zc-quick">'+m.q.monthly[plans.get(m.id)||0][2]+' con IVA · Cotizar</span>':m.sectorial?'':'<span class="zc-quick">Solicitar demostración</span>')+'</summary>'+f.slice(1).map((v,i)=>'<div><h3>'+cols[i+1]+'</h3>'+v+'</div>').join('')+'</details>'+check+'</article>':
  '<tr data-module="'+m.id+'"><th scope="row">'+f[0]+check+'</th>'+f.slice(1).map(v=>'<td>'+v+'</td>').join('')+'</tr>'
  }).join('')
  view.innerHTML=!rows?'<div class="zc-empty">No encontramos módulos con esos filtros. <button data-clear>Limpiar filtros</button></div>':cards?rows:'<table aria-label="Comparación de módulos de ZYRON"><thead><tr>'+cols.map(c=>'<th scope="col">'+c+'</th>').join('')+'</tr></thead><tbody>'+rows+'</tbody></table>'
@@ -131,9 +133,21 @@ window.addEventListener('click',e=>{
  e.stopPropagation()
  if(a.hasAttribute('data-go')){
    if(d.open)d.close()
-   location.hash=a.hash
+   location.hash=a.hash; reveal()
  }else request(find(a.dataset.solicitar),plans.get(a.dataset.solicitar)||0)
 },true)
+function reveal(){
+ const id=location.hash.slice(1)
+ if(id==='zyron-map-validacion'){location.replace('#zyron-map-modulos');return}
+ if(!id.startsWith('zyron-map-sector-'))return
+ const detail=get(id)
+ if(!detail?.matches('[data-zyron-sector] details'))return
+ detail.open=true
+ detail.scrollIntoView({block:'center'})
+ detail.querySelector('summary').focus({preventScroll:true})
+}
+window.addEventListener('hashchange',reveal)
+reveal()
 op.addEventListener('click',open)
 get('zc-x').onclick=()=>d.close()
 d.addEventListener('close',()=>{document.documentElement.classList.remove('zc-lock');if(new URL(location.href).searchParams.has('comparar')){const u=new URL(location.href);u.searchParams.delete('comparar');history.replaceState(null,'',u)}})
@@ -161,5 +175,6 @@ view.onclick=e=>{
 }
 view.onsubmit=e=>{e.preventDefault();request(find(e.target.dataset.id),e.target.querySelector('select').selectedIndex)}
 mobile.addEventListener('change',()=>{if(d.open)render()})
+if(new URL(location.href).searchParams.get('estado')==='disponible')state.value='Disponible'
 if(new URL(location.href).searchParams.get('comparar')==='1'&&location.hash==='#zyron-map-precios')open()
 })();
