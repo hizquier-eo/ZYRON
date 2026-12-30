@@ -65,7 +65,7 @@ function fields(m){
 }
 function quoteForm(m){
  const q=m.q
- return '<form class="zc-calc" data-id="'+m.id+'"><label>Forma de pago<select aria-label="Forma de pago"><option>Mensual</option><option>Prepago anual</option></select></label><div class="zc-calc-rows"></div><button class="zc-action">Pedir cotización</button><a class="guia-compra35" href="manual-del-comprador-zyron.pdf" target="_blank" rel="noopener" aria-label="Cómo comprar módulos (PDF, abre en otra pestaña)">Cómo comprar módulos</a>'+steps('quote')+'</form>'
+ return '<form class="zc-calc" data-id="'+m.id+'"><label>Forma de pago<select aria-label="Forma de pago"><option>Mensual</option><option>Prepago anual</option></select></label><div class="zc-calc-rows"></div><button class="zc-action">Pedir cotización</button><a class="guia-compra35" href="manual-del-comprador-zyron.pdf?v=20261230" target="_blank" rel="noopener" aria-label="Cómo comprar módulos (PDF, abre en otra pestaña)">Cómo comprar módulos</a>'+steps('quote')+'</form>'
 }
 function showTotal(form){
  const m=find(form.dataset.id),q=m.q,i=form.querySelector('select').selectedIndex,[base,iva,total]=q.monthly[i]
